@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
+<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
+<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Мотоцикл в мёртвой зоне</text>
+<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
+<g transform="translate(470,360) rotate(0)">
+<rect x="-75.0" y="-39.0" width="150.0" height="78.0" rx="21.0" fill="#2468e8" stroke="#162238" stroke-width="3.0"/>
+<rect x="-36.0" y="-28.08" width="72.0" height="56.16" rx="10.5" fill="#d7ecff"/>
+<circle cx="-42.00000000000001" cy="-39.0" r="9.0" fill="#111827"/><circle cx="42.00000000000001" cy="-39.0" r="9.0" fill="#111827"/>
+<circle cx="-42.00000000000001" cy="39.0" r="9.0" fill="#111827"/><circle cx="42.00000000000001" cy="39.0" r="9.0" fill="#111827"/>
+</g><text x="470" y="432.0" text-anchor="middle" font-family="Arial" font-size="18" fill="#17223b">авто</text><path d="M360 300 L160 200 L180 360 Z" fill="#ffb5b5" opacity=".55"/><path d="M580 300 L800 200 L780 360 Z" fill="#ffb5b5" opacity=".55"/><g stroke="#17223b" stroke-width="6" fill="none"><circle cx="710" cy="355" r="28"/><circle cx="785" cy="355" r="28"/><line x1="710" y1="355" x2="745" y2="320"/><line x1="745" y1="320" x2="760" y2="355"/><line x1="760" y1="355" x2="710" y2="355"/><line x1="745" y1="320" x2="785" y2="355"/><line x1="745" y1="320" x2="735" y2="305"/><line x1="785" y1="355" x2="773" y2="307"/></g><rect x="250" y="165" width="500" height="76" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="264" y="192" font-family="Arial" font-size="18" fill="#24324a">Зеркало не показывает всё. Перед</text><text x="264" y="216" font-family="Arial" font-size="18" fill="#24324a">перестроением проверь мёртвую зону.</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-14T18:16:20.651Z",
+  "source": {
+    "package": "org.apache.cordova.Kingasautoescuela",
+    "version": "6.2.0"
+  },
+  "categories": {
+    "A": {
+      "file": "questions_a.json",
+      "count": 899,
+      "sha256": "afeac5cb3d8f7d622562190861af0964b739276cc8ac4a92d58e43ef2fee2be5"
+    },
+    "B": {
+      "file": "questions_b.json",
+      "count": 2730,
+      "sha256": "11f62004c704b891e296a5a7d44f32a402cd5944f8adaa8489288a08112c8ae7"
+    },
+    "C": {
+      "file": "questions_c.json",
+      "count": 169,
+      "sha256": "16e5d2787f1f8b6887f712056a04c6fa77157d9c2206e7bbcd4109d2d9ae2764"
+    },
+    "D": {
+      "file": "questions_d.json",
+      "count": 165,
+      "sha256": "bb51e0f05b77c990dfe25b9d79427bbdf6466bb2e2a77fda4026bef8eab77424"
+    }
+  }
+}

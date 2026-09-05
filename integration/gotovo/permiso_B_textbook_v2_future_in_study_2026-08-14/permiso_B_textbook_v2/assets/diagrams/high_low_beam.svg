@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
+<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
+<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Ближний и дальний свет</text>
+<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
+<g transform="translate(220,380) rotate(0)">
+<rect x="-50.0" y="-26.0" width="100" height="52" rx="14" fill="#2468e8" stroke="#162238" stroke-width="2"/>
+<rect x="-24.0" y="-18.72" width="48.0" height="37.44" rx="7" fill="#d7ecff"/>
+<circle cx="-28.000000000000004" cy="-26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="-26.0" r="6" fill="#111827"/>
+<circle cx="-28.000000000000004" cy="26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="26.0" r="6" fill="#111827"/>
+</g><text x="220" y="428" text-anchor="middle" font-family="Arial" font-size="18" fill="#17223b">твой авто</text><polygon points="270,350 650,220 650,540 270,410" fill="#fff2a8" opacity="0.75"/><g transform="translate(760,380) rotate(180)">
+<rect x="-50.0" y="-26.0" width="100" height="52" rx="14" fill="#ef5b4c" stroke="#162238" stroke-width="2"/>
+<rect x="-24.0" y="-18.72" width="48.0" height="37.44" rx="7" fill="#d7ecff"/>
+<circle cx="-28.000000000000004" cy="-26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="-26.0" r="6" fill="#111827"/>
+<circle cx="-28.000000000000004" cy="26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="26.0" r="6" fill="#111827"/>
+</g><text x="760" y="428" text-anchor="middle" font-family="Arial" font-size="18" fill="#17223b">встречный</text><rect x="330" y="155" width="360" height="100" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="344" y="182" font-family="Arial" font-size="18" fill="#24324a">Дальний свет полезен до тех</text><text x="344" y="206" font-family="Arial" font-size="18" fill="#24324a">пор, пока не ослепляет</text><text x="344" y="230" font-family="Arial" font-size="18" fill="#24324a">другого.</text>
+</svg>

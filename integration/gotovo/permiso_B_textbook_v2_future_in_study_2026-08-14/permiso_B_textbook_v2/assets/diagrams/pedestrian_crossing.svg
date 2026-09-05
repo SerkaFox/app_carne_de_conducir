@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
+<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
+<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Пешеходный переход</text>
+<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
+<rect x="70" y="300" width="860" height="170" rx="8" fill="#555b66"/><rect x="370" y="300" width="22" height="170" fill="white"/><rect x="412" y="300" width="22" height="170" fill="white"/><rect x="454" y="300" width="22" height="170" fill="white"/><rect x="496" y="300" width="22" height="170" fill="white"/><rect x="538" y="300" width="22" height="170" fill="white"/><rect x="580" y="300" width="22" height="170" fill="white"/><rect x="622" y="300" width="22" height="170" fill="white"/><g transform="translate(210,385) rotate(0)">
+<rect x="-50.0" y="-26.0" width="100" height="52" rx="14" fill="#2468e8" stroke="#162238" stroke-width="2"/>
+<rect x="-24.0" y="-18.72" width="48.0" height="37.44" rx="7" fill="#d7ecff"/>
+<circle cx="-28.000000000000004" cy="-26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="-26.0" r="6" fill="#111827"/>
+<circle cx="-28.000000000000004" cy="26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="26.0" r="6" fill="#111827"/>
+</g><text x="210" y="433" text-anchor="middle" font-family="Arial" font-size="18" fill="#17223b">авто</text><g><circle cx="545" cy="300" r="16" fill="#111827"/><line x1="545" y1="316" x2="545" y2="364" stroke="#111827" stroke-width="9"/><line x1="545" y1="330" x2="521" y2="348" stroke="#111827" stroke-width="7"/><line x1="545" y1="330" x2="569" y2="348" stroke="#111827" stroke-width="7"/><line x1="545" y1="364" x2="525" y2="398" stroke="#111827" stroke-width="7"/><line x1="545" y1="364" x2="565" y2="398" stroke="#111827" stroke-width="7"/></g><text x="545" y="424" text-anchor="middle" font-family="Arial" font-size="17" fill="#17223b">пешеход</text><defs><marker id="a275385350385" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#ef4444"/></marker></defs>
+<line x1="275" y1="385" x2="350" y2="385" stroke="#ef4444" stroke-width="6" marker-end="url(#a275385350385)"/>
+<text x="312.5" y="375.0" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#ef4444">снизить</text>
+</svg>

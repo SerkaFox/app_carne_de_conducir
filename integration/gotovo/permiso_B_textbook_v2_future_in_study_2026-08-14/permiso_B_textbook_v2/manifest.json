@@ -1,0 +1,28 @@
+{
+  "name": "Permiso B Mini Textbook",
+  "version": "2.0.0",
+  "generatedAt": "2026-08-14",
+  "language": "ru-ES",
+  "current": {
+    "sections": 18,
+    "lessons": 99,
+    "mappedQuestions": 2876
+  },
+  "future": {
+    "effectiveFrom": "2026-10-01",
+    "lessons": 9,
+    "questions": 34
+  },
+  "assets": {
+    "diagrams": 35,
+    "existingQuestionImagesReferenced": 2716
+  },
+  "entryPreview": "preview.html",
+  "study": {
+    "lessonsVisibleNow": 108,
+    "currentLessons": 99,
+    "futureLessonsVisibleNow": 9,
+    "mappedQuestionsForStudy": 2910
+  },
+  "examEligibilityPolicy": "exam_policy.json"
+}

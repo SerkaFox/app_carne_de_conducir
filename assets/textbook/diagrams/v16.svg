@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
+<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
+<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">V-16 conectada</text>
+<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
+<g transform="translate(350,390) rotate(0)">
+<rect x="-70.0" y="-36.4" width="140.0" height="72.8" rx="19.599999999999998" fill="#53657b" stroke="#162238" stroke-width="2.8"/>
+<rect x="-33.6" y="-26.208" width="67.2" height="52.416" rx="9.799999999999999" fill="#d7ecff"/>
+<circle cx="-39.2" cy="-36.4" r="8.399999999999999" fill="#111827"/><circle cx="39.2" cy="-36.4" r="8.399999999999999" fill="#111827"/>
+<circle cx="-39.2" cy="36.4" r="8.399999999999999" fill="#111827"/><circle cx="39.2" cy="36.4" r="8.399999999999999" fill="#111827"/>
+</g><text x="350" y="457.2" text-anchor="middle" font-family="Arial" font-size="18" fill="#17223b">неисправность</text><rect x="300" y="275" width="60" height="42" rx="10" fill="#f59e0b" stroke="#8a5700" stroke-width="4"/><path d="M330 250 L290 185 M330 250 L330 170 M330 250 L370 185" stroke="#f59e0b" stroke-width="9"/><defs><marker id="a390270710200" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker></defs>
+<line x1="390" y1="270" x2="710" y2="200" stroke="#2563eb" stroke-width="6" marker-end="url(#a390270710200)"/>
+<text x="550.0" y="225.0" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#2563eb">DGT 3.0</text><rect x="610" y="320" width="280" height="124" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="624" y="347" font-family="Arial" font-size="18" fill="#24324a">С 01.01.2026 — V-16</text><text x="624" y="371" font-family="Arial" font-size="18" fill="#24324a">conectada для</text><text x="624" y="395" font-family="Arial" font-size="18" fill="#24324a">применимых испанских</text><text x="624" y="419" font-family="Arial" font-size="18" fill="#24324a">автомобилей.</text>
+</svg>

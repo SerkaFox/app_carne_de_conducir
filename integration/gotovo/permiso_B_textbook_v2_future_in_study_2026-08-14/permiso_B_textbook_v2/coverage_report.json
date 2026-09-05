@@ -1,0 +1,28 @@
+{
+  "questionsMapped": 2876,
+  "unmapped": 0,
+  "lessonsCurrent": 99,
+  "lessonsFuture": 9,
+  "existingAppImages": 2716,
+  "uniqueExistingAppImages": 1878,
+  "bySection": {
+    "01_basics": 140,
+    "02_signs": 210,
+    "03_markings_lights": 120,
+    "04_priority": 157,
+    "05_speed_distance": 287,
+    "06_maneuvers": 197,
+    "07_stop_park": 96,
+    "08_roads_lanes": 218,
+    "09_light_weather": 169,
+    "10_vehicle": 186,
+    "11_passive_safety": 160,
+    "12_vulnerable": 96,
+    "13_driver_state": 363,
+    "14_emergency": 125,
+    "15_documents": 92,
+    "16_special": 120,
+    "17_eco": 69,
+    "18_modern": 71
+  }
+}

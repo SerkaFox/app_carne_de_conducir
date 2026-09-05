@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
+<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
+<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Полосы на autopista</text>
+<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
+<rect x="60" y="260" width="880" height="240" rx="8" fill="#555b66"/><line x1="80" y1="340.0" x2="920" y2="340.0" stroke="white" stroke-width="5" stroke-dasharray="28 22"/><line x1="80" y1="420.0" x2="920" y2="420.0" stroke="white" stroke-width="5" stroke-dasharray="28 22"/><g transform="translate(250,460) rotate(0)">
+<rect x="-50.0" y="-26.0" width="100" height="52" rx="14" fill="#2468e8" stroke="#162238" stroke-width="2"/>
+<rect x="-24.0" y="-18.72" width="48.0" height="37.44" rx="7" fill="#d7ecff"/>
+<circle cx="-28.000000000000004" cy="-26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="-26.0" r="6" fill="#111827"/>
+<circle cx="-28.000000000000004" cy="26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="26.0" r="6" fill="#111827"/>
+</g><text x="250" y="508" text-anchor="middle" font-family="Arial" font-size="18" fill="#17223b">обычно справа</text><g transform="translate(610,380) rotate(0)">
+<rect x="-50.0" y="-26.0" width="100" height="52" rx="14" fill="#f59e0b" stroke="#162238" stroke-width="2"/>
+<rect x="-24.0" y="-18.72" width="48.0" height="37.44" rx="7" fill="#d7ecff"/>
+<circle cx="-28.000000000000004" cy="-26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="-26.0" r="6" fill="#111827"/>
+<circle cx="-28.000000000000004" cy="26.0" r="6" fill="#111827"/><circle cx="28.000000000000004" cy="26.0" r="6" fill="#111827"/>
+</g><text x="610" y="428" text-anchor="middle" font-family="Arial" font-size="18" fill="#17223b">обгон</text><rect x="250" y="150" width="500" height="100" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="264" y="177" font-family="Arial" font-size="18" fill="#24324a">Вне города при свободной дороге базовая</text><text x="264" y="201" font-family="Arial" font-size="18" fill="#24324a">позиция — правее. Левые полосы не</text><text x="264" y="225" font-family="Arial" font-size="18" fill="#24324a">«быстрые личные полосы».</text>
+</svg>

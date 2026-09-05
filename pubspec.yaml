@@ -1,0 +1,33 @@
+name: autoescuela_tanya
+description: Offline driving-theory practice with Spanish-Russian translation.
+publish_to: none
+version: 1.4.0+5
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tanyakoche_icon.png
+    - assets/data/questions_b_current.json
+    - assets/data/questions_b_future.json
+    - assets/data/textbook_sections.json
+    - assets/data/textbook_lessons.json
+    - assets/data/textbook_glossary.json
+    - assets/data/textbook_modern_signs.json
+    - assets/data/textbook_sources.json
+    - assets/data/textbook_exam_policy.json
+    - assets/data/integrated_manifest.json
+    - assets/images/permisoB/
+    - assets/textbook/diagrams/
+    - assets/textbook/sections/

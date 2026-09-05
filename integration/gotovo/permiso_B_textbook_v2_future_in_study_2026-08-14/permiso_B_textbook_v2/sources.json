@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-08-14",
+  "sources": [
+    {
+      "key": "BASE_2730",
+      "type": "user_bank",
+      "title": "Исходный банк пользователя — 2 730 вопросов permiso B",
+      "url": null,
+      "status": "supplied_by_user"
+    },
+    {
+      "key": "DGT_TRAINING_2025",
+      "type": "official_dgt",
+      "title": "DGT — Fichas de seguimiento de enseñanza + Manual del Permiso B en Lectura Fácil",
+      "url": "https://www.dgt.es/nuestros-servicios/para-colaboradores-y-empresas/autoescuelas/seguimiento-de-ensenanza-a-la-conduccion/",
+      "status": "current"
+    },
+    {
+      "key": "DGT_BASIC_2026",
+      "type": "official_dgt",
+      "title": "DGT — Normas básicas de circulación",
+      "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/normas-basicas-de-circulacion/",
+      "status": "current"
+    },
+    {
+      "key": "DGT_SPEED_2026",
+      "type": "official_dgt",
+      "title": "DGT — límites y normas básicas de velocidad",
+      "url": "https://www.dgt.es/muevete-con-seguridad/conoce-las-normas-de-trafico/",
+      "status": "current"
+    },
+    {
+      "key": "DGT_CHILD_2026",
+      "type": "official_dgt",
+      "title": "DGT — Con niños / Sistemas de Retención Infantil",
+      "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/con-ninos/",
+      "status": "current"
+    },
+    {
+      "key": "DGT_VMP_2026",
+      "type": "official_dgt",
+      "title": "DGT — Vehículos de Movilidad Personal (VMP)",
+      "url": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/vehiculos-de-movilidad-personal-vmp/",
+      "status": "current"
+    },
+    {
+      "key": "DGT_V16_2026",
+      "type": "official_dgt",
+      "title": "DGT — Dispositivos de preseñalización V16",
+      "url": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16",
+      "status": "current"
+    },
+    {
+      "key": "DGT_ALCOHOL_2026",
+      "type": "official_dgt",
+      "title": "DGT — campaña alcohol y drogas, julio 2026",
+      "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20260713-intensificacion-controles-alcohol-drogas",
+      "status": "current"
+    },
+    {
+      "key": "DGT_ADAS_2026",
+      "type": "official_dgt",
+      "title": "DGT — Sistemas avanzados de ayuda a la conducción (ADAS)",
+      "url": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/index.html",
+      "status": "current"
+    },
+    {
+      "key": "DGT_SIGNALS_2025",
+      "type": "official_dgt",
+      "title": "DGT — nuevo catálogo de señales 2025",
+      "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20250610-el-gobierno-aprueba-la-actualizacion-del-catalogo-oficial-de-senales-de-trafico/",
+      "status": "current"
+    },
+    {
+      "key": "BOE_RD465_2025",
+      "type": "official_boe",
+      "title": "Real Decreto 465/2025 — catálogo oficial de señales",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "status": "current"
+    },
+    {
+      "key": "BOE_RD518_2026",
+      "type": "official_boe",
+      "title": "Real Decreto 518/2026 — protección de usuarios vulnerables",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-13889&lang=es",
+      "status": "future_until_2026-10-01"
+    }
+  ]
+}

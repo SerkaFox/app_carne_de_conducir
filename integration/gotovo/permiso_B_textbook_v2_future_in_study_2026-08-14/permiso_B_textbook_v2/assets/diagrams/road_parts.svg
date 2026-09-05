@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
+<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
+<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Из чего состоит дорога</text>
+<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
+<rect x="80" y="315" width="840" height="170" rx="8" fill="#555b66"/><line x1="100" y1="400.0" x2="900" y2="400.0" stroke="white" stroke-width="5" stroke-dasharray="28 22"/><rect x="80" y="285" width="840" height="30" fill="#bcc4cf"/><rect x="80" y="485" width="840" height="28" fill="#bcc4cf"/><rect x="110" y="160" width="220" height="52" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="124" y="187" font-family="Arial" font-size="18" fill="#24324a">acera — тротуар</text><rect x="390" y="160" width="260" height="76" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="404" y="187" font-family="Arial" font-size="18" fill="#24324a">calzada — проезжая</text><text x="404" y="211" font-family="Arial" font-size="18" fill="#24324a">часть</text><rect x="690" y="160" width="200" height="52" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="704" y="187" font-family="Arial" font-size="18" fill="#24324a">arcén — обочина</text>
+</svg>

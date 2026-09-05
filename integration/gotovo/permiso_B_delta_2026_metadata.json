@@ -1,0 +1,56 @@
+{
+  "generatedOn": "2026-08-14",
+  "scope": "Дополнение к questions_permiso_B.jsonl (2730 вопросов). Новые вопросы составлены по официальным материалам DGT и BOE; это не выгрузка закрытого банка экзаменационных вопросов DGT.",
+  "files": {
+    "permiso_B_delta_2026_actual.jsonl": "Можно добавлять к учебной базе по состоянию на 14.08.2026.",
+    "permiso_B_delta_2026_future_2026-10-01.jsonl": "НЕ смешивать с текущим экзаменом до 01.10.2026; нормы вступают в силу 01.10.2026.",
+    "permiso_B_patch_existing_2026.jsonl": "Рекомендации по удалению/переписыванию устаревших вопросов исходного банка."
+  },
+  "sources": {
+    "DGT_VMP_2026": {
+      "title": "DGT — Vehículos de Movilidad Personal / En patinete / Inscripción VMP",
+      "authority": "Dirección General de Tráfico",
+      "factsUsed": "Определение VMP, ограничения движения, техтребования, регистрация, идентификация, сертификация и переход до 22.01.2027."
+    },
+    "DGT_VMP_BAJA_2026": {
+      "title": "DGT — Baja definitiva de un VMP",
+      "authority": "Dirección General de Tráfico",
+      "factsUsed": "Продажа не является baja definitiva; порядок списания в конце срока службы."
+    },
+    "DGT_V16_2026": {
+      "title": "DGT — Dispositivos de preseñalización V16",
+      "authority": "Dirección General de Tráfico",
+      "factsUsed": "V-16 conectada как единственное законное устройство с 01.01.2026, DGT 3.0, приватность, сертификация и связность."
+    },
+    "DGT_SIGNALS_2025": {
+      "title": "DGT — Catálogo de señales 2025 / ¿Qué significan las nuevas señales?",
+      "authority": "Dirección General de Tráfico",
+      "factsUsed": "Новые/обновлённые P-1e, P-20c, P-24a, P-33, P-35, R-118, R-120, S-1c, S-47, S-51b, S-892, S-940, S-991g, S-992."
+    },
+    "BOE_RD465_2025": {
+      "title": "Real Decreto 465/2025",
+      "authority": "BOE / Gobierno de España",
+      "factsUsed": "Каталог сигналов с 01.07.2025, иерархия сигналов, avanza-bici/motos, ZBE и применение сигналов циклов к VMP по ordenanza."
+    },
+    "DGT_ADAS_2026": {
+      "title": "DGT — Sistemas avanzados de ayuda a la conducción (ADAS)",
+      "authority": "Dirección General de Tráfico",
+      "factsUsed": "Функции ISA, BSM, LDW, TSR, DDR, AEB-PCD, REV, FCW, AEB, RCTA, ACC, EDR, ELKS, ESS."
+    },
+    "DGT_ADAS_JUL2026": {
+      "title": "DGT — ADAS obligatorios para nuevas matriculaciones",
+      "authority": "Dirección General de Tráfico",
+      "factsUsed": "DDR-ADR и AEB-PCD с 06.07.2026 для новых регистраций."
+    },
+    "BOE_RD518_2026": {
+      "title": "Real Decreto 518/2026, de 24 de junio",
+      "authority": "BOE / Gobierno de España",
+      "factsUsed": "Нормы, вступающие 01.10.2026: VMP, велосипедисты, обгон, emergency corridor, снег, защита мотоциклистов, парковка автодомов и др."
+    }
+  },
+  "important": [
+    "Вопросы про обязательный постоянный свет VMP и новую формулировку homologación casco для мото/мопедов не включены как действующие с 01.10.2026, потому что соответствующие положения отложены до 01.10.2027.",
+    "Муниципальные правила VMP могут устанавливать дополнительные условия; вопросы в current-файле сформулированы по общегосударственным правилам DGT.",
+    "Новые вопросы не выдают себя за дословные вопросы закрытого экзаменационного банка DGT."
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
+<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
+<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Автодом: парковка</text>
+<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
+<rect x="230" y="280" width="500" height="190" rx="24" fill="#d8e2ee" stroke="#31445b" stroke-width="6"/><rect x="560" y="315" width="130" height="85" rx="12" fill="#bde2fa"/><circle cx="330" cy="470" r="42" fill="#222831"/><circle cx="630" cy="470" r="42" fill="#222831"/><rect x="300" y="160" width="430" height="100" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="314" y="187" font-family="Arial" font-size="18" fill="#24324a">Обычная парковка: ничего не</text><text x="314" y="211" font-family="Arial" font-size="18" fill="#24324a">выдвигаем за габарит, не сливаем</text><text x="314" y="235" font-family="Arial" font-size="18" fill="#24324a">жидкости, опора — шины.</text>
+</svg>

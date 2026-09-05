@@ -1,0 +1,2972 @@
+[
+  {
+    "id": "daee63fa06166c2754e0",
+    "category": "D",
+    "question": "Un turismo circula a 90 km/h. por una carretera convencional con dos carriles para el mismo sentido. ¿Puede adelantarle con el autobús que conduce?",
+    "answers": [
+      "Sí, si al adelantar no supera los 100 km/h.",
+      "No, en ningún caso.",
+      "Sí, realizándolo en el menor tiempo y espacio posible."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-c4cd677ebf752643da3f944fc10de47a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e367b083153f5d5b82ce",
+    "category": "D",
+    "question": "En la normativa sobre los tiempo de conducción y descanso, una semana es el periodo de tiempo entre…",
+    "answers": [
+      "las 00,00 horas del día de la semana que empiece a conducir y las 24,00 horas del séptimo día de conducción.",
+      "las 00,00 horas del lunes y las 24,00 horas del domingo.",
+      "las 00,00 horas del lunes u las 24,00 horas del sábado."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-be69f9cc4ed0f806ddad6ffe8eb86f38.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5ee18ea893fb8e425dba",
+    "category": "D",
+    "question": "Conduce un autobús y quiere adelantar fuera de poblado a una motocicleta. ¿Qué distancia lateral mínima deberá mantener para hacer la maniobra con seguridad?",
+    "answers": [
+      "Un metro y medio.",
+      "La proporcional a la velocidad, anchura y características de la calzada.",
+      "La suficiente para que además de adelantar a la motocicleta, pueda adelantar a otro vehículo."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-025ed5fda1b68d92c33c6327f7c09d47.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b6b5ccd457bcf9732055",
+    "category": "D",
+    "question": "¿Esta señal afecta a un conductor de un autobús?",
+    "answers": [
+      "Sí.",
+      "Si, excepto si el autobús circula con mercancías.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-26c6b780af8ece3433e26b6bea1ec308.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "7c97531f895fe36a8c76",
+    "category": "D",
+    "question": "Si conduce un autobús de transporte discrecional de viajeros, ¿Cuándo deberá obedecer las indicaciones de los semáforos que tienen una franja iluminada sobre un fondo circular negro?",
+    "answers": [
+      "Nunca, únicamente afecta a los autobuses de líneas regulares.",
+      "Siempre que circula por una vía urbana.",
+      "Únicamente cuando circula por un carril reservado a autobuses."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-57c3e08ff864b04363af9e45c4798df0.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c35d69ff40e3a663f112",
+    "category": "D",
+    "question": "En un transporte escolar y de menores, como regla general, ¿se puede usar autobuses de dos pisos?",
+    "answers": [
+      "Sólo si tienen menores tiene una edad superior a los 14 años.",
+      "Sí.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-f8217946171d43508ef69c1cbf030c21.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b756cb60b60eebe44768",
+    "category": "D",
+    "question": "Su conduce un autobús, como norma general, ¿podrá circular por un carril reversible?",
+    "answers": [
+      "Sí, independientemente de si trasporta viajeros o no.",
+      "No, si tiene más de 3 toneladas de M.M.A.",
+      "No, si circula sin viajeros."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-e83e30e1059e42fd637cc378352c622a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "76ab74650ff1031b35df",
+    "category": "D",
+    "question": "La luz antiniebla delantera en los autobuses es...",
+    "answers": [
+      "opcional.",
+      "obligatoria.",
+      "sancionable su instalación y su uso."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-6f8923c1fa7f6585a289858bf235a175.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1e5ef205870b722b1663",
+    "category": "D",
+    "question": "Conduce un autobús y circula por un carril reservado para ésta clase de vehículos. Cuando vea esta señal podrá…",
+    "answers": [
+      "continuar la marcha, siempre que sea para girar a la izquierda.",
+      "continuar la marcha; no obligado a obedecer este semáforo.",
+      "continuar la marcha, siempre que sea para continuar recto."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-e088478b833302d21fe869c8906161cf.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5c01e5ce891982d6407a",
+    "category": "D",
+    "question": "¿Cuál será la misión de los fusibles?",
+    "answers": [
+      "Evitar que un aumento de la intensidad de la corriente dañe algún elemento del circuito eléctrico.",
+      "Reducir la intensidad de la corriente antes de que se incorpore al circuito eléctrico.",
+      "Evitar que el corriente eléctrico cambie de sentido."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-9cf9e109d5702be60770147833306937.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "fbfc77a4f957bb86bea6",
+    "category": "D",
+    "question": "En un autobús, ¿en qué ruedas deberemos colocar las cadenas?",
+    "answers": [
+      "En las ruedas delanteras.",
+      "En las ruedas traseras.",
+      "En las ruedas motrices."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-b79fea839ecedc5ef0cc9671967ece83.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a6f2c95ff266c89cea3b",
+    "category": "D",
+    "question": "En la normativa que regula los tiempos de conducción y descanso, ¿cuál es el tiempo máximo de conducción en dos semanas consecutivas?",
+    "answers": [
+      "56 horas.",
+      "90 horas.",
+      "84 horas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-43c31816564c780b5ccd4d66809bcb9c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4c52c531634ff12638ac",
+    "category": "D",
+    "question": "¿Qué autobuses están obligados a utilizar las luces de gálibo?",
+    "answers": [
+      "Los que tengan una anchura superior a 1,80 metres.",
+      "Los que tengan una anchura superior a los 2,10 metros.",
+      "Todos los autobuses."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-6f7affc6884920bd67947ab6f2293b44.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "7068a9e01644fd4ce99c",
+    "category": "D",
+    "question": "Tras superar favorablemente la inspección técnica periódica de su autobús, ¿dónde colocará el distintivo?",
+    "answers": [
+      "En el ángulo superior derecho del parabrisas por su cara interior.",
+      "En el ángulo superior izquierdo del parabrisas por su cara interior.",
+      "El lugar es indiferente, siempre que sea en el parabrisas o en la luneta trasera."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-4dfbd1ff7b68088036a2d84948302eab.png",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3129015cb57aee598604",
+    "category": "D",
+    "question": "Si conduce un autobús destinado al transporte escolar y de menores, ¿cuál es la tasa máxima de alcohol por litro de aire espirado que no podrá rebasar?",
+    "answers": [
+      "0,15 miligramos.",
+      "0,50 miligramos.",
+      "0,30 miligramos."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-5be51b25f31f385690ae04249d0fd10b.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ecc374207c92340ac64e",
+    "category": "D",
+    "question": "Para poder circular, ¿qué longitud máxima, incluida la carga, puede tener un autobús rígido de 4 ejes y 60 plazas?",
+    "answers": [
+      "18 metros.",
+      "15 metros.",
+      "12 metros."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-4d3bdd9e698cf2c16ebd72ab0cb7d2d6.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4c7d45fe82a279cf45c4",
+    "category": "D",
+    "question": "Si la longitud del autobús que conduce es inferior a 6 metros, ¿deberá llevar instaladas luces de posición laterales?",
+    "answers": [
+      "Sí, de color amarillo auto, de manera aislada de otros dispositivos luminosos.",
+      "Sí, de color amarillo auto junto con otros dispositivos luminosos.",
+      "No, las luces de posición lateral serán opcionales."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-4ba110588cd2539cc9c8b57a89e135fc.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "83c6a7f008555c87b61a",
+    "category": "D",
+    "question": "Cuando exista fuerte viento, ¿qué se puede hacer para disminuir la resistencia del aire?",
+    "answers": [
+      "Aumentar la velocidad.",
+      "Circular muy cerca del vehículo que me precede para aprovechar el rebufo.",
+      "Disminuir la velocidad."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-c6d5943b11d13b5af200416cd4baa686.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "bcd49949aad600762485",
+    "category": "D",
+    "question": "En relación a los tiempos de conducción y descanso, ¿a qué se denomina tiempo de conducción?",
+    "answers": [
+      "Es el tiempo de conducción que se registra en el tacógrafo.",
+      "Es el tiempo de conducción registrado manualmente.",
+      "Es el tiempo de conducción que queda registrado en el tacógrafo o manualmente."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-bbce8520baecbfcba7117f1325309d5f.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b02515fac71d25585380",
+    "category": "D",
+    "question": "Conduce un autobús destinado al servicio regular de viajeros. Si el recorrido que realiza es de 40 kilómetros, ¿está obligado a utilizar tacógrafo?",
+    "answers": [
+      "No, cualquiera que sea el número de plazas.",
+      "Sí, si el autobús tiene más de diecisiete plazas, incluido el conductor.",
+      "Sí, si el autobús tiene más de nueve plazas, incluido el conductor."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-c253061186915f11224cbeb70c04c837.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1086cfd4bb0f4c8436cb",
+    "category": "D",
+    "question": "En general, las carreteras y autopistas son...",
+    "answers": [
+      "igual que las carreteras convencionales.",
+      "más seguras que las carreteras convencionales.",
+      "menos seguras que las carreteras convencionales."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-6566bb02cfcc9d202fb5a27e033f52e5.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8e0c63b39eb2efc22d40",
+    "category": "D",
+    "question": "La masa resultante de sumar a la tara, la masa estándar de un conductor y del acompañante (en el caso de llevar) se llama:",
+    "answers": [
+      "Masa en carga.",
+      "Masa en descarga.",
+      "Masa en orden de marcha."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-de053b75df714d8bb94bb8f9ede33724.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e36d85f9550f0be4d3df",
+    "category": "D",
+    "question": "Conduciendo su autobús coincide, en un tramo estrecho que no permite el paso simultáneo, con un turismo que circula en sentido contrario. Si no hay ninguna señalización, ¿Quién deberá dar la marcha atrás?",
+    "answers": [
+      "El autobús.",
+      "El primero que haya entrado",
+      "El turismo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-2951857e1bac4ff0683a4f255b4d7b95.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "37ea761f9ad4f19bc51d",
+    "category": "D",
+    "question": "A consecuencia de un accidente de tráfico, un conductor tiene la pierna fracturada. Si se puede, se deberá…",
+    "answers": [
+      "intentar colocar bien los huesos fracturados.",
+      "inmovilizar la zona fracturada, y cubrirla con una gasa o pañuelo limpio en caso de herida.",
+      "hacer un masaje en la zona fracturada y aguantarlo firmemente con una venda."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-b9fc05a323789f746564b90494a280cd.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "aa09b42eb4b3c195c246",
+    "category": "D",
+    "question": "¿Qué función realiza el sistema que adapta la fuerza del motor a la adherencia de las ruedas motrices (A.S.R.)?",
+    "answers": [
+      "Regula la fuerza del motor para que no patinen las ruedas motrices.",
+      "Impide que el esfuerzo del motor llegue a las ruedas motrices y el vehículo se haga sobrevirador.",
+      "Impide que el esfuerzo del motor llegue a las ruedas motrices y el vehículo se haga subvirador."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-388861f162e57c3859b60000c0927c4c.JPG",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "15a828c7d0880bd39ceb",
+    "category": "D",
+    "question": "¿Cuál será la tasa máxima de alcohol en sangre que no podrá sobrepasar si conduce un vehículo dedicado al transporte de viajeros de más de 9 plazas?",
+    "answers": [
+      "0,15 gramos de alcohol.",
+      "0,3 gramos de alcohol.",
+      "0,5 gramos de alcohol."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-997536318a3c7ba533db38c4899f16d7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8f2ae102dbe0dc783a43",
+    "category": "D",
+    "question": "Conduce un autobús y circula por autopista, fuera de poblado y detrás de un camión. ¿Le estará permitido avanzarlo si para ello se ve obligado a superar los 80 km/h?",
+    "answers": [
+      "Sí, siempre que no supere los 100 km/h.",
+      "Sí, pero solo si no supera los 90 km/h.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-b3d7e5b560efdab336f71f17e48d2a6e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f15cf3e682e6d0f67103",
+    "category": "D",
+    "question": "En el transporte de viajeros por carretera ¿Qué autobuses deberán llevar obligatoriamente el libro de ruta?",
+    "answers": [
+      "Los destinados al transporte interior publico discrecional interurbano.",
+      "Los destinados al transporte interior publico discrecional urbano.",
+      "Los destinados al transporte interior publico regular, tanto urbano como interurbano."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-f8c2ea678568c5107b20e5b6b471561c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "06ebe9615d4349101ad3",
+    "category": "D",
+    "question": "De acuerdo con la ley de tráfico, los agentes de tráfico pueden inmovilizar su vehículo cuando observen un exceso de tiempo de conducción superior al ...",
+    "answers": [
+      "20% de los tiempos establecidos por la regulación.",
+      "25% de los tiempos establecidos por la regulación.",
+      "50% de los tiempos establecidos por la regulación."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-16ba8cfae49cb6be111a2ab4d33b6962.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "0db0735be1789c5187a3",
+    "category": "D",
+    "question": "La relación de transmisión desde el motor a las ruedas se varía en la caja de velocidades y...",
+    "answers": [
+      "entre los satélites y los planetarios del grupo diferencial.",
+      "en el grupo cónico.",
+      "en las crucetas del árbol de transmisión."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-43fd6a839836538757b9a63dd2ac93bf.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "7c35a86ae12533fad8fd",
+    "category": "D",
+    "question": "¿Qué permiso autoriza a conducir un autobús apto para transportar 20 pasajeros y que lleva enganchado un remolque ligero?",
+    "answers": [
+      "El permiso de conducir de la clase D.",
+      "El permiso de conducir de la clase D1.",
+      "El permiso de conducir de la clase D1E."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-6c433fdd11267cbb80e02c82ede9ae1c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "580b779606bb841e793b",
+    "category": "D",
+    "question": "Uno de los factores que intervienen en el momento de calcular el coeficiente aerodinámico es…",
+    "answers": [
+      "las dimensiones de la superficie de la plataforma.",
+      "las dimensiones y la forma de la superficie frontal del vehículo.",
+      "el valor máximo de potencia del motor sin abrir las ventanas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-3c2e94c8635a56e3a35617101509c3b5.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ef638819214130c6f0a9",
+    "category": "D",
+    "question": "¿Qué autobuses autoriza a conducir el permiso de clase D1?",
+    "answers": [
+      "Todos los autobuses rígidos.",
+      "Los que tengan un nombre se asientos, incluido el conductor no superior a 17.",
+      "Los que tengan un nombre se asientos, excluido el conductor no superior a 17."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-6ad7fe508d896d5e8f91c50f81f4832b.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "dbe95aa28adb8f05f3d1",
+    "category": "D",
+    "question": "El conductor de un autobús obligado a utilizar el tacógrafo, tiene que saber que la tarjeta de conductor tiene un periodo de validez de…",
+    "answers": [
+      "2 años.",
+      "3 años.",
+      "5 años."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-960feed36570ce71350f21db637079b2.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f5929a152ebfaf7956dd",
+    "category": "D",
+    "question": "En un autobús equipado de cinturones de seguridad en los asientos de los pasajeros, el conductor, ¿deberá informar de la obligatoriedad de su uso, a falta de medios audiovisuales, letreros o pictogramas?",
+    "answers": [
+      "No, el conductor no tiene la obligación de informar.",
+      "Solo si el recorrido es interurbano, ya que en vías urbanas los pasajeros no deben llevar cinturón.",
+      "Sí, es una obligación que corresponde al conductor, al guía o a la persona encargada del grupo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-5ee15479d8d86f7c747d880f988e3a0f.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9a7620e3f1a024462697",
+    "category": "D",
+    "question": "Si conduce un autobús por una carretera convencional, ¿en qué caso deberá circular a una velocidad moderada o deteniendo el vehículo en caso de ser necesario?",
+    "answers": [
+      "Al aproximarse a un centro hospitalario o una residencia geriátrica.",
+      "Al aproximarse a una bicicleta que circula por la calzada o por el arcén.",
+      "Cuando el autobús no disponga de cinturones de seguridad."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-b3652336c2a80f5bf7175c77c1116854.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c5dd0a3ba12a8e81f04a",
+    "category": "D",
+    "question": "Si un autobús escolar transporta personas con movilidad reducida, como norma general, ¿debe contar con plazas reservadas para estos viajeros?",
+    "answers": [
+      "No es necesario.",
+      "Solo si se trata de un transporte público regular de uso especial de escolares.",
+      "Sí, y estarán cercanas a las puertas de servicio."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-5eeae49089c81d79736de1dfd961a785.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ee356de32dbb0a6593f5",
+    "category": "D",
+    "question": "Si el autobús que conduce tiene dos ejes, ¿Qué MMA no podrá sobrepasar para realizar un transporte colectivo de viajeros de la clase I (autobuses urbanos)?",
+    "answers": [
+      "20 toneladas.",
+      "25 toneladas.",
+      "18 toneladas."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-2e0b884353ee9d417bb68fb28d77a13e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "724fd66af59ccffb3d21",
+    "category": "D",
+    "question": "Conduce un autobús y se dispone a realizar un cambio de carril. ¿Es obligatorio indicarlo?",
+    "answers": [
+      "Solo cuando observe por el espejo retrovisor que no va a molestar a otro conductor.",
+      "No es obligatorio, pero sí es aconsejable.",
+      "Sí, siempre."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-02f32716f5ed369849959b2116943964.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b8794f49f62a151616f9",
+    "category": "D",
+    "question": "Si, circulando por una pendiente ascendente, el motor de su vehículo baja de revoluciones y por lo tanto de potencia, mientras acelera, ¿qué deberemos hacer?",
+    "answers": [
+      "Reducir, seleccionar la relación de marchas más corta.",
+      "Circular con el pedal a medio-embrague.",
+      "Reducir la fuerza sobre el pedal del acelerador porque el motor funciona con una mezcla pobre."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-07e9bf08d40cdb7af5658b68a10ba0d7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "dceec007e789f39abe1f",
+    "category": "D",
+    "question": "¿Cuál es la longitud máxima permitida para un conjunto que consta de un autobús y un remolque?",
+    "answers": [
+      "16,50 metros.",
+      "18,75 metros.",
+      "15 metros."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-115a72e02f376aa2d6f971f296248775.JPG",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "16e33e9e23da5fdbac50",
+    "category": "D",
+    "question": "Después de superar favorablemente la inspección técnica periódica de su autobús, ¿Dónde deberá colocar su distintivo?",
+    "answers": [
+      "En el cristal térmico posterior.",
+      "En el parabrisas delantero.",
+      "Indistintamente en el parabrisas o en cristal térmico posterior."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-5626390938c235481f27b52815c3201d.png",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c6a52872899949f5a749",
+    "category": "D",
+    "question": "Un pasajero con un animal que no es un perro guía, quiere acceder al autobús. Como norma general, ¿Qué deberá hacer el conductor o el encargado del autobús?",
+    "answers": [
+      "Imponerle una sanción",
+      "Prohibirle la entrada.",
+      "Permitiéndole el paso, pero advirtiéndole que no podrá molestar a los demás viajeros."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-16becebaa0f001dbad72bf3a1a6db73b.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f59c16ac07e7d7861c2a",
+    "category": "D",
+    "question": "Si mantenemos los neumáticos con la presión correcta conseguiremos que…",
+    "answers": [
+      "aumente el consumo de carburante del motor.",
+      "sean menos seguros.",
+      "duren más."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-29ff10b0a9ff38f2c8948918028be777.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "445ce6608c5f852a3e86",
+    "category": "D",
+    "question": "En los semáforos reservados a los autobuses de líneas regulares, la franja blanca iluminada sobre el fondo circular negro tiene el mismo significado que la luz roja de un semáforo convencional cuando…",
+    "answers": [
+      "la franja blanca está en posición oblicua.",
+      "la franja blanca está en posición horizontal.",
+      "la franja blanca está en posición vertical."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-76492fd066886f9b67194eaa7601a1f1.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "55195bd0b963c5f2d2b8",
+    "category": "D",
+    "question": "Si su autobús de dedicada al transporte escolar, cuenta con 17 plazas y tiene seis años de antigüedad. ¿Con qué frecuencia deben pasar la inspección técnica periódica?",
+    "answers": [
+      "Cada seis meses.",
+      "Cada año.",
+      "Cada dos años."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-3eb95789848cfc85c2f9e73906cdd163.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "fcacb318a32738688587",
+    "category": "D",
+    "question": "Según la normativa sobre condiciones de seguridad en el trasporte escolar y de menores, en caso de ser obligatoria la presencia de un acompañante, ¿Cuál será la plaza que deberá ocupar?",
+    "answers": [
+      "Cerca del conductor.",
+      "Cerca de la puerta de servicios centrar o detrás.",
+      "Cerca de la puerta delantera."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-95362b7dcd5299ba269c860b4d929c62.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "14464cf1b5c579add7c5",
+    "category": "D",
+    "question": "El conductor de un autobús advierte con el indicador izquierdo su propósito de desplazarse de carril para adelantar. ¿Cuándo se debe apagar el indicador?",
+    "answers": [
+      "Cuando termine el desplazamiento.",
+      "Cuando regresa al carril derecho.",
+      "Cuando supere al vehículo y antes de regresar a la derecha."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-17721ede26442d6643782bb79ecc1b07.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3a80aa034d4be517ec9b",
+    "category": "D",
+    "question": "En una calzada con diferentes carriles, la circulación está saturada. Si un autobús circula por el carril derecho más rápido y sobrepasa a los vehículos de los otros carriles ¿Circula correctamente?",
+    "answers": [
+      "No.",
+      "Sí.",
+      "Únicamente si adelanta a una motocicleta."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-8c54ed81048ae7fbbe43a37f88656824.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3fb5c3aa402818cf5798",
+    "category": "D",
+    "question": "¿Debe saber colocar y distribuir la carga correctamente cuando conduce un autobús?",
+    "answers": [
+      "No, porque la carga no afecta a la estabilidad o la conducción del autobús.",
+      "Sí, porque puede influir en el comportamiento del autobús en el momento de trazar las curvas.",
+      "Sólo si el transporte se realice por vías interurbanas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-232657e99f286f2e7cd387d86d3064b5.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4915334dba5e62573a2c",
+    "category": "D",
+    "question": "El traslado de menores entre su domicilio y el centro escolar, en circunstancias normales, la duración máxima del transporte será de…",
+    "answers": [
+      "de media hora para cada sentido del viaje.",
+      "de dos horas para cada sentido del viaje.",
+      "una hora para cada sentido del viaje."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-71fa8d73d3e8980715e61addeec0ce95.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b09ef53e87690c17c2fa",
+    "category": "D",
+    "question": "Conduciendo un autobús, a la vista de esta señal, debe saber que...",
+    "answers": [
+      "se debe buscar otro itinerario, la señal prohíbe el acceso a los autobuses.",
+      "se puede continuar la marcha, solo prohíbe la entrada a los turismos.",
+      "se puede continuar la marcha, solo prohíbe la entrada a los turismos y a las motocicletas."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-0a45bad81586335b23eb7ba7ecc3551f.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "7eff986e1c0bc1cc2194",
+    "category": "D",
+    "question": "Con su autobús se prepara para adelantar a una motocicleta que debe realizar un desplazamiento lateral significativo, aunque no lo suficiente para invadir el carril adyacente. ¿Será necesario señalar el desplazamiento lateral?",
+    "answers": [
+      "Si, únicamente en el caso de vehículos de 2 ruedas.",
+      "No.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-71c6eb2e450b2e73504f3d7e8dcb7d70.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "037aef9f0152eaf3e695",
+    "category": "D",
+    "question": "Si por causas justificadas, no puede alcanzar con su autobús la velocidad mínima exigida y existe peligro de alcance con los vehículos que circulan por detrás, ¿qué debe hacer?",
+    "answers": [
+      "Seguir circulando hasta llegar a su destino con la señal de emergencia encendida.",
+      "Utilizar las luces indicadoras de dirección con señal de emergencia.",
+      "Detener el vehículo en la parte derecha de la calzada."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-809b66b5e3319c0085aeb465f77d1a1f.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8c3237d059f369a7fa2a",
+    "category": "D",
+    "question": "Para conservar el motor en buen estado es mejor…",
+    "answers": [
+      "Llevarlo al taller, únicamente cuando se ha averiado.",
+      "iniciar la marcha del vehículo inmediatamente después de encender el motor, y acelerar en vacío para llegar a la temperatura optima rápidamente.",
+      "hacer las revisiones periódicas según indique el fabricante."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-9bf54e4e8892e4e73af34020a0e17b56.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "25871d295689d60ff4c3",
+    "category": "D",
+    "question": "La etiqueta europea que llevan los neumáticos nuevos con información sobre aspectos medioambientales y de seguridad, ¿qué permite?",
+    "answers": [
+      "Conocer la velocidad y la carga máxima que soporta el neumático.",
+      "Comparar la calidad, el rendimiento y la eficiencia de los neumáticos.",
+      "Conocer la vida útil, expresada en kilómetros, de cada neumático."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-c0152a33583a1b500aade281c86b78aa.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "38a2b4745b0a541c1c53",
+    "category": "D",
+    "question": "Conduciendo su autobús pretende adelantar a un turismo que circula a 90 km/h. en una vía para automóviles. ¿Puede hacerlo?",
+    "answers": [
+      "Sí, haciéndolo en el menor tiempo y espacio posible.",
+      "No, en ningún caso.",
+      "Sí, superando en 20 Km/h. la velocidad a la que circula el turismo."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-76631f398a3e3d805c7e502939bf13f4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6fc7c1dc369dfa97a81c",
+    "category": "D",
+    "question": "Si durante una semana conduce su autobús durante 32 horas, ¿Cuántas horas como máximo podrá conducir la siguiente semana?",
+    "answers": [
+      "58 horas.",
+      "56 horas.",
+      "90 horas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-fc2879aa05ed5fe5017450548a66b8ca.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "cb022f6164c43866f21e",
+    "category": "D",
+    "question": "Un autobús y un conjunto de vehículos llegan a la vez a un estrechamiento que no permite el cruce simultáneo. A falta de señalización, ¿quién debe dar marcha atrás?",
+    "answers": [
+      "El conjunto de vehículos.",
+      "El que tenga menor dificultad de maniobra.",
+      "El autobús."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-d8f99c1f5887959a14de6be71be8cb8d.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "09ed483191dafc227eb7",
+    "category": "D",
+    "question": "Si un autobús tiene una longitud de 13 metros y circula por una autovía fuera de poblado, con tres carriles en cada sentido, ¿le estará permitido utilizar el carril situado más a la izquierda?",
+    "answers": [
+      "No, porque tiene una longitud superior a los 7 metros.",
+      "Si, cuando las circunstancias del tráfico o de la vía lo aconsejen y no entorpezca la marcha de otro vehículo.",
+      "No."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-92955d4e77d06822d3cf2fa0ce74f9e7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f2d39c5b0e9db2cad384",
+    "category": "D",
+    "question": "En los transportes públicos regulares de uso especial para escolares por carretera, ¿Cuándo será obligatoria la presencia de un acompañante en el vehículo?",
+    "answers": [
+      "Cuando como mínimo, la tercera parte de los viajeros sean menores de 12 años.",
+      "Siempre.",
+      "Cuando transporte alumnos de un centro de educación especial."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-2bf6f18da7d71e6da4708b4e829ba9d0.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d679963a2368ac2db5e5",
+    "category": "D",
+    "question": "¿Qué tasa de alcohol, de las enumeradas a continuación, no estarán permitidas para un conductor de autobús escolar?",
+    "answers": [
+      "0,05 miligramos de alcohol por litro de aire expirado.",
+      "0,10 miligramos de alcohol por litro de aire expirado.",
+      "0,20 miligramos de alcohol por litro de aire expirado."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-8de7125635706b39cc8cca53793f962c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f88d0e9fbc68433732fc",
+    "category": "D",
+    "question": "¿Cuál es la misión de la bomba de refrigeración?",
+    "answers": [
+      "Compensar los momentos en que exista una presión inferior a la recomendada, reduciendo sobrepresiones.",
+      "Reducir las pérdidas de carga en el circuito de refrigeración.",
+      "Activar la circulación del líquido refrigerante."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-48263e9c65042fb25801541566da12e7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e20f162481da05bc21f5",
+    "category": "D",
+    "question": "Conduce un autobús de 11 metros de largo por un camino fuera de la ciudad con un carril en cada sentido, detrás de otro autobús que pretende adelantar. ¿Qué separación mínima debe dejar entre los dos?",
+    "answers": [
+      "La que permita detener al autobús en caso de frenado brusco y que a su vez me permita adelantar al vehículo de delante.",
+      "50 metros.",
+      "La que permita detener el autobús en caso de frenada brusca sin colisionar con el de delante."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-79059ea54e5904b12c1d46862cc927c5.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a436556acc636d35f913",
+    "category": "D",
+    "question": "¿Cuándo se aplicara la normativa sobre las condiciones de seguridad en el transporte escolar y de menores en un transporte publico regular de viajeros de uso general pro carretera?",
+    "answers": [
+      "Cuando al menos la mitad de las plazas del vehículo estén previamente reservadas a menores de 16 años.",
+      "Cuando al menos la mitad de los viajeros sean menores de edad al comienzo del curso escolar.",
+      "Cuando al menos la tercera parte de los viajeros sean menores de 16 años."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-c350b384b7f6fe222ddc3727314c6541.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a071ad04ea0e268e7234",
+    "category": "D",
+    "question": "En relación al consumo de alcohol, los conductores profesionales deben saber que...",
+    "answers": [
+      "se toma en pequeñas cantidades y no es peligroso para la conducción.",
+      "sus efectos desaparecen antes que los del café u otro estimulante.",
+      "es una causa frecuente de accidentes de tráfico, muchos de ellos mortales."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-1c036141eb4ecd27c5d5e78bba4287ff.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9702abc475ffbfbbf4b8",
+    "category": "D",
+    "question": "En los vehículos para el transporte de pasajeros, ¿es obligatorio colocar un cartel dentro del autobús indicando que existe un libro de reclamaciones?",
+    "answers": [
+      "Sólo si el servicio es discrecional.",
+      "No.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-a0c7ad5ca248745cf9e496cdeb3af949.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8cd1f48309f57b72f991",
+    "category": "D",
+    "question": "¿Qué tipo de freno es el de la fotografía?",
+    "answers": [
+      "De tipo neumático",
+      "De disco.",
+      "De tambor."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-30fc51305851adafba6492fb41558ef7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3d2f48c1f65220cc7474",
+    "category": "D",
+    "question": "Si circulando con su vehículo presencia un accidente de tráfico, siguiendo la regla PAS, ¿Cuál será la primera tarea a realizar?",
+    "answers": [
+      "Señalizar la zona con el objetivo de proteger tanto a las víctimas como a los auxiliadores.",
+      "Avisar a los servicios de emergencia.",
+      "Socorrer a los heridos."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-7344f32a4d49dd6443c6dc9eeb7ff414.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3a2050a7f67a99bb2580",
+    "category": "D",
+    "question": "¿Cuál es la masa máxima autorizada por eje motor simple de clase II (autobuses interurbanos)?",
+    "answers": [
+      "16 toneladas.",
+      "13 toneladas.",
+      "12,6 toneladas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-2c6de752cba1ef916420e967c50d8691.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "085c0b909b185a932cba",
+    "category": "D",
+    "question": "El grado de alcoholemia suele llegar al nivel máximo…",
+    "answers": [
+      "entre 30 y 90 minutos después de haber ingerido la última copa.",
+      "inmediatamente después de tomar la última copa.",
+      "dos horas después de haber tomado la última copa."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-959d0d65cd1a7a97934dd959cead155e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5b83276de6e47536dd56",
+    "category": "D",
+    "question": "Si usted es el conductor y titular de un autobús destinado al transporte colectivo de viajeros, deberá someterse a la primera inspección técnica periódica…",
+    "answers": [
+      "dentro del primer año, a partir de la fecha de matriculación.",
+      "dentro de los 6 meses, a partir de la fecha de matriculación.",
+      "a los dos años de la fecha de matriculación."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-b10543546dc8f53d1c54214b60cc30bc.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "338ba662069e2e89b2a1",
+    "category": "D",
+    "question": "Un autobús circula por un carril reservado para autobuses y en una intersección observa este semáforo. ¿Qué debe hacer si pretende continuar de frente?",
+    "answers": [
+      "Continuar la marcha sin detenerse.",
+      "Girar a la derecha o a la izquierda, porque el semáforo obliga a ello.",
+      "Detenerse, porque prohíbe el paso igual que un semáforo con una luz roja no intermitente."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-f0f1fe2d3d065b81174cc523846ff950.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "db6c2cf3339e31d43d3d",
+    "category": "D",
+    "question": "En un extremo del cigüeñal hay un volante. ¿Para qué sirve?",
+    "answers": [
+      "Para disminuir las revoluciones del motor.",
+      "Para aumentar las revoluciones del motor.",
+      "Para vencer los puntos muertos por los que pasan los pistones."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-d68a56380f7c7d447c9a817279835951.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1d8630365a7d470068b4",
+    "category": "D",
+    "question": "Automóvil destinado al transporte de personas de más de 9 incluido el conductor, compuesto por dos partes rígidas unidas entre sí por una sección articulad, es la definición de:",
+    "answers": [
+      "Grupo de vehículo o tren de carretera",
+      "Vehículo articulado",
+      "Autobús articulado"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-9e044fdde11e3c90133054336718194f.JPG",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d32bf666c4560147629a",
+    "category": "D",
+    "question": "Como norma general, un autobús, ¿puede avanzar por la derecha un vehículo que circula más lentamente por el carril de la izquierda?",
+    "answers": [
+      "No.",
+      "Sí, porque la vía tiene dos carriles por el mismo sentido.",
+      "Sí, porque el carril de la derecha está libre."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-9019aa91f7d9a1593258a69efcb3c471.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "80230544200d2c474d7a",
+    "category": "D",
+    "question": "Si la longitud del autobús que conduce es superior a 6 metros, ¿deberá llevar las luces de posición laterales?",
+    "answers": [
+      "Sí, como mínimo dos de color amarillo auto.",
+      "Sí, como mínimo cuadro de color amarillo auto.",
+      "No, ya que estas luces son opcionales."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-72efba9c1ff061a9381e312d0aaafc46.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b16b1c4dc8266062c488",
+    "category": "D",
+    "question": "Un autobús cuya longitud es de 13,50 metros, ¿debe llevar la señal V-6 de Vehículo Largo?",
+    "answers": [
+      "Sí, porque su longitud rebasa los 12 metros.",
+      "Solo si realiza servicios discrecionales o regulares interurbanos.",
+      "No, porque su longitud no llega a los 14 metros."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-8b139b638361a711bb8552f02677b45c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "2c1f839588e6893f9698",
+    "category": "D",
+    "question": "¿Cuándo se deberán cambiar las escobillas del limpia-parabrisas de un autobús?",
+    "answers": [
+      "Cuando se rompa el soporte de las gomas.",
+      "Cada 6 meses.",
+      "Cuando se observe que las gomas están endurecidas o en mal estado."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-c3e4fad7f5c74815d12d70bf984db978.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e5e04212624a8f3b8740",
+    "category": "D",
+    "question": "En el transporte escolar y de menores, cuando sea su presencia obligatoria, ¿qué deberá conocer el acompañante?",
+    "answers": [
+      "El funcionamiento de los elementos de ocio del vehículo.",
+      "El funcionamiento de los mecanismos de seguridad del vehículo.",
+      "El parentesco de las personas encargadas de recoger a los menores."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-becd31fd0f0e611c1e4f970defc621e8.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c4de24c7d3845b2435e0",
+    "category": "D",
+    "question": "Si mantiene los neumáticos a la presión adecuada, ¿Qué conseguirá?",
+    "answers": [
+      "mejorar la adherencia.",
+      "aumentar el consumo de carburante del motor.",
+      "reducirá su duración."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-52c992189eeeb702b41896daa6f43cbf.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b9c2eb9f4d5f37f242de",
+    "category": "D",
+    "question": "Si el autobús que conduce dispone de un sistema ABS y en el momento de efectuar la frenada de emergencia, nota que el pedal de freno comienza a vibrar ¿Qué deberá hacer?",
+    "answers": [
+      "Levantar el pie inmediatamente hasta que termine la vibración.",
+      "Mantener apretado el pedal de freno hasta que el vehículo se detenga.",
+      "Levantar el pie y volver a pisar el pedal repetidas veces, de forma alternada."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-147457770faca81cfcefe3d56a033012.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a71eeca53b1574c7ade1",
+    "category": "D",
+    "question": "Un autobús destinado al servicio público de viajeros, ¿deberá llevar iluminación en el interior del habitáculo?",
+    "answers": [
+      "No, ya que es opcional.",
+      "Únicamente si circula entre la salida y la puesta del sol.",
+      "Sí, es obligatorio."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-e810a52221ade048ec2d62cdacc89357.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c1375b180e25a93ff99a",
+    "category": "D",
+    "question": "Como norma general, ¿está permitido circular con un autobús con remolque si la longitud total del conjunto es de 19 metros?",
+    "answers": [
+      "No.",
+      "Únicamente si el autobús es rígido y el remolque ligero.",
+      "Sí."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-4f321840ba8eb630f8522efd61b8f1c9.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ac7a4928a4ce23dd0d49",
+    "category": "D",
+    "question": "Si usted conduce un autobús, en cuyo caso debe circular a velocidad moderada e incluso, si es necesario, detener el vehículo…",
+    "answers": [
+      "Cuando se conduce en una acera con suelo antideslizante.",
+      "En las inmediaciones de hospitales y residencias geriátricas.",
+      "Cerca de los pasos de peatones no regulados por semáforos."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-c7ae2de4880a4924183253d60c3793b4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4d208cffd405574d82c6",
+    "category": "D",
+    "question": "¿Cuándo se producen más accidentes de tráfico con víctimas mortales?",
+    "answers": [
+      "Los días laborables a primera hora de la tarde.",
+      "Los fines de semana.",
+      "Los lunes."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-2e845d79d3844700f05846bf27a17c19.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c83ba7a2017e321bf198",
+    "category": "D",
+    "question": "Delante de un accidente de tráfico lo más correcto será…",
+    "answers": [
+      "abandonar rápidamente el lugar.",
+      "abstenerse, no hacer nada.",
+      "valorar el estado de los heridos, estableciendo prioridades e intentando mantener el orden en el lugar del accidente."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-36e1e5940c3fe296516cee969be5c159.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8a0100f71033ce9e599f",
+    "category": "D",
+    "question": "En un semáforo reservado a los autobuses de líneas regulares, la franja blanca iluminada intermitentemente, significa lo mismo que la luz amarilla fija de un semáforo convencional cuando…",
+    "answers": [
+      "la franja blanca está en posición horizontal.",
+      "la franja blanca está en posición vertical u oblicua.",
+      "La franja blanca està en posició vertical o horitzontal."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-96bc0f354c20d3e6bd6d1ff25d98b963.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d78ea9ab7d84894a09e2",
+    "category": "D",
+    "question": "En caso de lluvia, ¿es conveniente utilizar el freno eléctrico?",
+    "answers": [
+      "Sí, porque gana eficacia.",
+      "Para la utilización del freno eléctrico son indiferentes las condiciones climatológicas.",
+      "Sí, pero lo utilizaremos con precaución sin activar todos los puntos de golpe."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-93a159a7dc4f36fc9012ce5c6f7d9d8e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e386f1f05dc4482b8bd8",
+    "category": "D",
+    "question": "Con el objetivo de hacer obras en la calzada, se ha habilitado un carril en sentido contrario al habitual. Como norma general, ¿un autobús podrá circular por él?",
+    "answers": [
+      "No.",
+      "Sí.",
+      "Sí, siempre que transporte pasajeros."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-876c8bccb5e81ba4a250ae561b58a602.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "dfe7c19901139c4ef890",
+    "category": "D",
+    "question": "En un paso estrecho coincide un autobús con un turismo que circula en sentido contrario. ¿Qué vehículo pasará primero si no existe una señal que establezca prioridad?",
+    "answers": [
+      "El turismo.",
+      "El autobús.",
+      "El primero que haya entrado."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-2153a6993f4453a0f0cf3d9e35131a38.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "270033dcab8b57947fed",
+    "category": "D",
+    "question": "Un autobús, que circula por un camino de tierra, quiere incorporarse a una vía pavimentada por donde circula un turismo que se acerca por su izquierda. ¿Quién tendrá que ceder el paso?",
+    "answers": [
+      "El conductor del vehículo que tenga que retroceder menos distancia hasta un apartadero",
+      "El conductor del autobús, si no hay señalización.",
+      "El conductor del turismo porque se acerca por la izquierda"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-ee19e6b212c814561de5978f15e2abec.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f49715cabc07d4a6446c",
+    "category": "D",
+    "question": "Un autobús coincide en un puente que no permite el paso simultáneo, con un camión que circula en sentido contrario. Si el conductor del autobús vio a la entrada esta señal, ¿quién deberá retroceder?",
+    "answers": [
+      "El conductor del autobús.",
+      "El conductor del camión.",
+      "El que tenga que recorrer menor distancia marcha atrás."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-3354374fc923ac71366c9c6dfb4f04ab.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6209587ebc95c812b49a",
+    "category": "D",
+    "question": "Si conduce un autobús de M.M.A superior a 3.500 kg en poblado, ¿está obligado a mantener una separación mínima de 50 metros?",
+    "answers": [
+      "Únicamente en vías con un carril para cada sentido de la circulación.",
+      "Sí.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-381381dfadb69e39e8b5cf2c64c3cb02.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "209579494999e383192b",
+    "category": "D",
+    "question": "¿Qué elementos entran en rozamiento cuando se acciona el ralentizador eléctrico?",
+    "answers": [
+      "Las zapatas contra el tambor.",
+      "Ninguno, no existe rozamiento.",
+      "Las pastillas contra los discos."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-41dc9bbff56f4fc412a49c6fc1845203.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "00a0065d710f784541d0",
+    "category": "D",
+    "question": "Instala un porta esquís en la parte posterior de su autobús que oculta las luces de posición. En estas circunstancias...",
+    "answers": [
+      "no puede circular.",
+      "deberá señalizar el porta esquís con un panel reflectante para poder circular.",
+      "solo está permitida la circulación durante el día."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-1d818eac4ac93c0f3a32c2cb1d014fb6.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "78d841d6435fbf50f048",
+    "category": "D",
+    "question": "Como norma general y en condiciones normales de circulación, a un autobús de 7.500 kg. de M.M.A., ¿le está permitido circular por el arcén?",
+    "answers": [
+      "Solo en calzadas con doble sentido y dos carriles delimitados por marcas viales.",
+      "No.",
+      "Sí."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-8d423fa8c00d23da00d3167e36609905.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f6786e69b6c90e2f16c6",
+    "category": "D",
+    "question": "Si debido a una avería en el aire acondicionado de su autobús, el calor fuera tal que los pasajeros formularan una protesta, ¿podría realizar el servicio contratado circulando con la puerta delantera abierta?",
+    "answers": [
+      "No, está prohibido circular con las puertas abiertas.",
+      "Sí, siempre que se trate de un servicio urbano.",
+      "No, si incluye en su ruta zona interurbana."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-f266ffb01feb2681ef45d303b0d6abf9.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "21d6b670f55f36a4dc08",
+    "category": "D",
+    "question": "El titular de un permiso de conducción de la clase D, ¿puede realizar un transporte escolar o de menores?",
+    "answers": [
+      "Sí, si mantiene la vigencia de su permiso de conducción.",
+      "No; es necesaria, además, la obtención de una autorización especial.",
+      "Solo si además es titular de un permiso de conducción de la clase C."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-9193ea3dfc490338442bf079e9f343dc.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5be3de8271d00fd38192",
+    "category": "D",
+    "question": "Si conduce un autobús destinado al transporte de viajeros de más de nueve plazas, ¿cuál es la tasa máxima de alcohol por litro de aire espirado que no podrá rebasar?",
+    "answers": [
+      "0,15 miligramos de alcohol.",
+      "0,30 miligramos de alcohol.",
+      "0,25 miligramos de alcohol."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-35008fe022014cf6389b3aae91b347df.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "0a494f0af6af482469d2",
+    "category": "D",
+    "question": "Si estaciona su autobús durante la noche en el arcén de una travesía insuficientemente iluminada, ¿con qué luz deberá señalizarlo?",
+    "answers": [
+      "Con las luces de posición.",
+      "Con ninguna, porque está fuera de la calzada.",
+      "Con las luces de cruce y de posición."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-c88754b29bfe6de0bd1204c7608c23f4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5093f4d629f7759b4962",
+    "category": "D",
+    "question": "Conduce un autobús por el carril derecho de una autovía, detrás de una motocicleta a la que pretende adelantar. ¿Le está permitido hacerlo si las circunstancias del tráfico no lo impiden?",
+    "answers": [
+      "Sí, pero únicamente si al adelantar no rebasa la velocidad de 90 km/h.",
+      "Sí, en todo caso.",
+      "Sí, pero únicamente si no rebasa la velocidad de 100 km/h."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-ab6956331a304405ec407e491e732b43.JPG",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "99aecd224174ada07ff7",
+    "category": "D",
+    "question": "Si por razones de emergencia, se ve obligado a circular con su autobús por una autovía a velocidad anormalmente reducida, ¿qué debe hacer?",
+    "answers": [
+      "Encender las luces de emergencia y seguir circulando hasta llegar a su destino.",
+      "Abandonar la autovía por la primera salida.",
+      "Detener el autobús en el lado izquierdo de la calzada."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-9d1395d47264817fd7ebe800534ef29c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e65ec1585715f3f14e89",
+    "category": "D",
+    "question": "En caso de que su autobús necesita utilizar dos baterías de 12 voltios, ¿Cómo deben estar conectados a sus terminales?",
+    "answers": [
+      "El negativo de la batería con el negativo de la otra.",
+      "El positivo de una batería a la masa negativa y el otro conectado a la alimentación.",
+      "El positivo de la batería con un negativo de la otra."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-61a117aae214920ad316f4bf76d46626.png",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "03a34a625128e155bfea",
+    "category": "D",
+    "question": "De las distintas estructuras de la cubierta de un neumático, ¿cuál es la más empleada?",
+    "answers": [
+      "La radial.",
+      "La maciza.",
+      "La diagonal."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-c5eff354bba646850a7a39fd07a50d7c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "fd8a5326238df11aa089",
+    "category": "D",
+    "question": "Se presencia un accidente de tráfico en una vía pública, ¿qué debe hacer?",
+    "answers": [
+      "No hay prisa, guarde la calma y establecer un orden de preferencia de acuerdo a la situación.",
+      "Aparcar el coche en el camino de entrada y dejarlo con el motor encendido.",
+      "No parar y continuar hasta el centro de salud más cercano para pedir ayuda."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-95a19b91e32babf5b015ae50c9af775e.JPG",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "260f97bdb5f051b553a4",
+    "category": "D",
+    "question": "¿Cuál será la velocidad máxima que no deberá sobrepasar, si conduce un autobús por una autovía, fuera de poblado, y que transporta pasajeros que viajan de pie?",
+    "answers": [
+      "90 kilómetros por hora.",
+      "80 kilómetros por hora.",
+      "100 kilómetros por hora."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-2819478fb74445bbf80af6f69ecfbe95.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "046b52bd6fe2ab9f2f69",
+    "category": "D",
+    "question": "Circula por poblado conduciendo su autobús y quiere adelantar a un taxi que se encuentra detenido. ¿Qué separación lateral debe mantener con el mismo?",
+    "answers": [
+      "1,50 metros al menos.",
+      "Dos metros, por ser el autobús un vehículo voluminoso.",
+      "Una separación proporcional a la velocidad y la anchura y características de la calzada."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-b47b7dbac5b7fd3607602751f25f728a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "76dc4fa88a859d0f54b6",
+    "category": "D",
+    "question": "En un neumático nuevo, la etiqueta de la imagen proporciona información sobre aspectos medioambientales y de seguridad. ¿Qué información incluye, entre otras, esta etiqueta?",
+    "answers": [
+      "Materiales reciclables empleados en su fabricación.",
+      "Vida media del neumático en ambientes extremos.",
+      "Nivel de ruido exterior de la rodadura."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-46724ee567f7d32471a7e27f6a3a635e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c4700e030cd12f8564ef",
+    "category": "D",
+    "question": "Como norma general, ¿está obligado a mantener una separación mínima de 50 metros con el vehículo que le precede si la M.M.A de su autobús es superior a 3.500 kg.?",
+    "answers": [
+      "No.",
+      "Solo en vías urbanas que no tengan carril reservado para la circulación de autobuses.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-5a13286e5fb8df0c84acd3a6956ed179.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1d24b79cb2ed67a90d10",
+    "category": "D",
+    "question": "En el caso que el accionamiento del embrague del autobús sea hidráulico, ¿Deberá revisar el nivel de líquido?",
+    "answers": [
+      "Sí, y comprobar que el nivel de líquido se encuentra entre las marcas de máximo y mínimo.",
+      "Sí, y comprobar si el depósito está perdiendo líquidos.",
+      "Únicamente cuando notemos que los engranajes de la caja de cambios rascan al apretar el pedal de embrague."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-4de8d807a7131344948e55aefe3c1409.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f6b0fbfb3563e0c1b5d6",
+    "category": "D",
+    "question": "La luz que producen las lámparas del circuito de alumbrado, ¿cómo debe ser proyectada por el faro?",
+    "answers": [
+      "Con la dirección y las características necesarias para que la iluminación sea efectiva.",
+      "Emitiendo rayos en todas las direcciones.",
+      "De forma que emita por separado los rayos que salen lateralmente de los que salen frontalmente."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-91aba91bf7d43f9ddeedf2ec2ff66523.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b9823848230dcf801083",
+    "category": "D",
+    "question": "Para adelantar con su autobús a un ciclomotor, deberá ocupar el carril de sentido contrario, atravesando una línea longitudinal continua en un momento que no exista peligro, ¿será correcto efectuar el adelantamiento?",
+    "answers": [
+      "Si, excepto si existe una señal de curvas peligrosas.",
+      "No.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-1c9d3482b1c0736cc75ee0191d2dae8c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a327ba361e8ef2948d51",
+    "category": "D",
+    "question": "Si usted conduce un autobús y está involucrado en un accidente de tráfico, como regla general, ¿Qué documento certifica el derecho de los viajeros a la provisión que cubre el seguro obligatorio de los viajeros (SOV)?",
+    "answers": [
+      "El billete o título de transporte.",
+      "La póliza de seguro suscrito voluntariamente a cada pasajero.",
+      "El billete es también una póliza de seguro."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-89bca658c24bb338f3f4b1e34ea359fc.png",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e68fddb1db1c21a80d4b",
+    "category": "D",
+    "question": "Si conduce un autobús y realiza un transporte público discrecional de viajeros donde, al menos, las tres cuartas partes son menores de 16 años, debe saber que el acompañante...",
+    "answers": [
+      "nunca es obligatorio.",
+      "solo es obligatorio cuando el transporte sea de menores de un centro de educación especial.",
+      "siempre es obligatorio."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-9acb52c10c799f9f74421d8136cca567.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5b1c7904492b6f9f3af7",
+    "category": "D",
+    "question": "Conforme a la Ley de Ordenación del Transporte Terrestre, LOTT, ¿cómo pueden ser los transportes públicos de viajeros por carretera?",
+    "answers": [
+      "Regulares o discrecionales.",
+      "De viajeros o privados.",
+      "Interiores o de mercancías."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-81673767502445bda04046b9a037c913.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1c8e4ea20f865ac9fc11",
+    "category": "D",
+    "question": "En una autopista fuera de poblado, en condiciones normales, ¿a qué velocidad mínima deberá circular un autobús dotado con cinturones de seguridad y que no se dedique al transporte de menores?",
+    "answers": [
+      "45 kilómetros por hora.",
+      "60 kilómetros por hora.",
+      "50 kilómetros por hora."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-9a5b6584fc94fd431bdd0540074b4990.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8d59071de4dbbf1b5fc6",
+    "category": "D",
+    "question": "Entre las mejoras que proporciona un circuito de refrigeración cerrado y sellado, esta…",
+    "answers": [
+      "la disminución de perdida de líquido.",
+      "que no necesita el ventilador.",
+      "que el líquido refrigerante utilizado no necesita anticongelante a temperaturas bajo cero."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-86fc70fc54569ce63d1a358f0a8cfef1.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b5c91a35c0f6b2030450",
+    "category": "D",
+    "question": "El dispositivo de limitación de velocidad, ¿Qué clases de vehículos destinados al transporte de personas deberán llevarlo instalado?",
+    "answers": [
+      "Todos los vehículos de motor.",
+      "Todos los vehículos de motor que superen las 5 toneladas.",
+      "Todos los vehículos de motor de las categorías M2 y M3 de más de 9 plazas incluyendo la del conductor."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-c1639fd351081fdd22e3492a52aa5dbf.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e4805033f91f91b4b8ae",
+    "category": "D",
+    "question": "En un autobús, teniendo en cuenta la normativa sobre condiciones de seguridad en el transporte escolar y de menores, ¿en qué caso será obligatoria la figura del acompañante?",
+    "answers": [
+      "Cuando en un transporte discrecional, la mitad, al menos, de los viajeros son menores de 16 años.",
+      "Cuando al menos el 50% de los viajeros sean menores de 12 años.",
+      "Cuando en un transporte regular, la tercera parte, o más, de los viajeros son sean menores de 18 años."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-7351c35013530dd29a79339b1eaea714.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f7ae816ce43e87330d1e",
+    "category": "D",
+    "question": "Como norma general, no se permite la circulación de autobuses interurbanos de dos ejes, la MMA de los cuales sea superior a…",
+    "answers": [
+      "25 toneladas.",
+      "28 toneladas.",
+      "19 toneladas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-175b46284c7cb3e9f1eec9684340f495.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "82718e4ab395b0cbf154",
+    "category": "D",
+    "question": "En el transporte público de viajeros en autobús, ¿Es obligatorio que todos los pasajeros estén cubiertos con el seguro obligatorio de los viajeros (SOV)?",
+    "answers": [
+      "Sí.",
+      "Sólo cuando se trata de un servicio interurbano.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-ea122cd1b800af359f52ff88471b9db1.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "cc9ac557eabaad24b97c",
+    "category": "D",
+    "question": "En una autopista, un autobús circula por un carril adicional circunstancial. En condiciones normales de circulación y como norma general, ¿a qué velocidad deberá circular?",
+    "answers": [
+      "A una velocidad máxima de 80 km/h y a una mínima de 60 km/h.",
+      "A una velocidad máxima de 90 km/h y a una mínima de 60 km/h.",
+      "A una velocidad máxima de 90 km/h y a una mínima de 50 km/h."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-6a8b437651da0d8fcde4654f1b2ce616.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f40aad9ae08196bb6f44",
+    "category": "D",
+    "question": "Un autobús llega a un estrechamiento que no permite el paso simultaneo de dos vehículos, en ese instante observa que un camión circula en sentido contrario. Si no está señalizada la preferencia de paso…",
+    "answers": [
+      "El camión deberá retroceder.",
+      "El autobús deberá retroceder.",
+      "Deberá dar marcha atrás aquel que deba recorrer menor distancia."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-0f98f24cb025770928ba4bf07a0080a4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "041bacee880d39c2359b",
+    "category": "D",
+    "question": "En un neumático nuevo, la imagen de la etiqueta proporciona información sobre aspectos de seguridad y medioambientales. ¿Qué información incluye, entre otras, esta etiqueta?",
+    "answers": [
+      "Los materiales reciclables utilizados en su fabricación.",
+      "Adherencia en superficie mojada.",
+      "Vida media el neumático en condiciones ambientes extremas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-4cd7987ea8558ffb5bbd08897ea4560c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "7b1a38eefcdcf5b26113",
+    "category": "D",
+    "question": "El autobús que conduce ha superado favorablemente la inspección técnica periódica. ¿Debe llevar en el vehículo el informe de inspección facilitado por la estación ITV?",
+    "answers": [
+      "Sí, y exhibirlo ante los agentes de tráfico que lo soliciten.",
+      "Solamente si durante la inspección se ha detectado algún defecto leve.",
+      "No, basta con llevar el distintivo autoadhesivo en el parabrisas delantero."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-47af3db4e1db0025dd1e89144787edd5.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "833f68c25b51416a8dd1",
+    "category": "D",
+    "question": "¿En qué clase de autobuses no está autorizado transportar viajeros de pie?",
+    "answers": [
+      "En los autobuses de largo recorrido.",
+      "En los autobuses urbanos.",
+      "En los autobuses de corto recorrido."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-7dda469a3ea844c679fac50113e87f14.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "43c7f57f611e0b09f625",
+    "category": "D",
+    "question": "Si al realizar la inspección técnica periódica del autobús, el resultado es desfavorable, el vehículo…",
+    "answers": [
+      "deberá pasar la revisión en una estación ITV en un plazo máximo de 15 días.",
+      "quedará inutilizado para circular, excepto para trasladarlo al taller y volver a pasar la ITV.",
+      "deberá ser reparado y presentado en una estación ITV diferente."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-5130b5e59e2e035bdd2292c1563170d7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b9d07f1f5e16ea170450",
+    "category": "D",
+    "question": "Como regla general, la antigüedad que no podrá superar, en el inicio del año escolar, un vehículo destinado al transporte público regular de una escuela especial, es de…",
+    "answers": [
+      "Diez años después de la fecha de la primera matriculación.",
+      "Dieciséis años después de la fecha de la primera matriculación.",
+      "Seis años después de la fecha de la primera matriculación."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-b20946854f636118f723dca641b1ba2b.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1f95f820fddb98554fe7",
+    "category": "D",
+    "question": "Si se enciende permanentemente el piloto del circuito de aceite, nos indica que:",
+    "answers": [
+      "Hay demasiada presión en el circuito.",
+      "La presión es correcta.",
+      "Hay poca presión en el circuito."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-56c779db073ecd4017aa3a640f460c50.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "38f221d4fc464e4d174c",
+    "category": "D",
+    "question": "En un paso estrecho y sin señalizar, llegan al mismo tiempo un autobús de transporte colectivo de viajeros y en sentido contrario, un carro tirado por animales. ¿Qué vehículo pasará primero?",
+    "answers": [
+      "El carro, por tener especial dificultad de maniobra.",
+      "El autobús, por llevar personas.",
+      "El que tuviera que dar marcha atrás mayor distancia."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-a2d51782e8429f27e528adee2e5bcd0c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4f2eb0520e2f4ed11732",
+    "category": "D",
+    "question": "Las luces de gálibo de un autobús se utilizaran…",
+    "answers": [
+      "Siempre que se circule.",
+      "Siempre que estén activadas las luces de carretera y las antiniebla delanteras.",
+      "Siempre durante la salida y la puesto del sol."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-6767d0105ed600c2071f39e1e9234ee3.png",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e6e266c1df9d748e4411",
+    "category": "D",
+    "question": "En el caso de que el funcionamiento del embrague del autobús sea hidráulico, ¿dónde se encuentra situado el tapón para rellenar?",
+    "answers": [
+      "En una zona cerca del pedal de embrague.",
+      "En el soporte que sostiene el filtro de aire.",
+      "En la parte superior del motor al lado de la placa de presión del embrague."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-feca8bde267b236a98c2e85529e40f53.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "84422b1a21a576ded939",
+    "category": "D",
+    "question": "Un autobús rígido de dos ejes, con una longitud de 13,50 metros, ¿puede llevar instalado en la parte posterior algún accesorio desmontable?",
+    "answers": [
+      "Si, únicamente si el conjunto de autobús y accesorio no sobrepasa los 14 metros de longitud.",
+      "No.",
+      "Sí."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-f7262d7f9d86d8ff57588a57ac9531b1.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "01209c6f92cd2a469c65",
+    "category": "D",
+    "question": "Los autobuses deben de tener subscrita un seguro obligatorio de viajeros (SOV). ¿Qué daños corporales cubre en caso de accidente?",
+    "answers": [
+      "Únicamente los daños de los pasajeros.",
+      "Únicamente los daños del conductor.",
+      "Tanto los del conductor como los de los viajeros."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-457898dbcb6466af3687b6b3739be3c1.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "61c131da626ff68b04c0",
+    "category": "D",
+    "question": "Conduce un conjunto de vehículos, formado por un autobús y su remolque, cuya longitud total es de 11 metros. ¿Le está permitido circular por una vía a cuya entrada se encuentre esta señal?",
+    "answers": [
+      "Sí, esta señal solo afecta a camiones.",
+      "Solo si la longitud del autobús, sin contar la del remolque, es inferior a 10 metros.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-3e96d667aa4301c8a06c8edea76cc671.png",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9f4e8825a6eb51a6c232",
+    "category": "D",
+    "question": "¿Qué elemento extrae el carburante del depósito en un motor diesel?",
+    "answers": [
+      "El pistón, por succión.",
+      "La bomba de inyección.",
+      "La bomba de alimentación."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-adefe5190c23195a4a845c3aed3a4fef.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "508d8182de4f536c7b7f",
+    "category": "D",
+    "question": "Cuándo revise el nivel de aceite del motor, deberá estar en…",
+    "answers": [
+      "caliente.",
+      "templado.",
+      "frio."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-9b3e52ca8b005d4429b73e8e44994636.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9c87cf73074c6d6b4e83",
+    "category": "D",
+    "question": "Si conduce un autobús con remolque ligero, en una vía fuera de poblado con tres carriles para el mismo sentido y el conjunto supera los siete metros, ¿por qué carriles puede circular?",
+    "answers": [
+      "Por el derecho y cuando las circunstancias del tráfico o de la vía lo aconsejen, por el inmediato.",
+      "Por cualquiera de los tres carriles.",
+      "Solamente por el carril derecho."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-549a94630495a68bb57794ce9deebd8d.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1ccd65026d91f8a0ed3b",
+    "category": "D",
+    "question": "Como norma general, ¿está obligado a mantener una separación mínima de 50 metros con el vehículo que le precede si su autobús tiene una longitud total de más de 10 metros?",
+    "answers": [
+      "Sí.",
+      "Solo en vías interurbanas con dos o más carriles en el mismo sentido de circulación.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-61040d3435cd2374e5515f3208581d2f.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5680cc8debc4acf7baea",
+    "category": "D",
+    "question": "Si conduce un autobús que arrastra un remolque ligero por un autopista, fuera de poblado, ¿Qué velocidad máxima no podrá superar, incluyendo los adelantamientos?",
+    "answers": [
+      "90 kilómetros por hora.",
+      "100 kilómetros por hora.",
+      "80 kilómetros por hora."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-d4733375294db9cd496010531478ac7d.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "0a54222fc4e94fe49679",
+    "category": "D",
+    "question": "Conduce un autobús en servicio regular cuyo recorrido no supera los 50 km. ¿Cual es su tiempo máximo de conducción en dos semanas consecutivas?",
+    "answers": [
+      "90 horas.",
+      "70 horas.",
+      "El que establece las normas laborales, pero no las de conducción y descanso."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-b32cf9ffc05401dc9933853190470836.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4eb6d2522dfa4bd1df0e",
+    "category": "D",
+    "question": "El cárter que contiene el aceite para lubricar el motor se encuentra en...",
+    "answers": [
+      "la parte delantera del motor.",
+      "la parte inferior del motor.",
+      "la parte superior del motor."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-37d4e31634e1f0339317c615c02a4af6.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "bda1512c751c47332b26",
+    "category": "D",
+    "question": "Si conduce un autobús articulado de tres ejes, no le estará permitido circular si su MMA excede de…",
+    "answers": [
+      "18 toneladas.",
+      "25 toneladas.",
+      "28 toneladas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-7bf4466182cbbc42791e25a294654bdf.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e87b7f374799fc8f24a8",
+    "category": "D",
+    "question": "Si durante una prueba de alcoholemia, supera el máximo permitido, un agente de tráfico, ¿podrá hacerle una segunda prueba para contrastarla con la primera?",
+    "answers": [
+      "No.",
+      "Solo si la segunda prueba se realiza en un centro médico.",
+      "Si, pasados al menos 10 minutos y si el conductor tiene síntomas evidentes de haber ingerido alcohol."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-c76dbe080fae5cb3a09597f263b8dd74.JPG",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "30ab17b028bf53ca5c0e",
+    "category": "D",
+    "question": "Una presión insuficiente en los neumáticos de su autobús ocasiona:",
+    "answers": [
+      "un aumento del consumo del combustible.",
+      "una disminución del consumo de combustible.",
+      "menos resistencia al rodamiento."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-404a41e2dc0bc6c3e1f07ec90fb7e692.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3e776f73a4d14e10c030",
+    "category": "D",
+    "question": "Para conducir un autobús con capacidad para 20 personas, incluido el conductor, que arrastra un remolque de 650 kg. de M.M.A, ¿qué permiso de conducción necesita, al menos?",
+    "answers": [
+      "El permiso de la clase D1E.",
+      "El permiso de la clase D.",
+      "El permiso de la clase DE."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-fb0dce55149c93733a1316839f95d91b.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "dfa633f9a7e2c7b38c63",
+    "category": "D",
+    "question": "¿Cada cuanto tiempo deberá pasar la inspección técnica periódica un autobús con 4 años de antigüedad?",
+    "answers": [
+      "Cada dos años",
+      "Cada año",
+      "Cada seis meses"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-93006ad9dd2fb757a70d053aef920d73.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "151b07f90491bf3999e6",
+    "category": "D",
+    "question": "¿En qué consiste el reglaje de los faros del sistema de alumbrado?",
+    "answers": [
+      "En regular adecuadamente la anchura de cada faro.",
+      "En ajustar, horizontal y verticalmente, el haz luminoso proyectado por los faros.",
+      "En comprobar que la orientación de los faros es la más baja posible."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-2343fb56bdebcdff544a8098f147181e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "61c822a4b6db1cc78aed",
+    "category": "D",
+    "question": "El aceite que lubrica el mecanismo del turbocompresor es...",
+    "answers": [
+      "de baja viscosidad, dado el elevado número de revoluciones por minuto que alcanza durante su funcionamiento.",
+      "el mismo que utiliza el motor.",
+      "de alta viscosidad (valvulinas), para poder soportar su temperatura de funcionamiento."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-71936c7aff82108ca59ed85b1c8c39fb.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5bcc539227035cab84e2",
+    "category": "D",
+    "question": "Entre otros, ¿qué documento deberá traer su autobús cuando vaya a pasar la inspección técnica periódica?",
+    "answers": [
+      "La tarjeta de inspección técnica de vehículos.",
+      "El justificante actualizado del pago del impuesto municipal.",
+      "El contrato de compraventa del vehículo."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-b1d32461e399fb955d54c5da2ba5dbd1.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e2dd8122dc267226dbae",
+    "category": "D",
+    "question": "De entre los accesorios, repuestos y herramientas que debe llevar todo vehículo de motor, ¿cuál es obligatorio que se encuentre a bordo de un autobús?",
+    "answers": [
+      "Lámparas de repuesto y las herramientas necesarias para cambiarlas.",
+      "Un equipo homologado de extinción de incendios.",
+      "Una rueda completa de repuesto o una rueda de uso temporal."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-445d48b4276fa371d20c6a8d7e4f756b.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "cb876098a17ba9dd7b4a",
+    "category": "D",
+    "question": "¿Qué sucede cuando un neumático tiene un nivel bajo de presión?",
+    "answers": [
+      "Reducción del consumo de combustible y mejora del agarre.",
+      "Nada, incluso es recomendable para circular por zonas urbanas.",
+      "Aumenta la deformación del neumático y el consumo de combustible."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-21fed4ce585457e7368d8776d54bd217.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "fb5a29d7af571242fd31",
+    "category": "D",
+    "question": "Si conduce un autobús articulado de 22.000kg de MMA, ¿en qué situación deberá guardar con el vehículo que le precede una distancia de seguridad de como mínimo 1,5 metros?",
+    "answers": [
+      "Al circular por un carril reservado para autobuses de carretera convencional.",
+      "Al circular por per un paso inferior sin intención de adelantar.",
+      "Al circular por una vía interurbana con un carril para cada sentido y sin que tenga intención de adelantar."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-606488bc1cf9d03406249b078b02d06a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b17ae146760a8dd043d4",
+    "category": "D",
+    "question": "¿Qué son los dispositivos ABS, ASR e ESP?",
+    "answers": [
+      "Materiales metálicos utilizados en la fabricación de motores.",
+      "Sistemas electrónicos de ayuda a la conducción.",
+      "Datos que aparecen en el flanco de los neumáticos."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoD/VT-2a8c46c37b7a30adc7b5b442ad348847.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "370727509638cd3872a8",
+    "category": "D",
+    "question": "Un autobús que lleva instalados cinturones de seguridad y no transporta menores, en una autovía fuera de poblado, ¿a qué velocidad máxima le está permitido circular durante un adelantamiento?",
+    "answers": [
+      "120 kilómetros por hora.",
+      "110 kilómetros por hora.",
+      "100 kilómetros por hora"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-82f3f437164f279d4b4c1a9415265529.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5e6886a2490c87482064",
+    "category": "D",
+    "question": "Dispone de dos baterias de 12 voltios. Si la tensión necesaria para accionar el motor de arranque es de 24 voltios, ¿cuál es la conexión más adecuada para conseguirlos?",
+    "answers": [
+      "El positivo de una batería con el negativo de la otra.",
+      "El negativo de una batería con el negativo de la otra.",
+      "El positivo de una batería a masa y el negativo de la otra conectado a energía."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-086ce2df896e5a26d6911fbf3e98dc65.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "0f091dc75d7c261921bf",
+    "category": "D",
+    "question": "Conduce un autobús y circula por una autovía, fuera de poblado, que dispone de tres carriles de circulación en el mismo sentido. A la vista de esta señal, ¿le está permitido avanzar?",
+    "answers": [
+      "Sí, pero únicamente si no tengo que invadir el tercer carril.",
+      "No.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-c9f1debf6bc2bf1debe1bee94fb810e6.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ac82f35d810fd3dff82c",
+    "category": "D",
+    "question": "Si conduciendo un autobús se ve implicado en un accidente y otras personas implicadas requieren su identificación, ¿está obligado a hacerlo?",
+    "answers": [
+      "Sí, si le parece conveniente.",
+      "No, sólo tiene que identificarse ante un agente de la autoridad.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-d668cbb63b367a2abc61b8ff8a7b09d6.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e2dc393aeb4390146d63",
+    "category": "D",
+    "question": "La regla PAS dispone las pautas básicas a seguir en caso de estar involucrado o presenciar un accidente de tráfico. ¿Qué orden de actuación establece dicha regla?",
+    "answers": [
+      "Proteger, Ayudar y Solicitar auxilio.",
+      "Socorrer, Avisar y Proteger.",
+      "Proteger, Avisar y Socorrer."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-6bc5539893f05f306f5dae512762a003.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4002d21c679bdf5a4ec1",
+    "category": "D",
+    "question": "¿De qué elemento forma parte el regulador que impide a un motor diesel superar la velocidad de rotación máxima prevista?",
+    "answers": [
+      "De la válvula de presión.",
+      "Del sistema avanzado de inyección.",
+      "De la bomba inyectora."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-2ed1a233d131d01858cfbc25c38f19b1.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b43f03edb1fefdf9619c",
+    "category": "D",
+    "question": "Si conduce su autobús durante 56 horas en una semana, ¿Cuánto será el tiempo máximo de conducción semanal que tendrá para la semana siguiente?",
+    "answers": [
+      "34 horas.",
+      "56 horas.",
+      "45 horas."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-13511fb174366f7592587786e6ee2039.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "837598e209a18e4c7856",
+    "category": "D",
+    "question": "Si conduce un autobús destinado al transporte publico discrecional de viajeros, ¿Es obligatorio tener alguna autorización, además del permiso de circulación?",
+    "answers": [
+      "No.",
+      "Sí, la autorización complementaria de transporte intermodal.",
+      "Sí, la autorización de transporte público."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-5606ba05872b92e29fb96a5fa6d37b27.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1aa009501ded659586f5",
+    "category": "D",
+    "question": "En la entrada de la vía por la que va a circular, se encuentra la señal de la imagen. ¿Cuál será la velocidad máxima que no podrá sobrepasar?",
+    "answers": [
+      "30 kilómetros por hora.",
+      "50 kilómetros por hora.",
+      "20 kilómetros por hora."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoD/VT-3ae43cef19bc6a7440593eb8c3e168bb.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a7b0ac104e65883f4bbe",
+    "category": "D",
+    "question": "En el transporte de menores de edad, el vehículo será identificado con una imagen distintiva (debe llevar uno en frente y otro en la parte trasera). ¿Dónde debe estar colocado el distintivo?",
+    "answers": [
+      "Dentro del vehículo de forma que sea visible desde el exterior.",
+      "Dentro del vehículo, de manera que sea visible para todos los pasajeros.",
+      "Fuera del vehículo, por encima de la placa de matrícula."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoD/VT-3a070a08651cd22832a7de4164395d18.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  }
+]

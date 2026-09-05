@@ -1,0 +1,3044 @@
+[
+  {
+    "id": "356d532987e6eb31611e",
+    "category": "C",
+    "question": "Si conduce un camión de 7000 kg de M.M.A por una calzada fuera de poblado con doble sentido de circulación y tres carriles en cada sentido, delimitados por líneas discontinuas, ¿por cuál de estos carriles me está permitido circular?",
+    "answers": [
+      "Únicamente por el carril derecho sin excepción.",
+      "Por el carril derecho, y de manera excepcional por los otros dos carriles.",
+      "Únicamente por el carril derecho, y excepcionalmente por el central."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-d8a070b372a464245f8a0c2cfb62a8dd.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d98d0c73451709135307",
+    "category": "C",
+    "question": "¿Se debe revisar periódicamente el nivel de líquido lavaparabrisas?",
+    "answers": [
+      "Sí, y se debe añadir una buena dosis de algún producto detergente.",
+      "Solamente cuando se observe un aumento anormal de la temperatura del motor.",
+      "Sí, y se debe comprobar que los orificios de salida hacia el parabrisas no estén obstruidos."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-60ab138364b4ff0913fd33a295fe78c3.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f0139eb46a9313013b2b",
+    "category": "C",
+    "question": "Se considera que se obstaculiza gravemente a la circulación con el hecho de efectuar una parada...",
+    "answers": [
+      "en doble fila.",
+      "en una zona reservada a carga y descarga.",
+      "impidiendo la entrada o salida de personas a un inmueble."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-1d7abe561bbe27d10faf494e7bac1028.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "86eb8a4b536f5964eb03",
+    "category": "C",
+    "question": "Situada a la entrada de una calzada, ¿qué indica esta señal?",
+    "answers": [
+      "Calzada de circulación obligatoria para todos los vehículos, excepto para camiones.",
+      "Calzada de circulación obligatoria para toda clase de camiones y furgones.",
+      "Calzada aconsejada para la circulación de todos los vehículos, especialmente para los camiones."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-098ec274f54e4928ea35df277af7170f.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b8cb2e698c4b582dd1f1",
+    "category": "C",
+    "question": "Si conduce un camión de grandes dimensiones por una carretera y no puede ceñirse por completo al borde derecho de la calzada, ¿está obligado a indicar al vehículo que le sigue y que pretende adelantarlo, que puede hacerlo?",
+    "answers": [
+      "No.",
+      "Sí, siempre.",
+      "Sí, siempre que el adelantamiento pueda efectuarse con seguridad."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-770e440061dfc62defcb973e505fbe28.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "326e3d8d65010448e6c4",
+    "category": "C",
+    "question": "Si conduce un camión con el que está realizando un transporte especial, ¿qué tasa de alcohol por litro en aire expirado no podrá rebasar?",
+    "answers": [
+      "0,50 gramos de alcohol.",
+      "0,25 miligramos de alcohol.",
+      "0,15 miligramos de alcohol."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-dc213fa9f0c082c9625ec6826751ef85.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1b3f2c6bdfacab874b51",
+    "category": "C",
+    "question": "¿Qué longitud máxima, incluida la carga, podrá tener un tren de carretera no especializado en el transporte de vehículos, para circular sin necesidad de autorización especial?",
+    "answers": [
+      "16,5 metros.",
+      "18,75 metros.",
+      "20,55 metros."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-f73a88b3848447a2d7279b6d06b62737.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b646c497dfaf45a9c436",
+    "category": "C",
+    "question": "El consumo de bebidas alcohólicas, incluso en cantidades pequeñas, ¿qué efectos produce?",
+    "answers": [
+      "Mejora la precisión en el manejo del vehículo.",
+      "Aumenta el tiempo de reacción y reduce la percepción del entorno.",
+      "Se perciben mejor los riesgos."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-14fc68e8bff22e99451b14ac7650fac2.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "eec8370380b55a6d6212",
+    "category": "C",
+    "question": "Conduce un camión de 5.000 kg. de M.M.A y pretende estacionar. ¿Cuándo se considera que el estacionamiento obstaculiza gravemente la circulación?",
+    "answers": [
+      "Cuando la distancia entre el vehículo y el borde opuesto de la calzada es superior a tres metros.",
+      "Cuando la distancia entre el vehículo y el borde opuesto de la calzada es inferior a tres metros.",
+      "Cuando se obstaculice la utilización de un vado, aunque no esté debidamente señalizado."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-7f694b2f719fd2f8669235021d511536.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "72f6a605e89940eb66c5",
+    "category": "C",
+    "question": "Si por alguna razón, el vehículo que conduce está sometido a las normas sobre el tiempo de conducción y descanso, sabrá que el tiempo diario de conducción...",
+    "answers": [
+      "no puede ser superior a las 9 horas, ampliable hasta 10 horas un máximo de dos veces a la semana.",
+      "no puede ser superior a las 9 horas, ampliable hasta 11 horas un máximo de tres veces a la semana.",
+      "en ningún caso puede ser superior a las 9 horas."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-2b1cccfb5c17ee853b014940c0300dca.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "02fe93eab6952d2716fa",
+    "category": "C",
+    "question": "¿Qué incluye la masa en carga de un camión?",
+    "answers": [
+      "La tara, la masa de la carga y la del personal de servicio.",
+      "La tara y la masa de su carga sin contar con los pasajeros y personal de servicio.",
+      "Su masa efectiva y su carga, incluyendo los pasajeros y personal de servicio."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-e7c7fc67ca88ad7a6c9e1c3642d2b687.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3f7f123948edcf4800a1",
+    "category": "C",
+    "question": "Dos camiones que precisan de autorización especial para circular, ¿se pueden cruzar en un puente si el ancho de la calzada es inferior a 6 metros?",
+    "answers": [
+      "Sí, salvo que uno de ellos transporte mercancías peligrosas.",
+      "No, en ningún caso.",
+      "Sí, en todo caso."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-6dfdd4ddf868526cd43c917d704ab4fc.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b355f79004ea493e8064",
+    "category": "C",
+    "question": "Circula conduciendo un camión y, al llegar a un paso estrecho, se encuentra en sentido contrario con un carro tirado por animales que llega a la vez que usted. ¿Qué vehículo pasará primero si no existe señal que regule la preferencia de paso?",
+    "answers": [
+      "El camión, por ser un vehículo más rápido.",
+      "El vehículo de tracción animal.",
+      "El camión, por ser un vehículo de motor."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-eb3e46bd168d1c396495ce88b8700b72.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "26814b95e9705e3b3394",
+    "category": "C",
+    "question": "¿Qué vehículos tendrán que calzarse adecuadamente al estacionar en una vía con una pendiente del 8%?",
+    "answers": [
+      "Aquellos con una MMA superior a 5.000 kg.",
+      "Aquellos con una MMA superior a 3.500 kg.",
+      "Los furgones y camiones, con independencia de su MMA."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-d4aa49989196d04d72e2105517c967f7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9c86b439651d2489961f",
+    "category": "C",
+    "question": "Si conduce un camión de 5.000 kg. de M.M.A por una autovía interurbana, se considera que lo hace a una velocidad anormalmente reducida si circula a menos de...",
+    "answers": [
+      "70 kilómetros por hora.",
+      "80 kilómetros por hora.",
+      "60 kilómetros por hora."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-4721e4476193ba68ad0c795fa59a533c.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c5db3939408fbe770784",
+    "category": "C",
+    "question": "¿Cuándo se debe medir la presión de los neumáticos?",
+    "answers": [
+      "Solamente cuando estén desinflados.",
+      "Cuando estén fríos.",
+      "Cuando estén calientes."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-b454ee02c28ec5f56c1d1b61f7372f41.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5a488b9e95870293689e",
+    "category": "C",
+    "question": "Si el camión que conduce mide 6 metros de longitud y en él pretende transportar tubos indivisibles, debe saber que podrá hacerlo siempre que al colocarlos no sobresalgan...",
+    "answers": [
+      "más de 3 metros por delante y 2 metros por detrás.",
+      "más de 2 metros por delante y 3 metros por detrás.",
+      "de la caja del camión."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-c7e842b4e6e674fa45330ac57e92f333.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "64bd2fd60e80c226c61c",
+    "category": "C",
+    "question": "¿Cómo se denomina el automóvil con cuatro ruedas o más, concebido y construido para el transporte de mercancías cuya cabina está integrada en el resto de la carrocería y con un máximo de 9 plazas, incluido el conductor?",
+    "answers": [
+      "Turismo.",
+      "Camión.",
+      "Furgón."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-e71aec53b2bfa43c23da953b56e1282b.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "63d1613bba8e8c131501",
+    "category": "C",
+    "question": "Su camión, por causa de una avería, queda inmovilizado en una autovía. ¿Qué debe hacer?",
+    "answers": [
+      "Pedir a algún otro camión que le remolque.",
+      "Colocar un triángulo de preseñalización de peligro delante y otro detrás del camión.",
+      "Encender la luz de emergencia y colocar un triángulo de preseñalización de peligro detrás del vehículo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-dfcbfd4532da1e3984f20b023843eda9.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9380af7aff699c71be2c",
+    "category": "C",
+    "question": "Circulando por una calzada de dos carriles, uno para cada sentido, está iniciando un adelantamiento, cuando se aproxima un cambio de rasante con visibilidad reducida, ¿Qué tendrá que hacer?",
+    "answers": [
+      "Una vez iniciada la maniobra, se debe continuar hasta finalizarla.",
+      "La proximidad del cambio de rasante con visibilidad reducida obliga a desistir de la maniobra.",
+      "Ajustarse lo máximo posible a la derecha del carril."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-bec92a7d4a5eab2f7ffed08579737d95.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "34046ba4985efbe7720a",
+    "category": "C",
+    "question": "¿Qué indica esta señal?",
+    "answers": [
+      "Acceso a una zona de frenado de emergencia.",
+      "Acceso a una vía con un asfalto muy abrasivo para los neumáticos.",
+      "Acceso a una pista sin asfaltar."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-f192cd1a853e46718477aea3c311830c.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4b21b1a932729c5a214d",
+    "category": "C",
+    "question": "¿Qué debe hacer en vista de la siguiente señal si conduce una furgoneta de M.M.A superior a 3.500 kg?",
+    "answers": [
+      "Opcionalmente podré circular por la calzada en la que se encuentre la señal pero no es obligatorio.",
+      "Abandonar la calzada a la entrada de la cual encontremos esta señal.",
+      "Circular obligatoriamente por la calzada en cuya entrada se encuentre esta señal."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-1da3878cac20b0629e88618806b47975.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8cf14e1c4f139fb99124",
+    "category": "C",
+    "question": "En una vía en la cual es obligatorio circular a una velocidad mínima de 30km/h, se encuentra esta señal. ¿Qué indica?",
+    "answers": [
+      "A partir de este punto, será obligatorio circular a una velocidad inferior a 30km/h.",
+      "Finaliza la obligación de circular a una velocidad mínima de 30km/h.",
+      "Recuerda que es obligatorio mantener una velocidad mínima de 30km/h."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-3a46f46fdfcc11772b21b51d4ba4bf9d.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "2c31e9b4ff835e8715ac",
+    "category": "C",
+    "question": "Estamos en la primera quincena del mes. ¿Puede parar su camión al lado de una calzada donde se encuentra esta señal?",
+    "answers": [
+      "Sí.",
+      "No.",
+      "Solo entre la puesta y salida del sol."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-a802822f915817cad1f33e226c361c40.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e58ac9d7f36ee1c15656",
+    "category": "C",
+    "question": "Es causa frecuente de accidentes con camiones...",
+    "answers": [
+      "la velocidad inadecuada.",
+      "el uso inadecuado del ABS.",
+      "circular lo más cerca posible de la derecha de la calzada."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-807d8410f0df5c2088a3d0da6d908b8f.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e03df6f4631c200d297c",
+    "category": "C",
+    "question": "Si el camión que VD. conduce tiene una M.M.A. de 12.000 kilogramos, ¿está obligado a llevar limitador de velocidad?",
+    "answers": [
+      "Sí.",
+      "No, solo es obligatorio para camiones de masa superior a 15 toneladas.",
+      "No, solo es obligatorio para vehículos articulados."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-b3d9cd5d87e0ebfb8e368d0a240f6f23.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "0466a9c05554392af951",
+    "category": "C",
+    "question": "¿Puede dejar estacionado su camión durante la noche en una zona señalizada con una marca amarilla en zig-zag?",
+    "answers": [
+      "No, porque es una zona donde está prohibido estacionar con carácter general.",
+      "Sí, porque es una zona para estacionamiento de camiones.",
+      "No, porque es una zona donde está terminantemente prohibído parar y estacionar a cualquier vehículo."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-e60b311dc3767c089d20648ea7e13c03.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6f9ca120afbb712c6475",
+    "category": "C",
+    "question": "El consumo de alcohol, ¿qué efectos puede producir en la conducción de su camión?",
+    "answers": [
+      "Aumentar el campo de visión.",
+      "Aumentar el tiempo de reacción.",
+      "Reducir el tiempo de reacción."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-61a4c80251d863e02549b16f185d1393.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c18dc719f68149d328d6",
+    "category": "C",
+    "question": "Si conduce un tractocamión por una autovía fuera de poblado, ¿qué velocidad máxima no deberá superar?",
+    "answers": [
+      "80 Km/h.",
+      "90 Km/h.",
+      "70 Km/h."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-e0e50957ab5ccd26bd34a93108325286.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "06721d136e7c98962ed7",
+    "category": "C",
+    "question": "Si circula por una autovía en condiciones meteorológicas y ambientales muy adversas, ¿Qué deberá hacer si se encuentra está señal?",
+    "answers": [
+      "Circular a la velocidad indicada, la señal obliga hacerlo.",
+      "Circular a una velocidad de 70km/h, o de 90km/h, según la MMA del vehículo.",
+      "Adecuar la velocidad a las condiciones climatologías y ambientales, ignorando la señal."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-fc52467de45a6f6667df40df03347391.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "2b248bfde9c95679d7b1",
+    "category": "C",
+    "question": "Si presencia un accidente de tráfico y tiene que avisar a los servicios de emergencia, ¿cuál es la actuación más eficaz?",
+    "answers": [
+      "Llamar primero a la policía y a continuación a la ambulancia.",
+      "Llamar al número de teléfono 112.",
+      "Seguir circulando hasta que encuentre un poste SOS."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-aabcaccef17a38b98883bf4bf355b460.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ba6c664d302f47212fda",
+    "category": "C",
+    "question": "La luz antiniebla trasera de un camión deberá ser utilizada, entre otras ocasiones,...",
+    "answers": [
+      "ante cualquier situación de niebla o humo.",
+      "ante nubes densas de humo, niebla espesa o lluvia muy intensa.",
+      "en vías estrechas, calzadas de 6,50 metros o inferiores, con muchas curvas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-1bac70cdbad79b4dacc9750fe4f4d5ed.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "056742d9b1b105fe1256",
+    "category": "C",
+    "question": "Como norma general, ¿Puede circular por un carril adicional circunstancial conduciendo un camión de 7.500kg de MMA?",
+    "answers": [
+      "Sí.",
+      "Sí, pero solo por el arcén derecho.",
+      "No, porque solo pueden circular turismos y motocicletas por este carril."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-53215935c10943388d5f1076863c27e9.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "978ce1f28411530df408",
+    "category": "C",
+    "question": "Circulando con su camión por un tramo que no se puede adelantar, detrás de un conductor novel que circula muy lentamente. ¿Cómo actuará?",
+    "answers": [
+      "Tendré que circular detrás, respetando la distancia de seguridad hasta poderlo adelantar.",
+      "Le adelantaré por el arcén.",
+      "Le haré señales luminosas y con el claxon para que acelere."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-7337d797a0b6265a046242bdf2eb86b8.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c2f9509afae8c3b440f0",
+    "category": "C",
+    "question": "Si conduce su camión por una calzada con dos carriles para el mismo sentido de circulación, ¿puede adelantar por el carril derecho a un vehículo que circula más lento por el carril izquierdo?",
+    "answers": [
+      "Sí, como norma general, el adelantamiento debe efectuarse por la derecha.",
+      "No, nunca.",
+      "No, salvo que la circulación esté saturada."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-7a0dfe4e7570908be6e5687f872d1a23.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8485e30644c44528cef7",
+    "category": "C",
+    "question": "Si el camión que conduce mide más de 10 metros de longitud, incluida la carga, ¿cuándo debe mantener 50 metros de separación, como mínimo, con el vehículo que lleva delante, al que no pretende adelantar?",
+    "answers": [
+      "Cuando circule en poblado.",
+      "Cuando circule por una carretera convencional, fuera de poblado, con un solo carril de circulación en cada sentido.",
+      "Cuando circule por una autovía con dos carriles."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-25a15d8ced0bc4309c5e899ba58dda86.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "38bcdc1a9e4eab874f8b",
+    "category": "C",
+    "question": "En una intersección dentro de poblado, un camión adelanta por la derecha a un vehículo de dos ruedas. ¿Es correcto?",
+    "answers": [
+      "Sí, es una situación de excepción a la prohibición de adelantar.",
+      "No, en ningún caso se puede adelantar en las intersecciones y sus proximidades.",
+      "No, en ningún caso se puede adelantar por la derecha."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-3256813001ab45dbba729211bd29a4d0.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1755d929371bf29ff299",
+    "category": "C",
+    "question": "El conductor de un camión de M.M.A superior a 3.500 kg. que va a realizar un adelantamiento debe...",
+    "answers": [
+      "iniciarlo después de advertir su intención con antelación suficiente porque así goza de prioridad.",
+      "acelerar rápidamente hasta superar la velocidad máxima permitida de la vía para realizarlo en el menor tiempo posible.",
+      "comprobar que en el carril que pretende utilizar existe espacio libre suficiente para realizarlo sin peligro para los demás usuarios."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-18923985d57442c332d96b41092b4df7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d62aeed5850c9f26f45c",
+    "category": "C",
+    "question": "Si el motor de su camión tarda en calentar, deberemos comprobar...",
+    "answers": [
+      "el termóstato, que puede provocar un sobreconsumo de carburante.",
+      "el manocontacto, porque puede afectar en el convertidor catalítico.",
+      "el termocontacto, porque puede provocar un sobreconsumo de carburante y, además afectar al catalizador."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-023cf4b67f02321c0a04dbbdc6070ed7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c24f727770855ea243b9",
+    "category": "C",
+    "question": "Si conduciendo su camión, observa un accidente de tráfico, ¿Cuál será la primera acción que deberá hacer?",
+    "answers": [
+      "Auxiliar a los heridos.",
+      "Proteger la zona.",
+      "Transportar a los heridos más graves con su vehículo."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-84e0b5634bc1aa8a8bd110f65ef208d4.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f835b9e8f1755242ebce",
+    "category": "C",
+    "question": "El camión que conduce mide 2 metros de ancho. ¿Qué luces debe llevar en razón a su anchura?",
+    "answers": [
+      "Bastará con las luces de posición, siendo opcional las de gálibo.",
+      "Dos luces blancas en la parte delantera y dos rojas en la parte posterior, además de las de posición.",
+      "Deberá llevar las luces de gálibo."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-b72afed6dce8b0b15e431d66578b79f0.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a1fdeda0770d571fe8e8",
+    "category": "C",
+    "question": "Un automóvil con cuatro ruedas o más, concebido y construido para el transporte de mercancías, que tiene una cabina no integrada con el resto de la carrocería y un máximo de nueve plazas, es un…",
+    "answers": [
+      "camión.",
+      "turismo.",
+      "furgón."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-edff259c302938d77953543b3cba1bc9.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "382629ac562f01bf604b",
+    "category": "C",
+    "question": "Para poder obtener el permiso de la clase C...",
+    "answers": [
+      "se necesita ser previamente titular del permiso C1.",
+      "se necesita ser previamente titular del permiso B.",
+      "no se necesita ser titular previamente de ningún otro permiso."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-fcdb09e7155d2e3f599ac4aea39f2320.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a9725f8d5aa137449445",
+    "category": "C",
+    "question": "¿Puede circular con su camión por una vía que tiene en la entrada esta señal?",
+    "answers": [
+      "Sí.",
+      "Solamente si la MMA del camión es igual o inferior a 3.500 kg.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-8fce29f4fcf7a747a8d28cfea8b9e8ff.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6c2efd8ac4c09c9b4d61",
+    "category": "C",
+    "question": "¿Le está permitido estacionar en doble fila el camión que conduce para efectuar las operaciones de carga y descarga?",
+    "answers": [
+      "Sí, excepto en autopistas y autovías.",
+      "No, en ningún caso.",
+      "Sí, pero solamente en vías dentro de poblado."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-7272ace254952c8bf7d90e76d38da781.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "cde8ca1d3109d8bba79c",
+    "category": "C",
+    "question": "Practicar una conducción económica es aconsejable pero, ¿qué se entiende por",
+    "answers": [
+      "El rango que tiene el cuentakilómetros para indicar un consumo mínimo.",
+      "El rango que tienen algunos tacómetros para indicar un consumo mínimo.",
+      "El rango del recorrido del pedal del acelerador para indicar un consumo mínimo."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-6aa86e32989a04cb4989b4c29af3f009.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "da391433d11fa97e9435",
+    "category": "C",
+    "question": "¿Deberá un camión estar equipado con luces de posición laterales?",
+    "answers": [
+      "Sí, serán obligatorias siempre que el camión mida más de 6 metros de longitud.",
+      "No, estas luces son siempre opcionales.",
+      "Sí, serán obligatorias siempre que el camión mida más de 2,10 metros de longitud."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-4167ef2501b1bf8ea174a06d40c7dc46.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "13ba99402d53ce2be04f",
+    "category": "C",
+    "question": "En una calzada con dos carriles en el mismo sentido, se ha instalado un carril en sentido contrario al habitual, conservando otro carril en el sentido normal. ¿Cómo circulará con su camión por el sentido normal?",
+    "answers": [
+      "A la velocidad que tenga establecida la vía.",
+      "A una velocidad entre 60 y 80 kilómetros por hora y luces cortas.",
+      "Igual, como si no estuviera instalado el carril en sentido contrario al habitual."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-ead6fb0659a78c35991abfcb630068ae.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b04e1d1dfdfc03659bbd",
+    "category": "C",
+    "question": "Si conduce un camión, a la vista de la señal, ¿qué distancia deberá mantener con el vehículo que va delante y al que no pretende adelantar?",
+    "answers": [
+      "Menos de 70 metros.",
+      "70 metros como máximo.",
+      "70 metros como mínimo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-c8bc1d24f559f10409755ecbf4aeb81e.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1094f1d362f806f4f8b4",
+    "category": "C",
+    "question": "Si el camión que conduce tiene una MMA de 18.000kg, ¿está obligado a llevar instalado un limitador de velocidad?",
+    "answers": [
+      "Sí.",
+      "No, porque solo es obligatorio para los vehículos articulados.",
+      "No, porque solo es obligatorio para los autobuses de largo recorrido."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-7134376d458e9e06ec5bc74c8349c8f8.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1ed802365f888a46e908",
+    "category": "C",
+    "question": "Circulando con un camión, después de atravesar una zona inundada, deberá comprobar inmediatamente...",
+    "answers": [
+      "que los frenos funcionan normalmente.",
+      "que el sistema de dirección funciona correctamente.",
+      "que la suspensión del vehículo no ha sufrido daños."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-9a6001b7dca8116c56563cedd41a1fe9.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "72448523677b2945c9d9",
+    "category": "C",
+    "question": "Cuando la presión de inflado de los neumáticos de su camión es superior a la recomendada...",
+    "answers": [
+      "contribuirá en mayor medida al deterioro de los órganos de suspensión del vehículo.",
+      "se desgastarán más y más deprisa por los bordes o flancos.",
+      "aumentará la adherencia."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-5ae35bbc4412b4e6323a4bd543734088.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9365dcf3d549dab669ce",
+    "category": "C",
+    "question": "No se considerará un adelantamiento el hecho de circular con un camión más rápido que…",
+    "answers": [
+      "los vehículos que circulan obligatoriamente por el arcén.",
+      "un vehículo que circula por otro carril delimitado dentro de una población.",
+      "los vehículos que circulan por el carril de aceleración o desaceleración."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-68db3a26203b5de4c6b18ff00b3f05d2.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6957dfc63d6d7d4634d0",
+    "category": "C",
+    "question": "Un camión de 5.000 kg. de M.M.A dedicado al transporte de mercancías, ¿qué accesorios o repuestos debe llevar de forma obligatoria?",
+    "answers": [
+      "Un extintor y una rueda de repuesto con las herramientas necesarias para su cambio.",
+      "Un chaleco reflectante de alta visibilidad y un juego de lámparas completo.",
+      "Dos dispositivos de preseñalización de peligro y un chaleco reflectante de alta visibilidad."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-0a27b8fafc031efa7713bbc0c32b8cbf.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "faacd9329a690f087373",
+    "category": "C",
+    "question": "Cuando el amortiguador, por el paso del tiempo, se deteriora y pierde efectividad, ¿cómo afecta a la suspensión?",
+    "answers": [
+      "No afecta, por ser un elemento que corresponde a otro sistema independiente de la suspensión.",
+      "Frena menos las oscilaciones de los muelles o, en su caso, ballestas.",
+      "Frena más las oscilaciones de los muelles o, en su caso, las ballestas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-5bdc9590ce08fee3841d0f941a8cde55.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8513acf91cbf5a9bb14e",
+    "category": "C",
+    "question": "Si usted conduce un camión de gran tonelaje, ¿qué tipo de sistema de frenado utilizará al bajar una pendiente pronunciada?",
+    "answers": [
+      "Primero el retardador eléctrico y, si fuera necesario, el freno de servicio.",
+      "Solo el freno de servicio.",
+      "Primero el freno de servicio y, si fuera necesario, el retardador eléctrico."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-daad5c794b78f3b27e32aecbe2d91414.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ac23016936df9b55fe9e",
+    "category": "C",
+    "question": "En el interior de un túnel con varios carriles de circulación en su sentido, circula con su camión detrás de otro vehículo al que pretende adelantar, ¿qué separación deberá dejar entre ambos hasta iniciar el desplazamiento?",
+    "answers": [
+      "La que permita detener el camión sin llegar a colisionar, en caso de frenado brusco del que va delante.",
+      "100 metros como mínimo.",
+      "150 metros como máximo."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-da24e178fdc7f2250b30e4ef9767185d.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "2b99a8eb297be77abf43",
+    "category": "C",
+    "question": "Como norma general, ¿se pueden depositar las mercancías en la vía pública en las operaciones de carga y descarga?",
+    "answers": [
+      "Está permitido depositarlas en las zonas peatonales, pero no en la calzada.",
+      "Sí, siempre que se realice dentro del horario reservado para carga y descarga.",
+      "No, deben llevarse directamente del inmueble al vehículo o a la inversa."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-5b241f8fe413ea0bc71155ed5c99151d.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3b4c3cae98af82db112f",
+    "category": "C",
+    "question": "Los accidentes de tráfico...",
+    "answers": [
+      "son un fenómeno inevitable.",
+      "dependen únicamente del adecuado funcionamiento del vehículo.",
+      "son una de las principales causas de mortalidad en nuestro país."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-93b06e154eae4bbd3066fe54f18a8d03.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "34e30c78ce017c6dd48f",
+    "category": "C",
+    "question": "Si conduce un camión de grandes dimensiones, ¿Está obligado a retirarse hacia el borde con el objetivo de facilitar el adelantamiento a los vehículos de detrás?",
+    "answers": [
+      "Sí, cuando la anchura de la calzada no permite realizar el adelantamiento con facilidad.",
+      "Sí, en todo caso.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-442aa76e004811927ad78b18cd2d1183.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e9fb1dd993a4eda5bea6",
+    "category": "C",
+    "question": "Por razones de fluidez se habilitó un carril en sentido contrario al habitual. ¿Puede circular con su camión de M.M.A superior a 3.500 kg por dicho carril?",
+    "answers": [
+      "Sí, en todo caso.",
+      "Sí, salvo prohibición expresa.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-cca95987a60bf0930c60c26e15a37279.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "25952a1f320a7fbde7e1",
+    "category": "C",
+    "question": "Si el ancho del camión que usted conduce es superior a 2,10 metros, debe saber que las luces de gálibo son...",
+    "answers": [
+      "siempre obligatorias.",
+      "opcionales.",
+      "obligatorias, pero solo en los autobuses."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-93399aa0db5cf74f6147f8b0f8e54aeb.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "fecf5aa8c38b0e7e2fd9",
+    "category": "C",
+    "question": "En un tramo de gran pendiente sin posibilidad de cruzarse se produce la situación de la imagen. La calzada cuenta con dos apartaderos próximos al punto de encuentro, ¿Quién tendrá preferencia de paso?",
+    "answers": [
+      "El turismo, porque circula en sentido ascendente, excepto que pueda llegar antes a un apartadero.",
+      "El camión, por orden de preferencia.",
+      "El que tenga que recorrer mayor distancia hacia atrás."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-564a066c2d3b4b30b157a91ec3262034.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "0893b3f7f78e09396132",
+    "category": "C",
+    "question": "Si en el camión que conduce es obligatoria la utilización del tacógrafo, ¿cuánto tiempo como máximo puede conducir de forma ininterrumpida, como norma general?",
+    "answers": [
+      "Cuatro horas y media.",
+      "Cuatro horas, pudiendo hacer un descanso de 15 minutos.",
+      "Seis horas."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-fa221bd046b6443a91187bde1d316c9e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f4df1a498856cadccbe0",
+    "category": "C",
+    "question": "Si circula sin carga con un camión cuya MMA es de 5 toneladas, ¿podrá acceder a una vía a cuya entrada se encuentre esta señal?",
+    "answers": [
+      "No, porque prohibe la entrada a camiones y furgones aunque circulen vacíos.",
+      "Sí, porque el vehículo no lleva carga.",
+      "Sí, porque prohibe la entrada sólo a furgones, pero no a camiones."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-aee986045a150fabef6974eb24d857a5.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "bf12c519f30fc00f5625",
+    "category": "C",
+    "question": "Si su camión queda inmovilizado en una autopista a causa de una avería, ¿qué debe hacer?",
+    "answers": [
+      "Colocar dos dispositivos de preseñalización de peligro (triángulos reflectantes) uno delante y otro detrás del camión.",
+      "Pedir a algún otro camión que me remolque.",
+      "Colocar un dispositivo de preseñalización de peligro (triángulo reflectante) en la parte posterior."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-4cc29194369e06ceae42a113c5c20e3b.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "bf8c974190168e34aa0a",
+    "category": "C",
+    "question": "La tarjeta de conductor para el funcionamiento del tacógrafo digital...",
+    "answers": [
+      "es asignada por la autoridad competente a cada conductor de forma individualizada.",
+      "es asignada por la empresa a sus conductores.",
+      "es lo mismo que la denominada tarjeta de control."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-759a4d0b3a933aa8f892ba270c4a41a4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1a7ad35ba3666663ea8b",
+    "category": "C",
+    "question": "¿Qué tasa de alcohol en aire espirado no puede superar para que le esté permitido circular con su camión de M.M.A superior a 3.500 kg.?",
+    "answers": [
+      "0,25 miligramos por litro.",
+      "0,3 miligramos por litro.",
+      "0,15 miligramos por litro."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-c4fb86cbd20a8941bea53af58094576a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a51df30dfbe5f3b38fc9",
+    "category": "C",
+    "question": "Conduciendo un camión observa una señal y debajo el panel que se observa en la fotografía. ¿Le afecta la señal?",
+    "answers": [
+      "No.",
+      "-",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-a7057f623717dc3c30e1faf26c27e685.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5d0fd8b780f00f9acb7c",
+    "category": "C",
+    "question": "Si conduciendo su camión llega a un estrechamiento sin señalizar y en sentido contrario llega a la vez una autocaravana, ¿qué vehículo deberá dar marcha atrás si no es posible el cruce simultáneo de los dos vehículos?",
+    "answers": [
+      "El camión que conduzco.",
+      "El que haya recorrido mayor distancia en el estrechamiento.",
+      "La autocaravana."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-007337dbe75126a33a792e912bab476b.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a0b2b8797a7147389c03",
+    "category": "C",
+    "question": "Circulando con su camión, al llegar a un tramo estrecho y de gran pendiente sin señalizar, observa que en sentido contrario se acerca un turismo. ¿Quién tiene preferencia de paso?",
+    "answers": [
+      "El camión siempre tiene preferencia de paso en los estrechamientos.",
+      "El turismo, ya que al alcanzar más velocidad, bloqueará durante menos tiempo la vía.",
+      "El vehículo que circule en sentido ascendente."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-84c337411a4ad06b834ea26876c2f47a.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ea1beba521923a2b8349",
+    "category": "C",
+    "question": "Para cargar y descargar mercancías, ¿puede estacionar su camión donde se encuentre esta señal?",
+    "answers": [
+      "Sí, cuando no haya taxis parados o estacionados.",
+      "Sí, pero por el tiempo imprescindible para proceder a la carga y descarga.",
+      "No, porque es un lugar reservado a la parada y estacionamiento de taxis libres y en servicio."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-e113bf6ae2c4784e112e4963811ab602.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ebaf78730804917f6335",
+    "category": "C",
+    "question": "Si conduce un camión de más de 3.500kg de MMA que arrastra un remolque ligero, como normal general, ¿le estará permitido circular por un carril destinado a vehículos de alta ocupación (VAO)?",
+    "answers": [
+      "Únicamente si viajan pasajeros en la cabina.",
+      "No.",
+      "Sí, excepto los festivos y las vigilias de festivos."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-6bd17dc30d4836ab8befd01fb42373a4.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "865888a8f32367aa71fa",
+    "category": "C",
+    "question": "¿Puede circular con su camión por una vía que tiene en su entrada esta señal?",
+    "answers": [
+      "Únicamente si su camión tiene una MMA inferior a 3500km.",
+      "Sí.",
+      "No."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-0768ea0dbb070317a3c24b0e0132351a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "cedc98f3ef544fa670d4",
+    "category": "C",
+    "question": "Si conduce un camión de más de 3.500 kg. de M.M.A por una carretera fuera de poblado que tiene tres carriles para el mismo sentido, ¿qué carriles le está permitido utilizar?",
+    "answers": [
+      "Cualquiera de ellos, siempre que las circunstancias del tráfico o de la vía lo aconsejen.",
+      "El derecho, pero también podré utilizar el contiguo cuando las circunstancias del tráfico o de la vía lo aconsejen.",
+      "Sólo el derecho."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-60ca6da0f874cc1d773df25479205774.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3bbfb0a8ea0f3b116fe6",
+    "category": "C",
+    "question": "Como norma general, el período de descanso semanal normal es de...",
+    "answers": [
+      "56 horas.",
+      "11 horas.",
+      "45 horas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-e2b943ae5bab15f0e8db002c629dde84.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ce6a2e132ab387709a27",
+    "category": "C",
+    "question": "¿Qué efecto produce un tubo de escape roto o deteriorado?",
+    "answers": [
+      "Aumenta la emisión de gases contaminantes a la atmósfera.",
+      "Aumenta el consumo de carburante.",
+      "Aumenta la contaminación acústica."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-011b8f86600a36bf76bc9180fb20df49.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6edb4d6c0dda02bd3708",
+    "category": "C",
+    "question": "En defecto de señalización, en una vía urbana, ¿a qué velocidad máxima puede circular si conduce un camión de M.M.A superior a 3.500 kg.?",
+    "answers": [
+      "30 kilómetros por hora.",
+      "40 kilómetros por hora.",
+      "50 kilómetros por hora."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-dd81e98d648feb5b3129626945e546e1.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1fdf33e1ee4bcdfe28a2",
+    "category": "C",
+    "question": "Si circula con su camión de 5.000 de MMA por una carretera convencional, a la vista de la señalización, ¿Qué distancia deberá guardar con el vehículo que le precede?",
+    "answers": [
+      "50 metros.",
+      "La que me permita adelantar con seguridad a los vehículos.",
+      "La que me permita detenerme en caso de frenada brusca, sin colisionar con él."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-6f2dd760cb7538768b66a24d9a1234d7.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "dac846fd756e90b5eb8d",
+    "category": "C",
+    "question": "En esta travesía suficientemente iluminada, ¿con qué alumbrado debe circular en su camión?",
+    "answers": [
+      "Con la luz de largo alcance o carretera si no existe riesgo de deslumbramiento",
+      "Indistintamente con la luz de corto o largo alcance.",
+      "Con la luz de corto alcance o cruce."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-f24bfdd55c2758ffb6375b551322b226.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6b8425d815111e9f4883",
+    "category": "C",
+    "question": "Si por una avería inmoviliza el camión en el borde de una travesía insuficientemente iluminada, entre la puesta y salida del sol, ¿Qué luces encenderá?",
+    "answers": [
+      "Las luces de freno.",
+      "Únicamente las luces de gálibo.",
+      "Las luces de posición o estacionamiento."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-5cc9c31906536e19306a442c29e5efbe.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "204f552b32c2f9d99359",
+    "category": "C",
+    "question": "Si la tensión necesaria para accionar el motor de arranque es de 24 voltios, ¿Cuál será la conexión más adecuada para conseguirlos?",
+    "answers": [
+      "El positivo de la batería conectado a la masa y el negativo de la otra conectado a la corriente.",
+      "El negativo de una batería con el negativo de la otra.",
+      "El positivo de una batería con el negativo de la otra."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-aac87a4e8e0038d641ec22a7dfc89b3f.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e55fd37bc1ddbaf5b43f",
+    "category": "C",
+    "question": "Si quiere conducir un camión con una MMA de 7.500kg, ¿Qué permiso de conducir deberá tener?",
+    "answers": [
+      "El permiso de clase C1E.",
+      "El permiso de clase C1.",
+      "El permiso de clase C."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-7a02a4dac5f09b25cfb55068f6c121ad.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "00a61ec4b6e958ef841e",
+    "category": "C",
+    "question": "En defecto de señalización, ¿a qué velocidad máxima se permite la circulación de un camión rígido de cuatro ejes por una autovía dentro de poblado?",
+    "answers": [
+      "A 90 kilómetros por hora.",
+      "A 70 kilómetros por hora.",
+      "A 80 kilómetros por hora."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-12b0830907999e432bf646f23a9f14d3.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "23dba9115b363a96119c",
+    "category": "C",
+    "question": "Si conduce un camión de 7.000 kg. de M.M.A por una calzada fuera de poblado, con doble sentido de circulación y tres carriles para cada sentido, delimitados por marcas longitudinales discontinuas, ¿por cuáles de estos carriles le está permitido circular?",
+    "answers": [
+      "Solamente por el carril derecho.",
+      "Por el carril derecho y, excepcionalmente, por los otros dos.",
+      "Solamente por el carril derecho y, excepcionalmente, por el central."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-36104538354f72a7187d29af230ee6f7.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "43035e62cb3b0d9da100",
+    "category": "C",
+    "question": "Si el conductor de un camión observa que un vehículo ha indicado su propósito de cambiar de dirección a la izquierda, ¿puede adelantarlo por la derecha?",
+    "answers": [
+      "Sí, siempre que exista espacio suficiente.",
+      "Sí, en cualquier caso.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-678c186b67936925b19287f2305b2254.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "14030591f35cd98117be",
+    "category": "C",
+    "question": "No se aplicable la normativa de tiempos de conducción y descanso...",
+    "answers": [
+      "a conjuntos de vehículos de 3.500kg de MMA que transporten mercancías comerciales.",
+      "en la conducción de vehículos de la clase N3.",
+      "a los vehículos de las fuerzas armadas, cuando el transporte se produzca en función de las tareas enmendadas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-93363ca43a7741eca2da7fa259f80b45.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "998db0cd6af590418545",
+    "category": "C",
+    "question": "Como norma general, ¿pueden los camiones circular por un carril habilitado por razones de fluidez, para la circulación en sentido contrario al habitual?",
+    "answers": [
+      "Sí, siempre que no rebasen los 80 kilómetros por hora.",
+      "Sí, siempre que no salgan de él, ni para adelantar.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-a986bb2cfde68b7d02238c3739bec683.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e110e5c9d83827c600e8",
+    "category": "C",
+    "question": "En la normativa sobre el tiempo de conducción y descanso, una semana es el periodo comprendido entre…",
+    "answers": [
+      "las 00.00 horas del primer día de la semana que empieza a conducir y las 24.00 horas del séptimo día de conducción.",
+      "las 00.00 horas del lunes y las 24.00 horas del sábado.",
+      "las 00.00 horas del lunes y las 24.00 horas del domingo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-f22d6b66dd8781e2d44934a0179a7088.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a7ee79da87e5271987e6",
+    "category": "C",
+    "question": "¿Qué le indica esta señal?",
+    "answers": [
+      "Fin de circulación paralela.",
+      "Fin de todas las prohibiciones anteriores de carácter local referidas a los camiones.",
+      "Fin de la prohibición de adelantamiento para camiones."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-aebaa84265abbd14c0f22b4851f85b99.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6b0d0870539ee28c4235",
+    "category": "C",
+    "question": "Va conduciendo un camión que arrastra un remolque y observa una señal y debajo el panel que aparece en la imagen. ¿Le afecta la señal?",
+    "answers": [
+      "Sí.",
+      "Solo si el remolque tiene una MMA igual o superior a 3.500 kg.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-69e11aeed62f9f5b6851507da9a5ff61.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "23a3f3fec2ac74586f26",
+    "category": "C",
+    "question": "¿Qué indica la palabra “TUBELESS” escrita en el lateral del neumático?",
+    "answers": [
+      "Que es un neumático adecuado para montarse en un camión.",
+      "Que es un neumático preparado para montarse sin cámara.",
+      "Que es un neumático adecuado para utilizarlo cuando hay mucha agua en la calzada."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-10a7b941b6a60dd9fcbb707b5e5b0219.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "68e837c664db859e7be4",
+    "category": "C",
+    "question": "Los camiones deben ser sometidos a unas inspecciones técnicas periódicas en centros autorizados (ITV)...",
+    "answers": [
+      "cada cierto número de quilómetros.",
+      "cada cierto tiempo.",
+      "con una frecuencia que varía en función de la edad del conductor."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-9842337af0da7b9d54640e185bad7813.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b62a27fcf34c4dbdfbb5",
+    "category": "C",
+    "question": "Si el terreno es favorable, ¿se puede pasar de una relación de marcha a otra superior saltándose alguna intermedia?",
+    "answers": [
+      "No, porque se desgastarían excesivamente los engranajes de la caja de velocidades.",
+      "Sí, excepto en autopistas.",
+      "Sí, es un método de conducción económica."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-9af0b342cb9e2292cd89dc8b51d18591.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "2e78d43702a6a276a32e",
+    "category": "C",
+    "question": "Si usted conduce un camión rígido de tres ejes, debe saber que su longitud máxima autorizada, incluida la carga, no podrá exceder de....",
+    "answers": [
+      "12 metros.",
+      "16 metros.",
+      "16,50 metros."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-57cca2a67ce1a83561142df45b139413.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "66c293ff9808d1cc6e37",
+    "category": "C",
+    "question": "Si el manómetro marca una presión por debajo de lo normal pero no hay avería evidente, ¿cómo estará el aceite?",
+    "answers": [
+      "Templado.",
+      "Frío.",
+      "Muy caliente."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-55d45e9bb25244d5a9c375c7c97d1ffc.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "16c66b991e9e490128c0",
+    "category": "C",
+    "question": "Si conduce un camión, a la vista de esta señal, debe saber que...",
+    "answers": [
+      "no podrá continuar su marcha si la altura máxima, incluida la carga, es superior a 3,5 metros.",
+      "podrá continuar su marcha siempre que la altura máxima, incluida la carga, no supere los 4 metros.",
+      "no podrá continuar su marcha si la longitud del vehículo es superior a 3,5 metros."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/1541.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "85093b0c0ee916a91c75",
+    "category": "C",
+    "question": "En un descenso prolongado, ¿qué puede hacer para que el vehículo no vaya aumentando la velocidad?",
+    "answers": [
+      "Pisar el pedal del embrague.",
+      "Utilizar de vez en cuando el freno de mano.",
+      "Utilizar una relación de marchas más corta."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-d8b55aa4ad7eabdc7b17c6896615aac7.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "cf2c84773ddbdf679605",
+    "category": "C",
+    "question": "Al calcular la masa máxima que puede cargar un camión, deberá tener en cuenta que si el vehículo es de dos ejes, su masa máxima autorizada no será superior a...",
+    "answers": [
+      "24 toneladas.",
+      "18 toneladas.",
+      "25 toneladas."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-cdd28516ef0d734bcf7c11480aaa7d85.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "61b203adaaef9a348cab",
+    "category": "C",
+    "question": "En una situación de emergencia, para evitar atropellar a un peatón, el conductor de un camión con ABS, cuando gire volante…",
+    "answers": [
+      "reducirá la presión sobre el pedal de freno.",
+      "ha de desembragar per evitar el bloqueig de les rodes.desembragará para evitar el bloqueo de las ruedas.",
+      "presionará al pedal de freno al máximo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-cdee0262eca7aa165961aca57e34b59f.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "eef13819880b6ce0cf8f",
+    "category": "C",
+    "question": "Si la separación entre los centros de los dos ejes que componen el eje doble del camión que conduce es de 1,25 metros, debe saber que la masa máxima sobre dicho eje doble no debe exceder de...",
+    "answers": [
+      "16 toneladas.",
+      "11,5 toneladas.",
+      "18 toneladas."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-0e10cb4fa60bb540030c289e68149aa4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d69d01a7002734dcd55f",
+    "category": "C",
+    "question": "Si conduce un conjunto de vehículos formado por un camión de 5.500kg de MMA y un remolque ligero, tiene que saber, que al menos, necesita el permiso de conducción de la clase...",
+    "answers": [
+      "C1.",
+      "C.",
+      "C1E."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-5dafc4958b66d57feb8639042057035a.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "cb770525813e512ecaa8",
+    "category": "C",
+    "question": "Con su camión de 4.000kg de MMA, ¿puede avanzar a un turismo que circula a 80km/h por una carretera convencional con dos carriles hacia el mismo sentido?",
+    "answers": [
+      "No.",
+      "Sí.",
+      "Sí, siempre que no supere los 100 km/h."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-f30bf9262d1e7fad60690626a77aa1ec.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8d7057626a9d86d988c9",
+    "category": "C",
+    "question": "Si un hombre y una mujer que tienen el mismo peso consumen idéntica cantidad de alcohol, el sexo del conductor, ¿es uno de los factores que puede influir en la tasa de alcoholemia?",
+    "answers": [
+      "No.",
+      "Sí, es más probable que la mujer tenga una tasa de alcoholemia más elevada.",
+      "Sí, es más probable que el hombre tenga una tasa de alcoholemia más elevada."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-12aef2640828826a63917a83d0aa0767.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4ed84443b69512f16796",
+    "category": "C",
+    "question": "El conductor de un camión, ¿qué puede hacer para evitar los accidentes de tráfico?",
+    "answers": [
+      "Nada, son inevitables.",
+      "Conducir únicamente de noche.",
+      "Evitar los factores de riesgo que dependen del conductor."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-8fd0c318047dd076d7ae7cdc67aae32a.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3a3a5a04bbde569ab13f",
+    "category": "C",
+    "question": "Llega con su camión a un paso estrecho que no permite el cruce de dos vehículos al mismo tiempo que lo hace, en sentido contrario, una moto con sidecar. Si no hay señalización, ¿quién pasará primero?",
+    "answers": [
+      "El que tuviera que dar marcha atrás mayor distancia.",
+      "El camión que conduce.",
+      "La motocicleta, al no disponer de marcha atrás."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-ef4c9a67b1ad4fcf92aa2316e553a7da.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f2cebc5dec05769d2500",
+    "category": "C",
+    "question": "Si se mantienen los neumáticos con la presión correcta, se consigue que...",
+    "answers": [
+      "duren menos.",
+      "el consumo de carburante del motor sea el adecuado.",
+      "sean menos seguros."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-02759d7cbc0f0395fb888a096b591761.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "31ee542ccbfa566ff42a",
+    "category": "C",
+    "question": "¿Dónde se sitúa el decelerador eléctrico de un camión?",
+    "answers": [
+      "En los discos.",
+      "En los tambores de freno.",
+      "En la transmisión."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-7ef73ad363aa8c264c5213dcbe83954f.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "da23da6657d2c62ea23e",
+    "category": "C",
+    "question": "Si el vehículo que conduce lleva tacógrafo, en un máximo de 24 horas deberá coger un período de descanso diario, cuya duración será de...",
+    "answers": [
+      "11 horas ininterrumpidas o, alternativamente, fraccionadas en dos períodos de por lo menos 2 y 8 horas.",
+      "11 horas ininterrumpidas, si el período de descanso diario es reducido.",
+      "11 horas ininterrumpidas o, alternativamente, fraccionadas en dos períodos de por lo menos 3 y 9 horas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-561c61265c68d3837374a19b678af2f1.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f36dc3b838435300226b",
+    "category": "C",
+    "question": "Si realiza el doble embrague cuando circula con un camión que dispone de una caja de cambio sincronizada de velocidades, ¿cómo influye en el consumo del motor?",
+    "answers": [
+      "Solo influye en la potencia del motor, pero no afecta al consumo.",
+      "Disminuye el consumo.",
+      "Aumenta el consumo, porque el vehículo pierde inercia al alargarse el proceso de cambio de marcha."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-2b61d0c8880a2cfe73ee92191fdfaa21.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "312d73b4515211de774c",
+    "category": "C",
+    "question": "¿Cada cuánto tiempo tendrá que pasar con su camión de 8.000kg de MMA la inspección técnica periódica?",
+    "answers": [
+      "Una vez cada 6 meses, si tiene más de diez años.",
+      "Una vez al año, si tiene más de diez años.",
+      "Una vez cada dos años, si tiene menos de cinco años."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-3e74b868ff09408782960db8735c2fc8.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "31c283a5ecd0e47e6065",
+    "category": "C",
+    "question": "Conduce un camión. A la vista de la señal, ¿qué relación de marchas deberá seleccionar?",
+    "answers": [
+      "Marchas largas.",
+      "Es indiferente.",
+      "Marchas cortas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-4dd5f093bb1d9d7c2a425150d8d00010.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "df8cea85834bfcd06358",
+    "category": "C",
+    "question": "Si conduces un camión debes tener en cuenta…",
+    "answers": [
+      "Es recomendable llevar un chaleco reflectante de alta visibilidad en la cabina pero no obligatorio.",
+      "Es obligatorio llevar un chaleco reflectante en la cabina, y también otro para el acompañante.",
+      "Es obligatorio llevar un chaleco reflectante de alta visibilidad en la cabina del conductor."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-4dbb8291965b4410fcc7650182f06424.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "20b43b5cf6aa3011392b",
+    "category": "C",
+    "question": "¿Qué prohíbe esta señal?",
+    "answers": [
+      "La entrada de camiones y furgonetas en la vía dónde se encuentre.",
+      "El paso a todos los vehículos o grupos de vehículos que circulen por la vía donde se encuentre la señal..",
+      "El paso a los vehículos o grupo de vehículos cuya longitud máxima, incluida la carga, supere la indicada por la señal."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-3c294221512b6a168d35b3a79655ef3b.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "7fd8a000e75c23c3f842",
+    "category": "C",
+    "question": "En una vía con un carril para cada sentido, delimitados por una línea discontinua, al pretender adelantar, otro vehículo que ya está adelantando, impide la visibilidad hacia delante. ¿Qué debe hacer?",
+    "answers": [
+      "Se puede adelantar siempre que mantenga una distancia mínima de 50 m. con el otro vehículo.",
+      "Está prohibido adelantar, ya que el otro vehículo impide la visibilidad de la vía.",
+      "Adelantar, ya que el conductor de delante no adelantaría si no fuese segura la maniobra."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-9ea19e00a64da2d5604f4927c4d01de2.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "dd76dd6bd598b99ebf92",
+    "category": "C",
+    "question": "A efectos de la legislación de tráfico, un camión es...",
+    "answers": [
+      "un vehículo automóvil con cuatro ruedas o más, concebido y construido para transportar mercancías y en el cual la cabina no está integrada en el resto de la carrocería.",
+      "un vehículo pesado, sea cual sea su peso.",
+      "todo automóvil que tiene una masa máxima autorizada superior a 3,5 toneladas."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-af22f18a10db96a651b588a5a7a96939.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "df96707518330bc702e4",
+    "category": "C",
+    "question": "Las luces de galibo se instalan en los camiones cuando su anchura es generalmente superior a 2.10 metros, pero... ¿de cuantas luces se componen?",
+    "answers": [
+      "Dos visibles por delante y dos visibles por detrás.",
+      "Una visible por delante y una visible por detrás.",
+      "Dos visibles por delante y una visible por detrás."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-b1ad69683d024e15b10b596ecf2d1972.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "259b733ea1daf6169449",
+    "category": "C",
+    "question": "Si conduciendo su camión con más de 3.500kg de MMA circula por un paso inferior y no quiere realizar ningún adelantamiento, ¿Qué distancia de seguridad, como mínimo, deberá guardar con el vehículos de delante?",
+    "answers": [
+      "100 metros.",
+      "50 metros.",
+      "150 metros."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-5f47ae01f334eea81a7f16b22c9dfd3a.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c8054d97b558ab6c4975",
+    "category": "C",
+    "question": "A la hora de descargar su camión y con objeto de evitar molestias a los demás usuarios, ¿podría depositar, momentáneamente, las mercancías en una zona peatonal?",
+    "answers": [
+      "No.",
+      "No, salvo que el conductor del camión, antes de descargar, señalice el lugar evitando peligro a los peatones.",
+      "Sí, siempre que no existan peatones que utilicen dicha zona."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-1d0acb223478d1e3576f1648b571aef7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a42f0e589879a3846b57",
+    "category": "C",
+    "question": "¿Cómo se llama el tiempo acumulado total de conducción entre el final de un periodo de descanso diario y el principio del siguiente periodo de descanso diario?",
+    "answers": [
+      "Tiempo diario de conducción.",
+      "Tiempo semanal de conducción.",
+      "Tiempo efectivo a bordo del vehículo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-e32183f71dd07d4bdf2416d019cc02be.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "61c96c644ff8f70903bb",
+    "category": "C",
+    "question": "Cuando circula con su vehículo pesado por una vía de un carril por sentido, un turismo pretende adelantarlo. ¿Qué hará si no puede arrimarse por completo a la derecha de la calzada y la maniobra puede realizarse con seguridad?",
+    "answers": [
+      "Disminuir la velocidad.",
+      "Apartarse cuanto antes al arcén, si resulta practicable.",
+      "Indicar con el brazo o con el intermitente derecho que el adelantamiento puede realizarse con seguridad."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-7ac1ad5f32c8a238b94701fba433d765.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "99935039431dd86b0472",
+    "category": "C",
+    "question": "Como consecuencia de una avería, estamos obligados a dejar inmovilizado en una pendiente ascendiente sensible, a un camión de 5.500kg de MMA, ¿Cómo calzáremos si no tenemos calzos y existe un bordillo?",
+    "answers": [
+      "Accionando el freno de mano y colocando la primera marcha.",
+      "Utilizando calzos naturales, como piedras o ramas de árboles.",
+      "Apoyando la rueda directriz en el bordillo e inclinándola hacia el centro de la calzada."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-4e094751cc7e168bd611e49feaf7e68a.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "fbc2f56c2c9b73bbbf43",
+    "category": "C",
+    "question": "¿En qué tipo de vías suele registrarse mayor número de víctimas mortales?",
+    "answers": [
+      "En vías interurbanas.",
+      "En autopistas y autovías.",
+      "En vías urbanas y travesías."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-7d4edf3712c3623f0f8105e5b55e4224.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "91074992e98fb9548218",
+    "category": "C",
+    "question": "Circula por un túnel que tiene un carril para cada sentido de circulación, sin intención de avanzar. ¿Qué distancia mínima de seguridad mínima mantendrá con el vehículo de delante?",
+    "answers": [
+      "25 metros.",
+      "150 metros.",
+      "50 metros."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-98dba41f91b1b008e8afd904aacb9c85.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "1ec6691c17a52738c12e",
+    "category": "C",
+    "question": "Un camión de 7 metros de longitud y una masa máxima autorizada de 7.500 kilogramos, ¿Debe llevar luz de estacionamiento?",
+    "answers": [
+      "Únicamente si su anchura es igual o inferior a 2 metros.",
+      "Sí.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-19e0f8939130fc809a7957c5139b8cc5.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5109227c93a59c5bce16",
+    "category": "C",
+    "question": "Esta señal indica a los conductores que la encuentren de frente en su sentido que tienen prohibida la entrada...",
+    "answers": [
+      "todos los vehículos destinados al transporte de mercancías.",
+      "los vehículos destinados al transporte de mercancías y los vehículos mixtos adaptables.",
+      "los vehículos destinado al transporte de mercancías, entendiéndose por tales los camiones y furgones."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-c94c0b7c3713c0780002971ebacf9d80.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "a885062caf38611964ec",
+    "category": "C",
+    "question": "Un conductor de un camión de 10.000 kg. de MMA destinado al transporte de mercancías, ¿qué tasa de alcohol no podrá rebasar para poder conducir dicho vehículo?",
+    "answers": [
+      "0,25 miligramos por litro de aire espirado.",
+      "0,15 miligramos por litro de aire espirado.",
+      "0,40 miligramos por litro de aire espirado."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-34457d7a348c60729548de9984c51524.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5ffc1324d3698c11339d",
+    "category": "C",
+    "question": "Para adelantar a un vehículo que indica con intermitente que va a cambiar de dirección hacia la izquierda, ¿cómo realizará la maniobra?",
+    "answers": [
+      "Solo si existe espacio suficiente y extremando la precaución, excepcionalmente adelantará por la derecha.",
+      "Siempre por la izquierda, aminorando la marcha e incluso deteniéndose si fuera preciso.",
+      "Avisará con señal acústica breve y realizará la maniobra por la izquierda, lo más rápidamente posible."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-a0edc143b3a5e010eb698c2796124a60.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f62e85bf7ba42b9b99fd",
+    "category": "C",
+    "question": "¿Qué garantiza el sistema neumático de suspensión utilizado por algunos camiones de gran tonelaje?",
+    "answers": [
+      "La nivelación automática de la carrocería.",
+      "La mejora del comportamiento del vehículo, ya que aumenta el peso suspendido en cada uno de los ejes del mismo.",
+      "La disminución de la sobrecarga que existía sobre los muelles mecánicos."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-80111828127c4225dd87f545f2f55158.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "19dd900832d96a9e24de",
+    "category": "C",
+    "question": "En el caso de que el accionamiento del embrague de su camión fuese hidráulico, ¿dónde se encuentra el tapón de llenado del líquido?",
+    "answers": [
+      "En una zona próxima al pedal de embrague.",
+      "En el soporte que sujeta el filtro del aire.",
+      "En la parte superior del motor junto al plato de presión del embrague."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-a77a5748f815b56c960bd68bc35466e5.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "2dc67c88dae193bc07af",
+    "category": "C",
+    "question": "¿Cuándo un vehículo dispone de alerones, reduce el consumo de carburante?",
+    "answers": [
+      "Únicamente en el caso de los camiones rígidos.",
+      "No, su función es básicamente estética.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-db2de0122b0957095b975925cba857da.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "429dd4b961a76daf0c3c",
+    "category": "C",
+    "question": "El permiso de la clase C, entre otros vehículos, autoriza a conducir...",
+    "answers": [
+      "camiones de MMA superior a 3.500 kg con remolque ligero.",
+      "camiones y autobuses de MMA superior a 3.500kg sin remolque.",
+      "camiones de MMA superior a 3.500 kg con un remolque no ligero enganchado."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-beadc39bda2acfcdb058ec58ccbbf37f.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6c444b9741e68d0defba",
+    "category": "C",
+    "question": "¿Cuál es la MMA que pueden tener, como máximo, los vehículos que autoriza el permiso de la clase C1?",
+    "answers": [
+      "12.000 kilogramos el conjunto del vehículo tractor y el remolque.",
+      "7.500 kilogramos, y que pueden llevan enganchado un remolque que no supere los 750 kilogramos.",
+      "10.000 kilogramos, y pueden llevar enganchado un remolque que no supere los 750 kilogramos."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-6d27d20d02fa0df0c68be4b12fc6bf6c.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c2a6837be7e3e8f7ec86",
+    "category": "C",
+    "question": "El camión que conduce tiene 7 metros de largo, ¿Puede transportar bigas indivisibles de hormigón?",
+    "answers": [
+      "No, si la longitud total (incluida la carga), supera los 12 metros.",
+      "Sí, siempre que no sobresalgan más de tres metros por delante y dos por detrás.",
+      "No, si sobresale por la parte posterior más de un tercio de la longitud del vehículo."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-b4b3b79c1f6a366159c5691852c2f24e.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "e60969e9802251a80375",
+    "category": "C",
+    "question": "Circulando con su camión llega al puesto de peaje de la autopista, en uno de cuyos pasos se encuentra esta señal, ¿qué le indica?",
+    "answers": [
+      "Que está cerrada la cabina de peaje así señalizada.",
+      "Que debe detenerse el vehículo para pagar el correspondiente peaje.",
+      "Que es exclusiva para vehículos dotados de equipo de telepeaje operativo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-782fdad5c247b393947daa0af9deb4d7.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "090da7d4570f087df97a",
+    "category": "C",
+    "question": "Si encuentra agua en el aceite del motor, ¿a qué puede ser debido?",
+    "answers": [
+      "A una ranura en el cárter.",
+      "A que la junta de la culata está quemada o en mal estado.",
+      "A la rotura o deterioro de algún manguito."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-3e473d1e193c2634093122257c71a600.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6e5e89e20890a89f1c10",
+    "category": "C",
+    "question": "Un vehículo de transporte de mercancías de más de 3.500 kg. de M.M.A , hasta los diez años de antigüedad, ¿cada cuánto tiempo pasará la ITV periódica?",
+    "answers": [
+      "Cada dos años.",
+      "Cada seis meses.",
+      "Cada año."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-0f7d221c63cb6b84a3bf7f0da47a25a9.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f9409901632048be9202",
+    "category": "C",
+    "question": "¿Debe revisar el nivel de líquido del sistema de dirección de su camión?",
+    "answers": [
+      "No, solamente es necesario cuando observe un aumento anormal del esfuerzo que debo realizar para accionar el volante del camión.",
+      "Sí, y debo comprobar que el depósito esté rebosando.",
+      "Sí, y debe estar entre las marcas de máximo y mínimo."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-d3a69d9a33d2ab57f861d20c7deee143.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "dddf96501bdb97f7309d",
+    "category": "C",
+    "question": "Si conduce un camión de M.M.A superior a 3.500 kg., como norma general, ¿puede circular por un carril adicional?",
+    "answers": [
+      "No.",
+      "Sí.",
+      "Sí, pero sólo si su M.M.A supera los 7.500 kg."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-8f6a2e2476cab6923eaea010632d7b15.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ea4f0ccd0f42bdc0f512",
+    "category": "C",
+    "question": "Si conduce un camión y observa esta señal…",
+    "answers": [
+      "deberá seleccionar la relación de marchas que le permita descender con seguridad.",
+      "deberá seleccionar una relación de marchas que le permita ascender con seguridad.",
+      "es indiferente la relación de marchas seleccionada, lo importante es el porcentaje de la pendiente."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-5579b411654ac0226466e7927d0a70f9.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "9b02f7c3750388fa1da8",
+    "category": "C",
+    "question": "Si no pretende adelantar, a la vista de la señal, ¿Qué distancia de seguridad tendrá que mantener con el vehicula que circula delante?",
+    "answers": [
+      "70 metros, pero solo si circula detrás de un turismo.",
+      "Igual o inferior a 70 metros.",
+      "Igual o superior a 70 metros."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-9ef7e5096af7a477360700c6173dc050.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "6b2252f8b72ab0e1d39c",
+    "category": "C",
+    "question": "Conduce un camión. ¿Le está permitido reducir en alguna circunstancia la distancia de seguridad indicada en la señal?",
+    "answers": [
+      "Solamente en caso de congestión.",
+      "Sí, para adelantar.",
+      "No, en ningún caso."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-c2d597f11c86fd88989db0ac835c6dec.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "46531dec47144c80e8e2",
+    "category": "C",
+    "question": "Un Estado miembro de la Unión Europea, ¿en qué caso podrá regular tiempos máximos de conducción más cortos que los recogidos en la normativa europea sobre tiempos de conducción y descanso?",
+    "answers": [
+      "Cuando el transporte sea internacional y así venga recogido en el convenio colectivo.",
+      "Cuando el transporte transcurra sólo entre Estados miembros de la Unión Europea.",
+      "Cuando el transporte por carretera se efectúe íntegramente en su territorio."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-6ab291d00495f8502b0e0856a7927b1b.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b291f2e9e7c75acbba37",
+    "category": "C",
+    "question": "¿Cuál es la función del filtro de aceite?",
+    "answers": [
+      "Mantener libre de impurezas el circuito de lubricación.",
+      "Mantener constante la presión y la temperatura del aceite.",
+      "Bombear el aceite hacia las partes móviles del motor."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-91aa8261bfec634ea0af0fff451b49e3.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "73d0bcbc7337485a2239",
+    "category": "C",
+    "question": "Cuando la anchura del camión es superior a 2,10 metros, ¿cómo se denominan las luces que así lo indican?",
+    "answers": [
+      "Luces de posición.",
+      "Luces de gálibo.",
+      "Luces de estacionamiento."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-ff1cf6a46d7ef6cdb4dc32ebeda45104.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ec97074823bfa39e3d98",
+    "category": "C",
+    "question": "En la entrada de una calzada, ¿Qué indica esta señal?",
+    "answers": [
+      "Circulación obligatoria para los vehículos que transporten más de 1.000 litros de productos contaminantes de agua.",
+      "Circulación aconsejable para los vehículos que transporten productos contaminantes del agua.",
+      "Circulación obligatoria para los vehículos que transporten mercancías fácilmente inflamables."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-2d21bee0f8c9f0c79e8432245eaec548.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "5e6e03cdbcf4c8be2e5f",
+    "category": "C",
+    "question": "Un camión que llega a un paso estrecho que no permite el cruce simultaneo. Si en sentido contrario llega un conjunto de vehículos, a falta de señalización, ¿Quién tendrá preferencia de paso?",
+    "answers": [
+      "El que tenga mayores dificultades de maniobra.",
+      "El último que haya entrado en el estrechamiento.",
+      "El primero que haya entrado en el estrechamiento."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-c5995dccc4d882cc94b9a6931f4eaf18.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "651a27f38916830c61bb",
+    "category": "C",
+    "question": "Después de consumir gran cantidad de alcohol. ¿Qué podrá hacer para recuperar su capacidad de conducir en el menor tiempo posible?",
+    "answers": [
+      "No es posible recuperar la capacidad de conducir en poco tiempo.",
+      "Tomar un café muy cargado.",
+      "Dormir media hora aproximadamente."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-eec2aea87b80baa7baf703b6eb51989a.png",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "bfa279cd3b64eee96172",
+    "category": "C",
+    "question": "¿Cuál es la M.M.A. de un camión rígido de dos ejes, como el que se observa en la fotografía?",
+    "answers": [
+      "36 toneladas.",
+      "26 toneladas.",
+      "18 toneladas."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-a966424482651079d2993d6784728ddb.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "155d47682e8e7ecab9ce",
+    "category": "C",
+    "question": "En un camión, ¿es obligatoria la luz antiniebla trasera?",
+    "answers": [
+      "No, sólo es obligatoria en los turismos.",
+      "Sí.",
+      "No, es opcional."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-6f5518730f329b7b5bc8329de3d3b123.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "4c54c2a881963bfc6175",
+    "category": "C",
+    "question": "Si conduce un camión de 9.000 kg. de M.M.A, a la vista de la señal, ¿a qué velocidad máxima podrá circular por una autopista?",
+    "answers": [
+      "A 90 kilómetros por hora.",
+      "A 100 kilómetros por hora.",
+      "A 120 kilómetros por hora."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-cd801de99743dab684a003aa32e1b030.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "8230b61abc76c051d4f5",
+    "category": "C",
+    "question": "Está obligado el conductor de un camión a firmar un seguro de responsabilidad civil?",
+    "answers": [
+      "Sí, el propietario del vehículo está obligado a firmarlo.",
+      "Sí, el conductor del vehículo será el obligado a firmarlo.",
+      "No, no es obligatorio que el camión tenga un seguro de responsabilidad civil."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-8a894b21f014b714590ec6299779fd16.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d54af87a7441e1bec469",
+    "category": "C",
+    "question": "Cuál es la validez del permiso de conducir del permiso C para un tenedor entre 45 y 62 años?",
+    "answers": [
+      "Cinco Años.",
+      "Tres años.",
+      "Diez años."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-20717b8cd187573992b0eb0cedf20e58.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "b7ff7a8375998fc32673",
+    "category": "C",
+    "question": "La mayor parte de los accidentes de tráfico son debidos...",
+    "answers": [
+      "a errores en el funcionamiento del vehículo.",
+      "al estado de la vía.",
+      "al factor humano."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-1d7c40e0bdcc10d22075107a17ebc6bd.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "286051bb00d4c5a755ea",
+    "category": "C",
+    "question": "En una carretera convencional fuera de poblado, con un carril para cada sentido y arcén de 1,40 metros de anchura, ¿a qué velocidad máxima puede circular un camión de 4.000 kg. de M.M.A?",
+    "answers": [
+      "A 70 kilómetros por hora, pudiendo alcanzar los 90 kilómetros por hora para adelantar.",
+      "A 70 kilómetros por hora.",
+      "A 80 kilómetros por hora."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-14ac70ea42610fe8b6dc081e09ee56e4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "ac206fc6e00748172416",
+    "category": "C",
+    "question": "Para reducir el ruido los camiones incorporan determinados elementos para lograr su insonorización. ¿Cómo puede contribuir el conductor en esta tarea?",
+    "answers": [
+      "Utilizando la bocina en los semáforos y las detenciones prolongadas.",
+      "Evitando las aceleraciones bruscas.",
+      "Disfrutando del equipo de sonido a un volumen excesivo."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-25d98317e51db1058cc92677e08953f4.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "2951526d18f9749ec6b6",
+    "category": "C",
+    "question": "¿Qué acción produce, cuando actúa, el mecanismo que evita el bloqueo de las ruedas (sistema A.B.S.) en el sistema de frenado?",
+    "answers": [
+      "Evita el fenómeno del",
+      "Regula, cuando es necesario, la presión hidráulica que actúa sobre los elementos frenantes.",
+      "Multiplica la presión que el conductor ejerce sobre el pedal del freno."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-b19b4197e7a713670820a189b0f86ee0.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "f012e173b9eed9f5e2c9",
+    "category": "C",
+    "question": "Si por necesidades de la circulación, un camión de más de 3.500 kg. de M.M.A. queda inmovilizado en el interior de un paso inferior, entre otras obligaciones, el conductor deberá...",
+    "answers": [
+      "inmovilizar el vehículo, apagar el motor y las luces de posición.",
+      "detener el vehículo al menos a 150 metros del vehículo que le precede.",
+      "detenerse lo más alejado posible del vehículo que le precede."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-a231726543321918b35f618b4f4375d3.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3d2cd9ac0c419f6843e8",
+    "category": "C",
+    "question": "El resultado de la ITV periódica de su camión de 5.500kg de MMA ha sido favorable. Como norma general, ¿Pueden las autoridades de tráfico hacerle una inspección técnica en la carretera?",
+    "answers": [
+      "No.",
+      "Solo si han pasado más de tres meses desde de la inspección periódica.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "image": "images/permisoC/VT-1eea0e3a723af6025681a839653b1185.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "7171b76c4c13575e3c7c",
+    "category": "C",
+    "question": "La adherencia o agarre de los neumáticos al suelo es menor si se circula sobre...",
+    "answers": [
+      "hielo que si se circula sobre nieve compacta.",
+      "una calzada totalmente seca.",
+      "asfalto mojado que si se circula sobre hielo."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-e2b9bcc847323f7a66300b1ac788ec46.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "88ce3f53e3b00dd8bc38",
+    "category": "C",
+    "question": "Si, como consecuencia de una avería, su camión de M.M.A superior a 3.500 kg. queda inmovilizado en una carretera convencional, ¿cómo deberá advertirlo?",
+    "answers": [
+      "Colocando un dispositivo de preseñalización de peligro delante y otro detrás del vehículo a 50 metros de distancia como mínimo.",
+      "Colocando un dispositivo de preseñalización de peligro detrás del vehículo, a 100 metros de distancia como mínimo.",
+      "Con la luz de emergencia siempre y, en casos excepcionales de visibilidad reducida, con un dispositivo de preseñalización de peligro."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-7df7299ab4bf4383bd0dcba55ad9453a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "96f4b0fc8f852f7c7fe7",
+    "category": "C",
+    "question": "¿Cuándo debe cambiar las escobillas del limpiaparabrisas del camión?",
+    "answers": [
+      "Solamente cuando se produzca la rotura del soporte de las gomas.",
+      "Cuando observe que el barrido que realizan es irregular.",
+      "Cada seis meses."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-8d6d5e20166dd03bfbd2f759462d0c37.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "d4b216e9d55896c2fdf4",
+    "category": "C",
+    "question": "La escala del mapa de carreteras que usa es de 1:1.000.000. Un centímetro lineal en el mapa, equivale a...",
+    "answers": [
+      "1.100 metros.",
+      "10 Km.",
+      "1 Km."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-e2c3a4502a22422212090d571be60155.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "19cb380fcd0342e32b93",
+    "category": "C",
+    "question": "En relación con el alcohol, los conductores profesionales deben saber que...",
+    "answers": [
+      "es causa frecuente de accidentes de tráfico, muchos de ellos mortales.",
+      "tomado en pequeñas cantidades no es peligroso para la conducción.",
+      "sus efectos desaparecen antes si se toma un café o algún estimulante."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-3d5e00e337a8b559f30b342fa73cdf1a.jpg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "3cdf50fd97b3efaecf1c",
+    "category": "C",
+    "question": "Si la anchura del camión que conduce es superior a 2,10 metros, debe saber que las luces de gálibo son...",
+    "answers": [
+      "siempre obligatorias.",
+      "opcionales.",
+      "obligatorias, pero sólo en la parte posterior."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-1f8722563ce84fbbf376258b3b7d568f.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "081c593e396f7b6abd7e",
+    "category": "C",
+    "question": "¿A qué se debe, generalmente, la salida de humo blanco-azulado que emite el tubo de escape?",
+    "answers": [
+      "A un consumo de aceite mayor de lo normal.",
+      "A que el filtro del aire está sucio.",
+      "A un mayor consumo de gasóleo, provocado por los inyectores desgastados."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-067b1cb78001c900e3946c3d2195f5ce.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "c05c866983c28f44aabf",
+    "category": "C",
+    "question": "En un paso estrecho sin señalizar situado en terreno llano, el camión que conduces coincide con un autobús que circula en sentido contrario. ¿Cuál de los dos está obligado a dar marcha atrás, si ambos han entrado al mismo tiempo, y no pueden cruzarse en el estrechamiento?",
+    "answers": [
+      "El camión.",
+      "El que tenga una menor anchura, longitud o MMA.",
+      "El autobús."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-9b4855903f35963959919ad7ad90b9eb.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "efff6b71146357b3fda4",
+    "category": "C",
+    "question": "En un paso estrecho, que no permite el cruce simultáneo de dos vehículos, coinciden el camión que conduce con un vehículo de tres ruedas que llega a la vez. ¿Qué vehículo pasará primero?",
+    "answers": [
+      "El camión, salvo que exista señalización que indique lo contrario.",
+      "El vehículo de tres ruedas.",
+      "El camión, en todo caso."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "image": "images/permisoC/VT-1abbcf3696ade7df9ce8df77b2345783.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  },
+  {
+    "id": "60be66d8ec854ecf0f45",
+    "category": "C",
+    "question": "Entre los diferentes sistemas que componen el motor de un vehículo, ¿en cuál se encuadra el catalizador?",
+    "answers": [
+      "Sistema de distribución.",
+      "Sistema de escape.",
+      "Sistema de lubricación."
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "image": "images/permisoC/VT-1c9ee31c36e66c499fd11a09a8a51dde.jpeg",
+    "source": {
+      "kind": "apk",
+      "package": "org.apache.cordova.Kingasautoescuela",
+      "version": "6.2.0"
+    }
+  }
+]
