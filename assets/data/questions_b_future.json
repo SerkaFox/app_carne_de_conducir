@@ -1,1 +1,1852 @@
-[{"id": "46441761ec9081320c1d", "category": "B", "question": "A partir del 1 de octubre de 2026, ¿cuál será la edad mínima general para conducir un VMP?", "answers": ["15 años.", "12 años.", "18 años."], "correctIndex": 0, "explanation": "EL REAL DECRETO 518/2026 FIJA EN 15 AÑOS LA EDAD MÍNIMA PARA CONDUCIR UN VMP DESDE EL 1 DE OCTUBRE DE 2026.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_age_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года каким будет общий минимальный возраст для управления СИМ?", "answersRu": ["15 лет.", "12 лет.", "18 лет."], "explanationRu": "КОРОЛЕВСКИЙ ДЕКРЕТ 518/2026 УСТАНАВЛИВАЕТ МИНИМАЛЬНЫЙ ВОЗРАСТ ДЛЯ УПРАВЛЕНИЯ СИМ В 15 ЛЕТ С 1 ОКТЯБРЯ 2026 ГОДА."}, {"id": "6856dd87aaf45c858215", "category": "B", "question": "Una persona de 14 años, ¿podrá conducir un VMP a partir del 1 de octubre de 2026?", "answers": ["Sí, si lleva casco.", "Sí, si va acompañada.", "No."], "correctIndex": 2, "explanation": "DESDE EL 1 DE OCTUBRE DE 2026 LA EDAD MÍNIMA GENERAL SERÁ DE 15 AÑOS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_age_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Сможет ли 14-летний человек управлять СИМ с 1 октября 2026 года?", "answersRu": ["Да, если в шлеме.", "Да, если в сопровождении.", "Нет."], "explanationRu": "С 1 ОКТЯБРЯ 2026 ГОДА ОБЩИЙ МИНИМАЛЬНЫЙ ВОЗРАСТ СОСТАВИТ 15 ЛЕТ."}, {"id": "9a4a21ee0cd8d0188073", "category": "B", "question": "Desde el 1 de octubre de 2026, ¿será obligatorio para el conductor de un VMP utilizar casco de protección adecuadamente abrochado?", "answers": ["Sí.", "No.", "Solo en autopista."], "correctIndex": 0, "explanation": "EL REGLAMENTO MODIFICADO HACE OBLIGATORIO EL CASCO PARA LOS CONDUCTORES DE VMP DESDE EL 1 DE OCTUBRE DE 2026.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_age_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года станет ли для водителя СИМ обязательным использование защитного шлема, правильно застёгнутого?", "answersRu": ["Да.", "Нет.", "Только на автомагистрали."], "explanationRu": "ИЗМЕНЁННЫЙ РЕГЛАМЕНТ ДЕЛАЕТ ШЛЕМ ОБЯЗАТЕЛЬНЫМ ДЛЯ ВОДИТЕЛЕЙ СИМ С 1 ОКТЯБРЯ 2026 ГОДА."}, {"id": "3a282103da3b59e29e21", "category": "B", "question": "A partir del 1 de octubre de 2026, un usuario de VMP circula de día por una vía urbana. ¿Puede prescindir del casco por ser de día?", "answers": ["No.", "Sí.", "Solo si circula a menos de 20 km/h."], "correctIndex": 0, "explanation": "LA OBLIGACIÓN DE CASCO PARA VMP NO DEPENDE DE QUE SEA DE DÍA O DE NOCHE.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_age_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года пользователь СИМ едет днём по городской дороге. Может ли он обойтись без шлема, потому что сейчас день?", "answersRu": ["Нет.", "Да.", "Только если едет со скоростью менее 20 км/ч."], "explanationRu": "ОБЯЗАННОСТЬ НОСИТЬ ШЛЕМ ДЛЯ СИМ НЕ ЗАВИСИТ ОТ ТОГО, ДЕНЬ СЕЙЧАС ИЛИ НОЧЬ."}, {"id": "17392fe6f28108bbcd0a", "category": "B", "question": "Desde el 1 de octubre de 2026, al circular con VMP entre el ocaso y la salida del sol o con visibilidad sensiblemente reducida, ¿qué debe llevar el conductor?", "answers": ["Solo ropa de color oscuro.", "Nada adicional si el VMP tiene timbre.", "Al menos un elemento luminoso o reflectante visible a 150 metros."], "correctIndex": 2, "explanation": "EL NUEVO ARTÍCULO 118 EXIGE AL MENOS UN ELEMENTO LUMINOSO O REFLECTANTE VISIBLE A 150 METROS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_visibility", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года, двигаясь на СИМ между закатом и восходом солнца или при заметно сниженной видимости, что должен иметь при себе водитель?", "answersRu": ["Только одежду тёмного цвета.", "Ничего дополнительного, если у СИМ есть звонок.", "Как минимум один светящийся или светоотражающий элемент, видимый на расстоянии 150 метров."], "explanationRu": "НОВАЯ СТАТЬЯ 118 ТРЕБУЕТ КАК МИНИМУМ ОДИН СВЕТЯЩИЙСЯ ИЛИ СВЕТООТРАЖАЮЩИЙ ЭЛЕМЕНТ, ВИДИМЫЙ НА РАССТОЯНИИ 150 МЕТРОВ."}, {"id": "01d1fb2200d996f781d0", "category": "B", "question": "¿A qué distancia mínima debe ser visible el elemento luminoso o reflectante del conductor de VMP en las condiciones previstas por la norma desde octubre de 2026?", "answers": ["150 metros.", "25 metros.", "50 metros."], "correctIndex": 0, "explanation": "LA DISTANCIA MÍNIMA DE VISIBILIDAD ESTABLECIDA ES DE 150 METROS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_visibility", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "На каком минимальном расстоянии должен быть виден светящийся или светоотражающий элемент водителя СИМ в условиях, предусмотренных нормой с октября 2026 года?", "answersRu": ["150 метров.", "25 метров.", "50 метров."], "explanationRu": "УСТАНОВЛЕННОЕ МИНИМАЛЬНОЕ РАССТОЯНИЕ ВИДИМОСТИ СОСТАВЛЯЕТ 150 МЕТРОВ."}, {"id": "cd5eefb5fa025ada08a1", "category": "B", "question": "Desde el 1 de octubre de 2026, un profesional que desarrolla su actividad circulando en VMP, ¿cuándo deberá usar chaleco reflectante de alta visibilidad?", "answers": ["Cuando circule, en todo tipo de vías.", "Solo por la noche.", "Únicamente en autopistas."], "correctIndex": 0, "explanation": "LOS PROFESIONALES QUE CIRCULAN EN VMP DEBERÁN UTILIZAR CHALECO REFLECTANTE CUANDO CIRCULEN EN TODO TIPO DE VÍAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_visibility", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года профессионал, осуществляющий деятельность на СИМ, когда должен использовать светоотражающий жилет повышенной видимости?", "answersRu": ["Когда едет, на любых дорогах.", "Только ночью.", "Только на автомагистралях."], "explanationRu": "ПРОФЕССИОНАЛЫ, ПЕРЕДВИГАЮЩИЕСЯ НА СИМ, ДОЛЖНЫ ИСПОЛЬЗОВАТЬ СВЕТООТРАЖАЮЩИЙ ЖИЛЕТ ПРИ ДВИЖЕНИИ ПО ЛЮБЫМ ДОРОГАМ."}, {"id": "38ceaf1472b747d4276c", "category": "B", "question": "Un repartidor profesional en VMP circula de día por una calle urbana a partir del 1 de octubre de 2026. ¿Debe llevar chaleco reflectante?", "answers": ["Solo si llueve.", "Sí.", "No."], "correctIndex": 1, "explanation": "PARA LOS PROFESIONALES LA OBLIGACIÓN DE CHALECO SE EXTIENDE A TODO TIPO DE VÍAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_vmp_visibility", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Профессиональный курьер на СИМ едет днём по городской улице после 1 октября 2026 года. Должен ли он носить светоотражающий жилет?", "answersRu": ["Только если идёт дождь.", "Да.", "Нет."], "explanationRu": "ДЛЯ ПРОФЕССИОНАЛОВ ОБЯЗАННОСТЬ НОШЕНИЯ ЖИЛЕТА РАСПРОСТРАНЯЕТСЯ НА ЛЮБЫЕ ДОРОГИ."}, {"id": "fefdfefe8d166bb477c9", "category": "B", "question": "A partir del 1 de octubre de 2026, ¿se mantienen las antiguas exenciones generales al casco para ciclistas en vías interurbanas?", "answers": ["Solo se mantienen para menores.", "No.", "Sí, todas."], "correctIndex": 1, "explanation": "LA REFORMA SUPRIME LAS EXENCIONES DE USO DEL CASCO EN VÍAS INTERURBANAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_cyclists_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года сохраняются ли старые общие исключения из обязанности носить шлем для велосипедистов на загородных дорогах?", "answersRu": ["Сохраняются только для несовершеннолетних.", "Нет.", "Да, все."], "explanationRu": "РЕФОРМА ОТМЕНЯЕТ ИСКЛЮЧЕНИЯ ИЗ ОБЯЗАННОСТИ НОШЕНИЯ ШЛЕМА НА ЗАГОРОДНЫХ ДОРОГАХ."}, {"id": "0bce1dbab8f635a739d7", "category": "B", "question": "Desde el 1 de octubre de 2026, un ciclista adulto en vía interurbana, ¿deberá llevar casco adecuadamente abrochado?", "answers": ["Sí.", "No, si hace calor.", "Solo en descensos prolongados."], "correctIndex": 0, "explanation": "EL CASCO SERÁ OBLIGATORIO PARA LOS CICLISTAS EN VÍAS INTERURBANAS SIN LAS ANTIGUAS EXENCIONES.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_cyclists_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года взрослый велосипедист на загородной дороге должен ли носить правильно застёгнутый шлем?", "answersRu": ["Да.", "Нет, если жарко.", "Только на длинных спусках."], "explanationRu": "ШЛЕМ БУДЕТ ОБЯЗАТЕЛЕН ДЛЯ ВЕЛОСИПЕДИСТОВ НА ЗАГОРОДНЫХ ДОРОГАХ, БЕЗ СТАРЫХ ИСКЛЮЧЕНИЙ."}, {"id": "8ef7f49edf548d1d2d9d", "category": "B", "question": "Desde octubre de 2026, quien desarrolla su actividad profesional circulando en bicicleta, ¿debe utilizar casco también en vías urbanas y travesías?", "answers": ["Solo si supera 25 km/h.", "Sí.", "No."], "correctIndex": 1, "explanation": "LOS CICLISTAS PROFESIONALES DEBERÁN USAR CASCO DURANTE SU ACTIVIDAD TAMBIÉN EN VÍAS URBANAS Y TRAVESÍAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_cyclists_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С октября 2026 года тот, кто осуществляет профессиональную деятельность на велосипеде, должен ли использовать шлем также на городских дорогах и участках через населённые пункты?", "answersRu": ["Только если скорость превышает 25 км/ч.", "Да.", "Нет."], "explanationRu": "ПРОФЕССИОНАЛЬНЫЕ ВЕЛОСИПЕДИСТЫ ДОЛЖНЫ ИСПОЛЬЗОВАТЬ ШЛЕМ ВО ВРЕМЯ СВОЕЙ ДЕЯТЕЛЬНОСТИ ТАКЖЕ НА ГОРОДСКИХ ДОРОГАХ И УЧАСТКАХ ЧЕРЕЗ НАСЕЛЁННЫЕ ПУНКТЫ."}, {"id": "f160190bac400b521ba9", "category": "B", "question": "Un rider profesional en bicicleta, a partir del 1 de octubre de 2026, ¿deberá utilizar chaleco reflectante de alta visibilidad mientras circula?", "answers": ["Sí.", "Solo de noche.", "No."], "correctIndex": 0, "explanation": "LA REFORMA EXIGE CHALECO REFLECTANTE A LOS PROFESIONALES QUE CIRCULAN EN BICICLETA.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_cyclists_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Профессиональный велокурьер с 1 октября 2026 года должен ли использовать светоотражающий жилет повышенной видимости во время движения?", "answersRu": ["Да.", "Только ночью.", "Нет."], "explanationRu": "РЕФОРМА ТРЕБУЕТ СВЕТООТРАЖАЮЩИЙ ЖИЛЕТ ДЛЯ ПРОФЕССИОНАЛОВ, ПЕРЕДВИГАЮЩИХСЯ НА ВЕЛОСИПЕДЕ."}, {"id": "c97189115b7bcd3f0e38", "category": "B", "question": "Desde el 1 de octubre de 2026, al adelantar a un ciclista en una vía interurbana, ¿cuánto deberá reducir el conductor su velocidad respecto al límite de la vía?", "answers": ["Al menos 20 km/h.", "Al menos 5 km/h.", "No tendrá que reducirla si deja 1,5 metros."], "correctIndex": 0, "explanation": "LA REFORMA EXIGE REDUCIR AL MENOS 20 KM/H RESPECTO DEL LÍMITE DE LA VÍA AL ADELANTAR A CICLISTAS EN VÍA INTERURBANA.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_overtake_cyclists", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года, обгоняя велосипедиста на загородной дороге, насколько водитель должен снизить скорость относительно ограничения на этой дороге?", "answersRu": ["Не менее чем на 20 км/ч.", "Не менее чем на 5 км/ч.", "Снижать не придётся, если оставить интервал 1,5 метра."], "explanationRu": "РЕФОРМА ТРЕБУЕТ СНИЖЕНИЯ НЕ МЕНЕЕ ЧЕМ НА 20 КМ/Ч ОТНОСИТЕЛЬНО ОГРАНИЧЕНИЯ ДОРОГИ ПРИ ОБГОНЕ ВЕЛОСИПЕДИСТОВ НА ЗАГОРОДНОЙ ДОРОГЕ."}, {"id": "a79f30907597635110f1", "category": "B", "question": "En una vía interurbana limitada a 90 km/h, desde octubre de 2026, al adelantar a un ciclista la velocidad del vehículo que adelanta deberá ser como máximo...", "answers": ["90 km/h.", "80 km/h.", "70 km/h."], "correctIndex": 2, "explanation": "DEBE REDUCIRSE AL MENOS 20 KM/H RESPECTO DEL LÍMITE: 90 - 20 = 70 KM/H.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_overtake_cyclists", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "На загородной дороге с ограничением 90 км/ч, с октября 2026 года, при обгоне велосипедиста скорость обгоняющего автомобиля должна быть максимум...", "answersRu": ["90 км/ч.", "80 км/ч.", "70 км/ч."], "explanationRu": "НУЖНО СНИЗИТЬ СКОРОСТЬ НЕ МЕНЕЕ ЧЕМ НА 20 КМ/Ч ОТНОСИТЕЛЬНО ОГРАНИЧЕНИЯ: 90 − 20 = 70 КМ/Ч."}, {"id": "1ce95d57d4ae47867406", "category": "B", "question": "Desde octubre de 2026, en una calzada interurbana con más de un carril por sentido, para adelantar a un ciclista el conductor deberá...", "answers": ["cambiar completamente de carril y mantener además la separación lateral exigida.", "permanecer siempre en su carril.", "usar el arcén para adelantar."], "correctIndex": 0, "explanation": "EN CALZADAS CON MÁS DE UN CARRIL POR SENTIDO, LA REFORMA EXIGE EL CAMBIO COMPLETO DE CARRIL PARA EL ADELANTAMIENTO.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_overtake_cyclists", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С октября 2026 года на загородной дороге с более чем одной полосой в каждом направлении, чтобы обогнать велосипедиста, водитель должен...", "answersRu": ["полностью перестроиться на другую полосу и, кроме того, соблюдать требуемый боковой интервал.", "всегда оставаться на своей полосе.", "использовать обочину для обгона."], "explanationRu": "НА ПРОЕЗЖЕЙ ЧАСТИ С БОЛЕЕ ЧЕМ ОДНОЙ ПОЛОСОЙ В КАЖДОМ НАПРАВЛЕНИИ РЕФОРМА ТРЕБУЕТ ПОЛНОЙ СМЕНЫ ПОЛОСЫ ДЛЯ ОБГОНА."}, {"id": "6040aafccd3a4ff6497c", "category": "B", "question": "Al adelantar a un ciclista en una vía interurbana con varios carriles por sentido desde octubre de 2026, ¿desaparece la obligación de separación lateral por cambiar de carril?", "answers": ["Sí.", "Solo si el ciclista circula por el arcén.", "No."], "correctIndex": 2, "explanation": "EL CAMBIO COMPLETO DE CARRIL SE AÑADE A LA PROTECCIÓN LATERAL, NO LA SUSTITUYE.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_overtake_cyclists", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "При обгоне велосипедиста на загородной дороге с несколькими полосами в каждом направлении с октября 2026 года исчезает ли обязанность соблюдать боковой интервал из-за смены полосы?", "answersRu": ["Да.", "Только если велосипедист едет по обочине.", "Нет."], "explanationRu": "ПОЛНАЯ СМЕНА ПОЛОСЫ ДОБАВЛЯЕТСЯ К БОКОВОЙ ЗАЩИТЕ, А НЕ ЗАМЕНЯЕТ ЕЁ."}, {"id": "1bb528a60d004e00ed0f", "category": "B", "question": "Desde el 1 de octubre de 2026, en vías urbanas los ciclistas circularán preferentemente...", "answers": ["por el centro del carril.", "pegados siempre al bordillo derecho.", "por la acera."], "correctIndex": 0, "explanation": "LA REFORMA ESTABLECE COMO CRITERIO PREFERENTE EL CENTRO DEL CARRIL EN VÍAS URBANAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_cyclists_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года на городских дорогах велосипедисты будут преимущественно двигаться...", "answersRu": ["по центру полосы.", "всегда прижимаясь к правому бордюру.", "по тротуару."], "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ КАК ПРЕДПОЧТИТЕЛЬНЫЙ КРИТЕРИЙ ДВИЖЕНИЕ ПО ЦЕНТРУ ПОЛОСЫ НА ГОРОДСКИХ ДОРОГАХ."}, {"id": "d5849a44b5c8f8e9a5e3", "category": "B", "question": "¿Cuál es el objetivo de favorecer que el ciclista ocupe preferentemente el centro del carril urbano?", "answers": ["Mejorar su seguridad y visibilidad dentro de la circulación.", "Facilitar que los turismos lo adelanten dentro del mismo carril.", "Obligarle a circular más rápido."], "correctIndex": 0, "explanation": "LA POSICIÓN CENTRAL PREFERENTE BUSCA MEJORAR LA SEGURIDAD DEL CICLISTA EN EL ENTORNO URBANO.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_cyclists_helmet", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Какова цель поощрения того, чтобы велосипедист преимущественно занимал центр городской полосы?", "answersRu": ["Повысить его безопасность и заметность в потоке движения.", "Облегчить легковым автомобилям обгон в пределах той же полосы.", "Заставить его ехать быстрее."], "explanationRu": "ПРЕДПОЧТИТЕЛЬНОЕ ЦЕНТРАЛЬНОЕ ПОЛОЖЕНИЕ НАПРАВЛЕНО НА ПОВЫШЕНИЕ БЕЗОПАСНОСТИ ВЕЛОСИПЕДИСТА В ГОРОДСКОЙ СРЕДЕ."}, {"id": "6925f5de78bdb3403412", "category": "B", "question": "Desde el 1 de octubre de 2026, cuando por una retención los vehículos circulen a paso de peatón o estén detenidos, ¿qué deberán hacer?", "answers": ["Ocupar el centro para impedir adelantamientos.", "Circular por el arcén todos ellos.", "Orillarse para dejar libre un espacio central para policía y servicios de emergencia."], "correctIndex": 2, "explanation": "LA REFORMA REGULA EL CARRIL DE EMERGENCIA: LOS VEHÍCULOS DEBEN ORILLARSE Y DEJAR UN ESPACIO CENTRAL LIBRE.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_emergency_corridor", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года, когда из-за затора автомобили движутся со скоростью пешехода или стоят, что им нужно делать?", "answersRu": ["Занимать центр, чтобы препятствовать обгону.", "Всем ехать по обочине.", "Прижаться к краю, оставив свободным центральное пространство для полиции и экстренных служб."], "explanationRu": "РЕФОРМА РЕГУЛИРУЕТ АВАРИЙНЫЙ КОРИДОР: АВТОМОБИЛИ ДОЛЖНЫ ПРИЖАТЬСЯ К КРАЮ И ОСТАВИТЬ СВОБОДНЫМ ЦЕНТРАЛЬНОЕ ПРОСТРАНСТВО."}, {"id": "d380a212cf81ee37ba39", "category": "B", "question": "¿Para quién se reserva principalmente el espacio central denominado «carril de emergencia» en una retención?", "answers": ["Para motocicletas particulares.", "Para turismos con un solo ocupante.", "Para vehículos de policía y demás servicios de emergencia."], "correctIndex": 2, "explanation": "EL ESPACIO CENTRAL SE CREA PARA FACILITAR EL PASO DE LOS SERVICIOS DE EMERGENCIA.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_emergency_corridor", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Для кого в первую очередь резервируется центральное пространство, называемое «аварийным коридором», при заторе?", "answersRu": ["Для частных мотоциклов.", "Для легковых автомобилей с одним пассажиром.", "Для автомобилей полиции и других экстренных служб."], "explanationRu": "ЦЕНТРАЛЬНОЕ ПРОСТРАНСТВО СОЗДАЁТСЯ ДЛЯ ОБЛЕГЧЕНИЯ ПРОЕЗДА ЭКСТРЕННЫХ СЛУЖБ."}, {"id": "19cce06a6b3ca0ec813b", "category": "B", "question": "Desde octubre de 2026, si la circulación en autopista o autovía está dificultada por nieve, ¿estará permitido adelantar?", "answers": ["Sí, siempre.", "Solo a vehículos pesados.", "No."], "correctIndex": 2, "explanation": "EN ESTAS CONDICIONES QUEDARÁ PROHIBIDO ADELANTAR.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_snow_motorways", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С октября 2026 года, если движение по автомагистрали или скоростной дороге затруднено снегом, будет ли разрешён обгон?", "answersRu": ["Да, всегда.", "Только тяжёлым транспортным средствам.", "Нет."], "explanationRu": "В ТАКИХ УСЛОВИЯХ ОБГОН БУДЕТ ЗАПРЕЩЁН."}, {"id": "5453dc72b77ced1b79de", "category": "B", "question": "Con nieve que dificulta la circulación en autopista desde octubre de 2026, ¿qué carril debe utilizarse como regla principal?", "answers": ["Cualquier carril indistintamente.", "El situado más a la derecha.", "El más a la izquierda."], "correctIndex": 1, "explanation": "LA NORMA OBLIGA A CIRCULAR POR EL CARRIL SITUADO MÁS A LA DERECHA.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_snow_motorways", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "При снеге, затрудняющем движение по автомагистрали, с октября 2026 года какую полосу нужно использовать как основное правило?", "answersRu": ["Любую полосу без разницы.", "Крайнюю правую.", "Крайнюю левую."], "explanationRu": "НОРМА ОБЯЗЫВАЕТ ДВИГАТЬСЯ ПО КРАЙНЕЙ ПРАВОЙ ПОЛОСЕ."}, {"id": "2f1a700d59447682281d", "category": "B", "question": "Si una autopista tiene tres o más carriles por sentido y la nieve dificulta la circulación, desde octubre de 2026, ¿puede utilizarse el carril contiguo al derecho?", "answers": ["No, nunca.", "Solo por motocicletas.", "Sí."], "correctIndex": 2, "explanation": "EN TRAMOS CON TRES O MÁS CARRILES POR SENTIDO PODRÁ UTILIZARSE TAMBIÉN EL CONTIGUO AL CARRIL DERECHO.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_snow_motorways", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Если на автомагистрали три или более полос в каждом направлении и снег затрудняет движение, с октября 2026 года можно ли использовать полосу, соседнюю с правой?", "answersRu": ["Нет, никогда.", "Только мотоциклам.", "Да."], "explanationRu": "НА УЧАСТКАХ С ТРЕМЯ ИЛИ БОЛЕЕ ПОЛОСАМИ В КАЖДОМ НАПРАВЛЕНИИ МОЖНО ТАКЖЕ ИСПОЛЬЗОВАТЬ ПОЛОСУ, СОСЕДНЮЮ С ПРАВОЙ."}, {"id": "65fcffcedd4887ede8ca", "category": "B", "question": "En esas condiciones de nieve, ¿para qué deben quedar expeditos el resto de carriles situados a la izquierda?", "answers": ["Para vehículos de emergencia y quitanieves.", "Para turismos que quieran adelantar.", "Para estacionamiento temporal."], "correctIndex": 0, "explanation": "LOS CARRILES RESTANTES A LA IZQUIERDA DEBEN QUEDAR LIBRES PARA EMERGENCIAS Y QUITANIEVES.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_snow_motorways", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "В этих снежных условиях для чего должны оставаться свободными остальные полосы слева?", "answersRu": ["Для аварийных служб и снегоуборочной техники.", "Для легковых автомобилей, желающих обогнать.", "Для временной стоянки."], "explanationRu": "ОСТАЛЬНЫЕ ПОЛОСЫ СЛЕВА ДОЛЖНЫ ОСТАВАТЬСЯ СВОБОДНЫМИ ДЛЯ ЭКСТРЕННЫХ СЛУЖБ И СНЕГОУБОРОЧНОЙ ТЕХНИКИ."}, {"id": "8e63bfb11ac1fb8c3893", "category": "B", "question": "Desde el 1 de octubre de 2026, los conductores y pasajeros de motocicletas y ciclomotores, ¿deberán utilizar calzado cerrado?", "answers": ["Sí, en todo tipo de vías.", "Solo en vías interurbanas.", "No."], "correctIndex": 0, "explanation": "LA REFORMA EXIGE CALZADO CERRADO QUE CUBRA TODO EL PIE EN TODO TIPO DE VÍAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorcycle_gear", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года водители и пассажиры мотоциклов и мопедов должны ли носить закрытую обувь?", "answersRu": ["Да, на любых дорогах.", "Только на загородных дорогах.", "Нет."], "explanationRu": "РЕФОРМА ТРЕБУЕТ ЗАКРЫТУЮ ОБУВЬ, ПОКРЫВАЮЩУЮ ВСЮ СТОПУ, НА ЛЮБЫХ ДОРОГАХ."}, {"id": "9e2b7de982cb7a5bda42", "category": "B", "question": "A partir del 1 de octubre de 2026, unas sandalias abiertas, ¿cumplen la nueva exigencia de calzado para un motorista?", "answers": ["Sí.", "Solo en ciudad.", "No."], "correctIndex": 2, "explanation": "LA NORMA EXIGE CALZADO CERRADO QUE CUBRA TODO EL PIE.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorcycle_gear", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года открытые сандалии — соответствуют ли они новому требованию к обуви для мотоциклиста?", "answersRu": ["Да.", "Только в городе.", "Нет."], "explanationRu": "НОРМА ТРЕБУЕТ ЗАКРЫТУЮ ОБУВЬ, ПОКРЫВАЮЩУЮ ВСЮ СТОПУ."}, {"id": "da2fa0420b076f3a66d5", "category": "B", "question": "Desde el 1 de octubre de 2026, ¿en qué vías deberán utilizar guantes de protección los conductores y pasajeros de motocicletas y ciclomotores?", "answers": ["Únicamente en estacionamientos.", "En vías interurbanas.", "Solo en vías urbanas."], "correctIndex": 1, "explanation": "LA REFORMA ESTABLECE EL USO DE GUANTES DE PROTECCIÓN EN VÍAS INTERURBANAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorcycle_gear", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С 1 октября 2026 года на каких дорогах водители и пассажиры мотоциклов и мопедов должны использовать защитные перчатки?", "answersRu": ["Только на стоянках.", "На загородных дорогах.", "Только на городских дорогах."], "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ ИСПОЛЬЗОВАНИЕ ЗАЩИТНЫХ ПЕРЧАТОК НА ЗАГОРОДНЫХ ДОРОГАХ."}, {"id": "2d2bba1feda00a895e17", "category": "B", "question": "Un motorista circula por una carretera interurbana después del 1 de octubre de 2026. ¿Deberá usar guantes de protección?", "answers": ["No.", "Solo si llueve.", "Sí."], "correctIndex": 2, "explanation": "DESDE ESA FECHA EL USO DE GUANTES DE PROTECCIÓN ES OBLIGATORIO EN VÍAS INTERURBANAS.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorcycle_gear", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Мотоциклист едет по загородной дороге после 1 октября 2026 года. Должен ли он использовать защитные перчатки?", "answersRu": ["Нет.", "Только если идёт дождь.", "Да."], "explanationRu": "С ЭТОЙ ДАТЫ ИСПОЛЬЗОВАНИЕ ЗАЩИТНЫХ ПЕРЧАТОК ОБЯЗАТЕЛЬНО НА ЗАГОРОДНЫХ ДОРОГАХ."}, {"id": "6ba5fab24775d1909685", "category": "B", "question": "Al estacionar una autocaravana desde octubre de 2026, ¿puede extender elementos propios que desborden el perímetro del vehículo?", "answers": ["Sí, siempre.", "Solo por el lado de la acera.", "No."], "correctIndex": 2, "explanation": "LA REFORMA DISPONE QUE NO SE EXTIENDAN ELEMENTOS QUE DESBORDEN LA PROYECCIÓN EN PLANTA DEL VEHÍCULO.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorhome_parking", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "При парковке автодома с октября 2026 года может ли он выдвигать собственные элементы, выступающие за периметр транспортного средства?", "answersRu": ["Да, всегда.", "Только со стороны тротуара.", "Нет."], "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ, ЧТО НЕЛЬЗЯ ВЫДВИГАТЬ ЭЛЕМЕНТЫ, ВЫСТУПАЮЩИЕ ЗА ГАБАРИТЫ АВТОМОБИЛЯ В ПЛАНЕ."}, {"id": "f06415cbb715c531f5d6", "category": "B", "question": "Una autocaravana correctamente estacionada, ¿puede verter fluidos procedentes del habitáculo?", "answers": ["Sí, si son aguas limpias.", "Sí, de noche.", "No."], "correctIndex": 2, "explanation": "EL ESTACIONAMIENTO DEBE REALIZARSE SIN VERTER FLUIDOS PROCEDENTES DEL HABITÁCULO.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorhome_parking", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Правильно припаркованный автодом — может ли он сливать жидкости из жилого отсека?", "answersRu": ["Да, если это чистая вода.", "Да, ночью.", "Нет."], "explanationRu": "ПАРКОВКА ДОЛЖНА ОСУЩЕСТВЛЯТЬСЯ БЕЗ СЛИВА ЖИДКОСТЕЙ ИЗ ЖИЛОГО ОТСЕКА."}, {"id": "83f6cef1aebc006532f7", "category": "B", "question": "Desde octubre de 2026, una autocaravana estacionada debe descansar...", "answers": ["solo sobre sus neumáticos, con posibilidad de usar calzos o cuñas de seguridad.", "sobre patas estabilizadoras obligatoriamente.", "con al menos una rueda elevada."], "correctIndex": 0, "explanation": "LA REFORMA PREVÉ QUE DESCANSE SOLO SOBRE LOS NEUMÁTICOS, AUNQUE PERMITE CALZOS O CUÑAS DE SEGURIDAD.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorhome_parking", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С октября 2026 года припаркованный автодом должен опираться...", "answersRu": ["только на свои шины, с возможностью использования противооткатных упоров или клиньев безопасности.", "обязательно на стабилизирующие опоры.", "хотя бы с одним приподнятым колесом."], "explanationRu": "РЕФОРМА ПРЕДУСМАТРИВАЕТ, ЧТО ОН ОПИРАЕТСЯ ТОЛЬКО НА ШИНЫ, ХОТЯ И ДОПУСКАЕТ ПРОТИВООТКАТНЫЕ УПОРЫ ИЛИ КЛИНЬЯ БЕЗОПАСНОСТИ."}, {"id": "c42640342c5636a06764", "category": "B", "question": "¿Permite la nueva norma utilizar calzos o cuñas de seguridad al estacionar una autocaravana?", "answers": ["No.", "Solo en campings privados.", "Sí."], "correctIndex": 2, "explanation": "SE ADMITE LA POSIBILIDAD DE UTILIZAR CALZOS O CUÑAS DE SEGURIDAD.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_motorhome_parking", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Разрешает ли новая норма использовать противооткатные упоры или клинья безопасности при парковке автодома?", "answersRu": ["Нет.", "Только на частных кемпингах.", "Да."], "explanationRu": "ДОПУСКАЕТСЯ ВОЗМОЖНОСТЬ ИСПОЛЬЗОВАНИЯ ПРОТИВООТКАТНЫХ УПОРОВ ИЛИ КЛИНЬЕВ БЕЗОПАСНОСТИ."}, {"id": "bc69b63a4d937161fe04", "category": "B", "question": "Desde octubre de 2026, en un paso para peatones con semáforo, como norma general, ¿puede coincidir la luz ámbar intermitente para vehículos con la luz verde para peatones?", "answers": ["No.", "Sí, siempre.", "Solo en autopistas."], "correctIndex": 0, "explanation": "LA REFORMA ESTABLECE COMO NORMA GENERAL QUE NO COINCIDAN AMBAS INDICACIONES.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_pedestrian_lights", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "С октября 2026 года на пешеходном переходе со светофором, как общее правило, может ли мигающий жёлтый сигнал для транспортных средств совпадать с зелёным сигналом для пешеходов?", "answersRu": ["Нет.", "Да, всегда.", "Только на автомагистралях."], "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ КАК ОБЩЕЕ ПРАВИЛО, ЧТО ЭТИ ДВА СИГНАЛА НЕ ДОЛЖНЫ СОВПАДАТЬ."}, {"id": "44f4442aaba4c958b58a", "category": "B", "question": "¿Qué combinación se pretende evitar como regla general en pasos peatonales semaforizados desde octubre de 2026?", "answers": ["Rojo para vehículos y verde para peatones.", "Rojo para todos.", "Ámbar intermitente para vehículos y verde para peatones al mismo tiempo."], "correctIndex": 2, "explanation": "SE EVITA LA COINCIDENCIA DEL ÁMBAR INTERMITENTE DE VEHÍCULOS CON EL VERDE PEATONAL.", "image": null, "source": {"kind": "official-material-derived", "version": "2026-08-14"}, "status": "future", "effectiveFrom": "2026-10-01", "teacherExplanationRu": null, "whyOtherAnswersWrongRu": [], "reasoningStepsRu": [], "memoryTipRu": null, "keyTermsEsRu": [], "needsLegalReview": false, "reviewNoteRu": null, "primaryLessonId": "future_pedestrian_lights", "secondaryLessonIds": [], "patchAction": null, "patchReasonRu": null, "questionRu": "Какое сочетание нужно избегать как общее правило на регулируемых светофором пешеходных переходах с октября 2026 года?", "answersRu": ["Красный для транспортных средств и зелёный для пешеходов.", "Красный для всех.", "Мигающий жёлтый для транспортных средств и зелёный для пешеходов одновременно."], "explanationRu": "ИЗБЕГАЕТСЯ СОВПАДЕНИЕ МИГАЮЩЕГО ЖЁЛТОГО СИГНАЛА ДЛЯ ТРАНСПОРТНЫХ СРЕДСТВ С ЗЕЛЁНЫМ ДЛЯ ПЕШЕХОДОВ."}]
+[
+  {
+    "id": "46441761ec9081320c1d",
+    "category": "B",
+    "question": "A partir del 1 de octubre de 2026, ¿cuál será la edad mínima general para conducir un VMP?",
+    "answers": [
+      "15 años.",
+      "12 años.",
+      "18 años."
+    ],
+    "correctIndex": 0,
+    "explanation": "EL REAL DECRETO 518/2026 FIJA EN 15 AÑOS LA EDAD MÍNIMA PARA CONDUCIR UN VMP DESDE EL 1 DE OCTUBRE DE 2026.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_age_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года каким будет общий минимальный возраст для управления СИМ?",
+    "answersRu": [
+      "15 лет.",
+      "12 лет.",
+      "18 лет."
+    ],
+    "explanationRu": "КОРОЛЕВСКИЙ ДЕКРЕТ 518/2026 УСТАНАВЛИВАЕТ МИНИМАЛЬНЫЙ ВОЗРАСТ ДЛЯ УПРАВЛЕНИЯ СИМ В 15 ЛЕТ С 1 ОКТЯБРЯ 2026 ГОДА."
+  },
+  {
+    "id": "6856dd87aaf45c858215",
+    "category": "B",
+    "question": "Una persona de 14 años, ¿podrá conducir un VMP a partir del 1 de octubre de 2026?",
+    "answers": [
+      "Sí, si lleva casco.",
+      "Sí, si va acompañada.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "DESDE EL 1 DE OCTUBRE DE 2026 LA EDAD MÍNIMA GENERAL SERÁ DE 15 AÑOS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_age_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Сможет ли 14-летний человек управлять СИМ с 1 октября 2026 года?",
+    "answersRu": [
+      "Да, если в шлеме.",
+      "Да, если в сопровождении.",
+      "Нет."
+    ],
+    "explanationRu": "С 1 ОКТЯБРЯ 2026 ГОДА ОБЩИЙ МИНИМАЛЬНЫЙ ВОЗРАСТ СОСТАВИТ 15 ЛЕТ."
+  },
+  {
+    "id": "9a4a21ee0cd8d0188073",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, ¿será obligatorio para el conductor de un VMP utilizar casco de protección adecuadamente abrochado?",
+    "answers": [
+      "Sí.",
+      "No.",
+      "Solo en autopista."
+    ],
+    "correctIndex": 0,
+    "explanation": "EL REGLAMENTO MODIFICADO HACE OBLIGATORIO EL CASCO PARA LOS CONDUCTORES DE VMP DESDE EL 1 DE OCTUBRE DE 2026.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_age_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года станет ли для водителя СИМ обязательным использование защитного шлема, правильно застёгнутого?",
+    "answersRu": [
+      "Да.",
+      "Нет.",
+      "Только на автомагистрали."
+    ],
+    "explanationRu": "ИЗМЕНЁННЫЙ РЕГЛАМЕНТ ДЕЛАЕТ ШЛЕМ ОБЯЗАТЕЛЬНЫМ ДЛЯ ВОДИТЕЛЕЙ СИМ С 1 ОКТЯБРЯ 2026 ГОДА."
+  },
+  {
+    "id": "3a282103da3b59e29e21",
+    "category": "B",
+    "question": "A partir del 1 de octubre de 2026, un usuario de VMP circula de día por una vía urbana. ¿Puede prescindir del casco por ser de día?",
+    "answers": [
+      "No.",
+      "Sí.",
+      "Solo si circula a menos de 20 km/h."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA OBLIGACIÓN DE CASCO PARA VMP NO DEPENDE DE QUE SEA DE DÍA O DE NOCHE.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_age_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года пользователь СИМ едет днём по городской дороге. Может ли он обойтись без шлема, потому что сейчас день?",
+    "answersRu": [
+      "Нет.",
+      "Да.",
+      "Только если едет со скоростью менее 20 км/ч."
+    ],
+    "explanationRu": "ОБЯЗАННОСТЬ НОСИТЬ ШЛЕМ ДЛЯ СИМ НЕ ЗАВИСИТ ОТ ТОГО, ДЕНЬ СЕЙЧАС ИЛИ НОЧЬ."
+  },
+  {
+    "id": "17392fe6f28108bbcd0a",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, al circular con VMP entre el ocaso y la salida del sol o con visibilidad sensiblemente reducida, ¿qué debe llevar el conductor?",
+    "answers": [
+      "Solo ropa de color oscuro.",
+      "Nada adicional si el VMP tiene timbre.",
+      "Al menos un elemento luminoso o reflectante visible a 150 metros."
+    ],
+    "correctIndex": 2,
+    "explanation": "EL NUEVO ARTÍCULO 118 EXIGE AL MENOS UN ELEMENTO LUMINOSO O REFLECTANTE VISIBLE A 150 METROS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_visibility",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года, двигаясь на СИМ между закатом и восходом солнца или при заметно сниженной видимости, что должен иметь при себе водитель?",
+    "answersRu": [
+      "Только одежду тёмного цвета.",
+      "Ничего дополнительного, если у СИМ есть звонок.",
+      "Как минимум один светящийся или светоотражающий элемент, видимый на расстоянии 150 метров."
+    ],
+    "explanationRu": "НОВАЯ СТАТЬЯ 118 ТРЕБУЕТ КАК МИНИМУМ ОДИН СВЕТЯЩИЙСЯ ИЛИ СВЕТООТРАЖАЮЩИЙ ЭЛЕМЕНТ, ВИДИМЫЙ НА РАССТОЯНИИ 150 МЕТРОВ."
+  },
+  {
+    "id": "01d1fb2200d996f781d0",
+    "category": "B",
+    "question": "¿A qué distancia mínima debe ser visible el elemento luminoso o reflectante del conductor de VMP en las condiciones previstas por la norma desde octubre de 2026?",
+    "answers": [
+      "150 metros.",
+      "25 metros.",
+      "50 metros."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA DISTANCIA MÍNIMA DE VISIBILIDAD ESTABLECIDA ES DE 150 METROS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_visibility",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "На каком минимальном расстоянии должен быть виден светящийся или светоотражающий элемент водителя СИМ в условиях, предусмотренных нормой с октября 2026 года?",
+    "answersRu": [
+      "150 метров.",
+      "25 метров.",
+      "50 метров."
+    ],
+    "explanationRu": "УСТАНОВЛЕННОЕ МИНИМАЛЬНОЕ РАССТОЯНИЕ ВИДИМОСТИ СОСТАВЛЯЕТ 150 МЕТРОВ."
+  },
+  {
+    "id": "cd5eefb5fa025ada08a1",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, un profesional que desarrolla su actividad circulando en VMP, ¿cuándo deberá usar chaleco reflectante de alta visibilidad?",
+    "answers": [
+      "Cuando circule, en todo tipo de vías.",
+      "Solo por la noche.",
+      "Únicamente en autopistas."
+    ],
+    "correctIndex": 0,
+    "explanation": "LOS PROFESIONALES QUE CIRCULAN EN VMP DEBERÁN UTILIZAR CHALECO REFLECTANTE CUANDO CIRCULEN EN TODO TIPO DE VÍAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_visibility",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года профессионал, осуществляющий деятельность на СИМ, когда должен использовать светоотражающий жилет повышенной видимости?",
+    "answersRu": [
+      "Когда едет, на любых дорогах.",
+      "Только ночью.",
+      "Только на автомагистралях."
+    ],
+    "explanationRu": "ПРОФЕССИОНАЛЫ, ПЕРЕДВИГАЮЩИЕСЯ НА СИМ, ДОЛЖНЫ ИСПОЛЬЗОВАТЬ СВЕТООТРАЖАЮЩИЙ ЖИЛЕТ ПРИ ДВИЖЕНИИ ПО ЛЮБЫМ ДОРОГАМ."
+  },
+  {
+    "id": "38ceaf1472b747d4276c",
+    "category": "B",
+    "question": "Un repartidor profesional en VMP circula de día por una calle urbana a partir del 1 de octubre de 2026. ¿Debe llevar chaleco reflectante?",
+    "answers": [
+      "Solo si llueve.",
+      "Sí.",
+      "No."
+    ],
+    "correctIndex": 1,
+    "explanation": "PARA LOS PROFESIONALES LA OBLIGACIÓN DE CHALECO SE EXTIENDE A TODO TIPO DE VÍAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_visibility",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Профессиональный курьер на СИМ едет днём по городской улице после 1 октября 2026 года. Должен ли он носить светоотражающий жилет?",
+    "answersRu": [
+      "Только если идёт дождь.",
+      "Да.",
+      "Нет."
+    ],
+    "explanationRu": "ДЛЯ ПРОФЕССИОНАЛОВ ОБЯЗАННОСТЬ НОШЕНИЯ ЖИЛЕТА РАСПРОСТРАНЯЕТСЯ НА ЛЮБЫЕ ДОРОГИ."
+  },
+  {
+    "id": "fefdfefe8d166bb477c9",
+    "category": "B",
+    "question": "A partir del 1 de octubre de 2026, ¿se mantienen las antiguas exenciones generales al casco para ciclistas en vías interurbanas?",
+    "answers": [
+      "Solo se mantienen para menores.",
+      "No.",
+      "Sí, todas."
+    ],
+    "correctIndex": 1,
+    "explanation": "LA REFORMA SUPRIME LAS EXENCIONES DE USO DEL CASCO EN VÍAS INTERURBANAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclists_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года сохраняются ли старые общие исключения из обязанности носить шлем для велосипедистов на загородных дорогах?",
+    "answersRu": [
+      "Сохраняются только для несовершеннолетних.",
+      "Нет.",
+      "Да, все."
+    ],
+    "explanationRu": "РЕФОРМА ОТМЕНЯЕТ ИСКЛЮЧЕНИЯ ИЗ ОБЯЗАННОСТИ НОШЕНИЯ ШЛЕМА НА ЗАГОРОДНЫХ ДОРОГАХ."
+  },
+  {
+    "id": "0bce1dbab8f635a739d7",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, un ciclista adulto en vía interurbana, ¿deberá llevar casco adecuadamente abrochado?",
+    "answers": [
+      "Sí.",
+      "No, si hace calor.",
+      "Solo en descensos prolongados."
+    ],
+    "correctIndex": 0,
+    "explanation": "EL CASCO SERÁ OBLIGATORIO PARA LOS CICLISTAS EN VÍAS INTERURBANAS SIN LAS ANTIGUAS EXENCIONES.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclists_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года взрослый велосипедист на загородной дороге должен ли носить правильно застёгнутый шлем?",
+    "answersRu": [
+      "Да.",
+      "Нет, если жарко.",
+      "Только на длинных спусках."
+    ],
+    "explanationRu": "ШЛЕМ БУДЕТ ОБЯЗАТЕЛЕН ДЛЯ ВЕЛОСИПЕДИСТОВ НА ЗАГОРОДНЫХ ДОРОГАХ, БЕЗ СТАРЫХ ИСКЛЮЧЕНИЙ."
+  },
+  {
+    "id": "8ef7f49edf548d1d2d9d",
+    "category": "B",
+    "question": "Desde octubre de 2026, quien desarrolla su actividad profesional circulando en bicicleta, ¿debe utilizar casco también en vías urbanas y travesías?",
+    "answers": [
+      "Solo si supera 25 km/h.",
+      "Sí.",
+      "No."
+    ],
+    "correctIndex": 1,
+    "explanation": "LOS CICLISTAS PROFESIONALES DEBERÁN USAR CASCO DURANTE SU ACTIVIDAD TAMBIÉN EN VÍAS URBANAS Y TRAVESÍAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclists_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года тот, кто осуществляет профессиональную деятельность на велосипеде, должен ли использовать шлем также на городских дорогах и участках через населённые пункты?",
+    "answersRu": [
+      "Только если скорость превышает 25 км/ч.",
+      "Да.",
+      "Нет."
+    ],
+    "explanationRu": "ПРОФЕССИОНАЛЬНЫЕ ВЕЛОСИПЕДИСТЫ ДОЛЖНЫ ИСПОЛЬЗОВАТЬ ШЛЕМ ВО ВРЕМЯ СВОЕЙ ДЕЯТЕЛЬНОСТИ ТАКЖЕ НА ГОРОДСКИХ ДОРОГАХ И УЧАСТКАХ ЧЕРЕЗ НАСЕЛЁННЫЕ ПУНКТЫ."
+  },
+  {
+    "id": "f160190bac400b521ba9",
+    "category": "B",
+    "question": "Un rider profesional en bicicleta, a partir del 1 de octubre de 2026, ¿deberá utilizar chaleco reflectante de alta visibilidad mientras circula?",
+    "answers": [
+      "Sí.",
+      "Solo de noche.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA EXIGE CHALECO REFLECTANTE A LOS PROFESIONALES QUE CIRCULAN EN BICICLETA.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclists_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Профессиональный велокурьер с 1 октября 2026 года должен ли использовать светоотражающий жилет повышенной видимости во время движения?",
+    "answersRu": [
+      "Да.",
+      "Только ночью.",
+      "Нет."
+    ],
+    "explanationRu": "РЕФОРМА ТРЕБУЕТ СВЕТООТРАЖАЮЩИЙ ЖИЛЕТ ДЛЯ ПРОФЕССИОНАЛОВ, ПЕРЕДВИГАЮЩИХСЯ НА ВЕЛОСИПЕДЕ."
+  },
+  {
+    "id": "c97189115b7bcd3f0e38",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, al adelantar a un ciclista en una vía interurbana, ¿cuánto deberá reducir el conductor su velocidad respecto al límite de la vía?",
+    "answers": [
+      "Al menos 20 km/h.",
+      "Al menos 5 km/h.",
+      "No tendrá que reducirla si deja 1,5 metros."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA EXIGE REDUCIR AL MENOS 20 KM/H RESPECTO DEL LÍMITE DE LA VÍA AL ADELANTAR A CICLISTAS EN VÍA INTERURBANA.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_overtake_cyclists",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года, обгоняя велосипедиста на загородной дороге, насколько водитель должен снизить скорость относительно ограничения на этой дороге?",
+    "answersRu": [
+      "Не менее чем на 20 км/ч.",
+      "Не менее чем на 5 км/ч.",
+      "Снижать не придётся, если оставить интервал 1,5 метра."
+    ],
+    "explanationRu": "РЕФОРМА ТРЕБУЕТ СНИЖЕНИЯ НЕ МЕНЕЕ ЧЕМ НА 20 КМ/Ч ОТНОСИТЕЛЬНО ОГРАНИЧЕНИЯ ДОРОГИ ПРИ ОБГОНЕ ВЕЛОСИПЕДИСТОВ НА ЗАГОРОДНОЙ ДОРОГЕ."
+  },
+  {
+    "id": "a79f30907597635110f1",
+    "category": "B",
+    "question": "En una vía interurbana limitada a 90 km/h, desde octubre de 2026, al adelantar a un ciclista la velocidad del vehículo que adelanta deberá ser como máximo...",
+    "answers": [
+      "90 km/h.",
+      "80 km/h.",
+      "70 km/h."
+    ],
+    "correctIndex": 2,
+    "explanation": "DEBE REDUCIRSE AL MENOS 20 KM/H RESPECTO DEL LÍMITE: 90 - 20 = 70 KM/H.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_overtake_cyclists",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "На загородной дороге с ограничением 90 км/ч, с октября 2026 года, при обгоне велосипедиста скорость обгоняющего автомобиля должна быть максимум...",
+    "answersRu": [
+      "90 км/ч.",
+      "80 км/ч.",
+      "70 км/ч."
+    ],
+    "explanationRu": "НУЖНО СНИЗИТЬ СКОРОСТЬ НЕ МЕНЕЕ ЧЕМ НА 20 КМ/Ч ОТНОСИТЕЛЬНО ОГРАНИЧЕНИЯ: 90 − 20 = 70 КМ/Ч."
+  },
+  {
+    "id": "1ce95d57d4ae47867406",
+    "category": "B",
+    "question": "Desde octubre de 2026, en una calzada interurbana con más de un carril por sentido, para adelantar a un ciclista el conductor deberá...",
+    "answers": [
+      "cambiar completamente de carril y mantener además la separación lateral exigida.",
+      "permanecer siempre en su carril.",
+      "usar el arcén para adelantar."
+    ],
+    "correctIndex": 0,
+    "explanation": "EN CALZADAS CON MÁS DE UN CARRIL POR SENTIDO, LA REFORMA EXIGE EL CAMBIO COMPLETO DE CARRIL PARA EL ADELANTAMIENTO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_overtake_cyclists",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года на загородной дороге с более чем одной полосой в каждом направлении, чтобы обогнать велосипедиста, водитель должен...",
+    "answersRu": [
+      "полностью перестроиться на другую полосу и, кроме того, соблюдать требуемый боковой интервал.",
+      "всегда оставаться на своей полосе.",
+      "использовать обочину для обгона."
+    ],
+    "explanationRu": "НА ПРОЕЗЖЕЙ ЧАСТИ С БОЛЕЕ ЧЕМ ОДНОЙ ПОЛОСОЙ В КАЖДОМ НАПРАВЛЕНИИ РЕФОРМА ТРЕБУЕТ ПОЛНОЙ СМЕНЫ ПОЛОСЫ ДЛЯ ОБГОНА."
+  },
+  {
+    "id": "6040aafccd3a4ff6497c",
+    "category": "B",
+    "question": "Al adelantar a un ciclista en una vía interurbana con varios carriles por sentido desde octubre de 2026, ¿desaparece la obligación de separación lateral por cambiar de carril?",
+    "answers": [
+      "Sí.",
+      "Solo si el ciclista circula por el arcén.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "EL CAMBIO COMPLETO DE CARRIL SE AÑADE A LA PROTECCIÓN LATERAL, NO LA SUSTITUYE.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_overtake_cyclists",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "При обгоне велосипедиста на загородной дороге с несколькими полосами в каждом направлении с октября 2026 года исчезает ли обязанность соблюдать боковой интервал из-за смены полосы?",
+    "answersRu": [
+      "Да.",
+      "Только если велосипедист едет по обочине.",
+      "Нет."
+    ],
+    "explanationRu": "ПОЛНАЯ СМЕНА ПОЛОСЫ ДОБАВЛЯЕТСЯ К БОКОВОЙ ЗАЩИТЕ, А НЕ ЗАМЕНЯЕТ ЕЁ."
+  },
+  {
+    "id": "1bb528a60d004e00ed0f",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, en vías urbanas los ciclistas circularán preferentemente...",
+    "answers": [
+      "por el centro del carril.",
+      "pegados siempre al bordillo derecho.",
+      "por la acera."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA ESTABLECE COMO CRITERIO PREFERENTE EL CENTRO DEL CARRIL EN VÍAS URBANAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclists_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года на городских дорогах велосипедисты будут преимущественно двигаться...",
+    "answersRu": [
+      "по центру полосы.",
+      "всегда прижимаясь к правому бордюру.",
+      "по тротуару."
+    ],
+    "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ КАК ПРЕДПОЧТИТЕЛЬНЫЙ КРИТЕРИЙ ДВИЖЕНИЕ ПО ЦЕНТРУ ПОЛОСЫ НА ГОРОДСКИХ ДОРОГАХ."
+  },
+  {
+    "id": "d5849a44b5c8f8e9a5e3",
+    "category": "B",
+    "question": "¿Cuál es el objetivo de favorecer que el ciclista ocupe preferentemente el centro del carril urbano?",
+    "answers": [
+      "Mejorar su seguridad y visibilidad dentro de la circulación.",
+      "Facilitar que los turismos lo adelanten dentro del mismo carril.",
+      "Obligarle a circular más rápido."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA POSICIÓN CENTRAL PREFERENTE BUSCA MEJORAR LA SEGURIDAD DEL CICLISTA EN EL ENTORNO URBANO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclists_helmet",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Какова цель поощрения того, чтобы велосипедист преимущественно занимал центр городской полосы?",
+    "answersRu": [
+      "Повысить его безопасность и заметность в потоке движения.",
+      "Облегчить легковым автомобилям обгон в пределах той же полосы.",
+      "Заставить его ехать быстрее."
+    ],
+    "explanationRu": "ПРЕДПОЧТИТЕЛЬНОЕ ЦЕНТРАЛЬНОЕ ПОЛОЖЕНИЕ НАПРАВЛЕНО НА ПОВЫШЕНИЕ БЕЗОПАСНОСТИ ВЕЛОСИПЕДИСТА В ГОРОДСКОЙ СРЕДЕ."
+  },
+  {
+    "id": "6925f5de78bdb3403412",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, cuando por una retención los vehículos circulen a paso de peatón o estén detenidos, ¿qué deberán hacer?",
+    "answers": [
+      "Ocupar el centro para impedir adelantamientos.",
+      "Circular por el arcén todos ellos.",
+      "Orillarse para dejar libre un espacio central para policía y servicios de emergencia."
+    ],
+    "correctIndex": 2,
+    "explanation": "LA REFORMA REGULA EL CARRIL DE EMERGENCIA: LOS VEHÍCULOS DEBEN ORILLARSE Y DEJAR UN ESPACIO CENTRAL LIBRE.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_emergency_corridor",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года, когда из-за затора автомобили движутся со скоростью пешехода или стоят, что им нужно делать?",
+    "answersRu": [
+      "Занимать центр, чтобы препятствовать обгону.",
+      "Всем ехать по обочине.",
+      "Прижаться к краю, оставив свободным центральное пространство для полиции и экстренных служб."
+    ],
+    "explanationRu": "РЕФОРМА РЕГУЛИРУЕТ АВАРИЙНЫЙ КОРИДОР: АВТОМОБИЛИ ДОЛЖНЫ ПРИЖАТЬСЯ К КРАЮ И ОСТАВИТЬ СВОБОДНЫМ ЦЕНТРАЛЬНОЕ ПРОСТРАНСТВО."
+  },
+  {
+    "id": "d380a212cf81ee37ba39",
+    "category": "B",
+    "question": "¿Para quién se reserva principalmente el espacio central denominado «carril de emergencia» en una retención?",
+    "answers": [
+      "Para motocicletas particulares.",
+      "Para turismos con un solo ocupante.",
+      "Para vehículos de policía y demás servicios de emergencia."
+    ],
+    "correctIndex": 2,
+    "explanation": "EL ESPACIO CENTRAL SE CREA PARA FACILITAR EL PASO DE LOS SERVICIOS DE EMERGENCIA.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_emergency_corridor",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Для кого в первую очередь резервируется центральное пространство, называемое «аварийным коридором», при заторе?",
+    "answersRu": [
+      "Для частных мотоциклов.",
+      "Для легковых автомобилей с одним пассажиром.",
+      "Для автомобилей полиции и других экстренных служб."
+    ],
+    "explanationRu": "ЦЕНТРАЛЬНОЕ ПРОСТРАНСТВО СОЗДАЁТСЯ ДЛЯ ОБЛЕГЧЕНИЯ ПРОЕЗДА ЭКСТРЕННЫХ СЛУЖБ."
+  },
+  {
+    "id": "19cce06a6b3ca0ec813b",
+    "category": "B",
+    "question": "Desde octubre de 2026, si la circulación en autopista o autovía está dificultada por nieve, ¿estará permitido adelantar?",
+    "answers": [
+      "Sí, siempre.",
+      "Solo a vehículos pesados.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "EN ESTAS CONDICIONES QUEDARÁ PROHIBIDO ADELANTAR.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_snow_motorways",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года, если движение по автомагистрали или скоростной дороге затруднено снегом, будет ли разрешён обгон?",
+    "answersRu": [
+      "Да, всегда.",
+      "Только тяжёлым транспортным средствам.",
+      "Нет."
+    ],
+    "explanationRu": "В ТАКИХ УСЛОВИЯХ ОБГОН БУДЕТ ЗАПРЕЩЁН."
+  },
+  {
+    "id": "5453dc72b77ced1b79de",
+    "category": "B",
+    "question": "Con nieve que dificulta la circulación en autopista desde octubre de 2026, ¿qué carril debe utilizarse como regla principal?",
+    "answers": [
+      "Cualquier carril indistintamente.",
+      "El situado más a la derecha.",
+      "El más a la izquierda."
+    ],
+    "correctIndex": 1,
+    "explanation": "LA NORMA OBLIGA A CIRCULAR POR EL CARRIL SITUADO MÁS A LA DERECHA.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_snow_motorways",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "При снеге, затрудняющем движение по автомагистрали, с октября 2026 года какую полосу нужно использовать как основное правило?",
+    "answersRu": [
+      "Любую полосу без разницы.",
+      "Крайнюю правую.",
+      "Крайнюю левую."
+    ],
+    "explanationRu": "НОРМА ОБЯЗЫВАЕТ ДВИГАТЬСЯ ПО КРАЙНЕЙ ПРАВОЙ ПОЛОСЕ."
+  },
+  {
+    "id": "2f1a700d59447682281d",
+    "category": "B",
+    "question": "Si una autopista tiene tres o más carriles por sentido y la nieve dificulta la circulación, desde octubre de 2026, ¿puede utilizarse el carril contiguo al derecho?",
+    "answers": [
+      "No, nunca.",
+      "Solo por motocicletas.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "EN TRAMOS CON TRES O MÁS CARRILES POR SENTIDO PODRÁ UTILIZARSE TAMBIÉN EL CONTIGUO AL CARRIL DERECHO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_snow_motorways",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Если на автомагистрали три или более полос в каждом направлении и снег затрудняет движение, с октября 2026 года можно ли использовать полосу, соседнюю с правой?",
+    "answersRu": [
+      "Нет, никогда.",
+      "Только мотоциклам.",
+      "Да."
+    ],
+    "explanationRu": "НА УЧАСТКАХ С ТРЕМЯ ИЛИ БОЛЕЕ ПОЛОСАМИ В КАЖДОМ НАПРАВЛЕНИИ МОЖНО ТАКЖЕ ИСПОЛЬЗОВАТЬ ПОЛОСУ, СОСЕДНЮЮ С ПРАВОЙ."
+  },
+  {
+    "id": "65fcffcedd4887ede8ca",
+    "category": "B",
+    "question": "En esas condiciones de nieve, ¿para qué deben quedar expeditos el resto de carriles situados a la izquierda?",
+    "answers": [
+      "Para vehículos de emergencia y quitanieves.",
+      "Para turismos que quieran adelantar.",
+      "Para estacionamiento temporal."
+    ],
+    "correctIndex": 0,
+    "explanation": "LOS CARRILES RESTANTES A LA IZQUIERDA DEBEN QUEDAR LIBRES PARA EMERGENCIAS Y QUITANIEVES.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_snow_motorways",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "В этих снежных условиях для чего должны оставаться свободными остальные полосы слева?",
+    "answersRu": [
+      "Для аварийных служб и снегоуборочной техники.",
+      "Для легковых автомобилей, желающих обогнать.",
+      "Для временной стоянки."
+    ],
+    "explanationRu": "ОСТАЛЬНЫЕ ПОЛОСЫ СЛЕВА ДОЛЖНЫ ОСТАВАТЬСЯ СВОБОДНЫМИ ДЛЯ ЭКСТРЕННЫХ СЛУЖБ И СНЕГОУБОРОЧНОЙ ТЕХНИКИ."
+  },
+  {
+    "id": "8e63bfb11ac1fb8c3893",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, los conductores y pasajeros de motocicletas y ciclomotores, ¿deberán utilizar calzado cerrado?",
+    "answers": [
+      "Sí, en todo tipo de vías.",
+      "Solo en vías interurbanas.",
+      "No."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA EXIGE CALZADO CERRADO QUE CUBRA TODO EL PIE EN TODO TIPO DE VÍAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorcycle_gear",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года водители и пассажиры мотоциклов и мопедов должны ли носить закрытую обувь?",
+    "answersRu": [
+      "Да, на любых дорогах.",
+      "Только на загородных дорогах.",
+      "Нет."
+    ],
+    "explanationRu": "РЕФОРМА ТРЕБУЕТ ЗАКРЫТУЮ ОБУВЬ, ПОКРЫВАЮЩУЮ ВСЮ СТОПУ, НА ЛЮБЫХ ДОРОГАХ."
+  },
+  {
+    "id": "9e2b7de982cb7a5bda42",
+    "category": "B",
+    "question": "A partir del 1 de octubre de 2026, unas sandalias abiertas, ¿cumplen la nueva exigencia de calzado para un motorista?",
+    "answers": [
+      "Sí.",
+      "Solo en ciudad.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "LA NORMA EXIGE CALZADO CERRADO QUE CUBRA TODO EL PIE.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorcycle_gear",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года открытые сандалии — соответствуют ли они новому требованию к обуви для мотоциклиста?",
+    "answersRu": [
+      "Да.",
+      "Только в городе.",
+      "Нет."
+    ],
+    "explanationRu": "НОРМА ТРЕБУЕТ ЗАКРЫТУЮ ОБУВЬ, ПОКРЫВАЮЩУЮ ВСЮ СТОПУ."
+  },
+  {
+    "id": "da2fa0420b076f3a66d5",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, ¿en qué vías deberán utilizar guantes de protección los conductores y pasajeros de motocicletas y ciclomotores?",
+    "answers": [
+      "Únicamente en estacionamientos.",
+      "En vías interurbanas.",
+      "Solo en vías urbanas."
+    ],
+    "correctIndex": 1,
+    "explanation": "LA REFORMA ESTABLECE EL USO DE GUANTES DE PROTECCIÓN EN VÍAS INTERURBANAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorcycle_gear",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года на каких дорогах водители и пассажиры мотоциклов и мопедов должны использовать защитные перчатки?",
+    "answersRu": [
+      "Только на стоянках.",
+      "На загородных дорогах.",
+      "Только на городских дорогах."
+    ],
+    "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ ИСПОЛЬЗОВАНИЕ ЗАЩИТНЫХ ПЕРЧАТОК НА ЗАГОРОДНЫХ ДОРОГАХ."
+  },
+  {
+    "id": "2d2bba1feda00a895e17",
+    "category": "B",
+    "question": "Un motorista circula por una carretera interurbana después del 1 de octubre de 2026. ¿Deberá usar guantes de protección?",
+    "answers": [
+      "No.",
+      "Solo si llueve.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "DESDE ESA FECHA EL USO DE GUANTES DE PROTECCIÓN ES OBLIGATORIO EN VÍAS INTERURBANAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorcycle_gear",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Мотоциклист едет по загородной дороге после 1 октября 2026 года. Должен ли он использовать защитные перчатки?",
+    "answersRu": [
+      "Нет.",
+      "Только если идёт дождь.",
+      "Да."
+    ],
+    "explanationRu": "С ЭТОЙ ДАТЫ ИСПОЛЬЗОВАНИЕ ЗАЩИТНЫХ ПЕРЧАТОК ОБЯЗАТЕЛЬНО НА ЗАГОРОДНЫХ ДОРОГАХ."
+  },
+  {
+    "id": "6ba5fab24775d1909685",
+    "category": "B",
+    "question": "Al estacionar una autocaravana desde octubre de 2026, ¿puede extender elementos propios que desborden el perímetro del vehículo?",
+    "answers": [
+      "Sí, siempre.",
+      "Solo por el lado de la acera.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "LA REFORMA DISPONE QUE NO SE EXTIENDAN ELEMENTOS QUE DESBORDEN LA PROYECCIÓN EN PLANTA DEL VEHÍCULO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorhome_parking",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "При парковке автодома с октября 2026 года может ли он выдвигать собственные элементы, выступающие за периметр транспортного средства?",
+    "answersRu": [
+      "Да, всегда.",
+      "Только со стороны тротуара.",
+      "Нет."
+    ],
+    "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ, ЧТО НЕЛЬЗЯ ВЫДВИГАТЬ ЭЛЕМЕНТЫ, ВЫСТУПАЮЩИЕ ЗА ГАБАРИТЫ АВТОМОБИЛЯ В ПЛАНЕ."
+  },
+  {
+    "id": "f06415cbb715c531f5d6",
+    "category": "B",
+    "question": "Una autocaravana correctamente estacionada, ¿puede verter fluidos procedentes del habitáculo?",
+    "answers": [
+      "Sí, si son aguas limpias.",
+      "Sí, de noche.",
+      "No."
+    ],
+    "correctIndex": 2,
+    "explanation": "EL ESTACIONAMIENTO DEBE REALIZARSE SIN VERTER FLUIDOS PROCEDENTES DEL HABITÁCULO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorhome_parking",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Правильно припаркованный автодом — может ли он сливать жидкости из жилого отсека?",
+    "answersRu": [
+      "Да, если это чистая вода.",
+      "Да, ночью.",
+      "Нет."
+    ],
+    "explanationRu": "ПАРКОВКА ДОЛЖНА ОСУЩЕСТВЛЯТЬСЯ БЕЗ СЛИВА ЖИДКОСТЕЙ ИЗ ЖИЛОГО ОТСЕКА."
+  },
+  {
+    "id": "83f6cef1aebc006532f7",
+    "category": "B",
+    "question": "Desde octubre de 2026, una autocaravana estacionada debe descansar...",
+    "answers": [
+      "solo sobre sus neumáticos, con posibilidad de usar calzos o cuñas de seguridad.",
+      "sobre patas estabilizadoras obligatoriamente.",
+      "con al menos una rueda elevada."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA PREVÉ QUE DESCANSE SOLO SOBRE LOS NEUMÁTICOS, AUNQUE PERMITE CALZOS O CUÑAS DE SEGURIDAD.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorhome_parking",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года припаркованный автодом должен опираться...",
+    "answersRu": [
+      "только на свои шины, с возможностью использования противооткатных упоров или клиньев безопасности.",
+      "обязательно на стабилизирующие опоры.",
+      "хотя бы с одним приподнятым колесом."
+    ],
+    "explanationRu": "РЕФОРМА ПРЕДУСМАТРИВАЕТ, ЧТО ОН ОПИРАЕТСЯ ТОЛЬКО НА ШИНЫ, ХОТЯ И ДОПУСКАЕТ ПРОТИВООТКАТНЫЕ УПОРЫ ИЛИ КЛИНЬЯ БЕЗОПАСНОСТИ."
+  },
+  {
+    "id": "c42640342c5636a06764",
+    "category": "B",
+    "question": "¿Permite la nueva norma utilizar calzos o cuñas de seguridad al estacionar una autocaravana?",
+    "answers": [
+      "No.",
+      "Solo en campings privados.",
+      "Sí."
+    ],
+    "correctIndex": 2,
+    "explanation": "SE ADMITE LA POSIBILIDAD DE UTILIZAR CALZOS O CUÑAS DE SEGURIDAD.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_motorhome_parking",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Разрешает ли новая норма использовать противооткатные упоры или клинья безопасности при парковке автодома?",
+    "answersRu": [
+      "Нет.",
+      "Только на частных кемпингах.",
+      "Да."
+    ],
+    "explanationRu": "ДОПУСКАЕТСЯ ВОЗМОЖНОСТЬ ИСПОЛЬЗОВАНИЯ ПРОТИВООТКАТНЫХ УПОРОВ ИЛИ КЛИНЬЕВ БЕЗОПАСНОСТИ."
+  },
+  {
+    "id": "bc69b63a4d937161fe04",
+    "category": "B",
+    "question": "Desde octubre de 2026, en un paso para peatones con semáforo, como norma general, ¿puede coincidir la luz ámbar intermitente para vehículos con la luz verde para peatones?",
+    "answers": [
+      "No.",
+      "Sí, siempre.",
+      "Solo en autopistas."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA ESTABLECE COMO NORMA GENERAL QUE NO COINCIDAN AMBAS INDICACIONES.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_pedestrian_lights",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года на пешеходном переходе со светофором, как общее правило, может ли мигающий жёлтый сигнал для транспортных средств совпадать с зелёным сигналом для пешеходов?",
+    "answersRu": [
+      "Нет.",
+      "Да, всегда.",
+      "Только на автомагистралях."
+    ],
+    "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ КАК ОБЩЕЕ ПРАВИЛО, ЧТО ЭТИ ДВА СИГНАЛА НЕ ДОЛЖНЫ СОВПАДАТЬ."
+  },
+  {
+    "id": "44f4442aaba4c958b58a",
+    "category": "B",
+    "question": "¿Qué combinación se pretende evitar como regla general en pasos peatonales semaforizados desde octubre de 2026?",
+    "answers": [
+      "Rojo para vehículos y verde para peatones.",
+      "Rojo para todos.",
+      "Ámbar intermitente para vehículos y verde para peatones al mismo tiempo."
+    ],
+    "correctIndex": 2,
+    "explanation": "SE EVITA LA COINCIDENCIA DEL ÁMBAR INTERMITENTE DE VEHÍCULOS CON EL VERDE PEATONAL.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-08-14"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_pedestrian_lights",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Какое сочетание нужно избегать как общее правило на регулируемых светофором пешеходных переходах с октября 2026 года?",
+    "answersRu": [
+      "Красный для транспортных средств и зелёный для пешеходов.",
+      "Красный для всех.",
+      "Мигающий жёлтый для транспортных средств и зелёный для пешеходов одновременно."
+    ],
+    "explanationRu": "ИЗБЕГАЕТСЯ СОВПАДЕНИЕ МИГАЮЩЕГО ЖЁЛТОГО СИГНАЛА ДЛЯ ТРАНСПОРТНЫХ СРЕДСТВ С ЗЕЛЁНЫМ ДЛЯ ПЕШЕХОДОВ."
+  },
+  {
+    "id": "26e9a4ad7ae4bf7138e6",
+    "category": "B",
+    "question": "Mientras se conduce, ¿está permitido sujetar y usar un teléfono móvil con la mano?",
+    "answers": [
+      "No, en ningún caso.",
+      "Sí, si el semáforo está en rojo.",
+      "Sí, solo en vías urbanas."
+    ],
+    "correctIndex": 0,
+    "explanation": "DESDE EL 1 DE OCTUBRE DE 2026 EL USO MANUAL DEL TELÉFONO MÓVIL QUEDA COMPLETAMENTE PROHIBIDO MIENTRAS SE CONDUCE, SIN EXCEPCIONES.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_mobile_devices",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Во время движения разрешено ли держать в руке и пользоваться мобильным телефоном?",
+    "answersRu": [
+      "Нет, ни в каком случае.",
+      "Да, если горит красный сигнал светофора.",
+      "Да, только в черте города."
+    ],
+    "explanationRu": "С 1 ОКТЯБРЯ 2026 ГОДА ИСПОЛЬЗОВАНИЕ МОБИЛЬНОГО ТЕЛЕФОНА В РУКЕ ВО ВРЕМЯ ДВИЖЕНИЯ ПОЛНОСТЬЮ ЗАПРЕЩЕНО, БЕЗ ИСКЛЮЧЕНИЙ."
+  },
+  {
+    "id": "711719d0a593ccd94cf8",
+    "category": "B",
+    "question": "Un motorista lleva en el casco un dispositivo inalámbrico homologado e integrado para intercomunicación y navegación. ¿Está permitido desde el 1 de octubre de 2026?",
+    "answers": [
+      "No, cualquier dispositivo en el casco está prohibido.",
+      "Sí, si es un dispositivo homologado e integrado para esos usos.",
+      "Solo si circula por autopista."
+    ],
+    "correctIndex": 1,
+    "explanation": "LA REFORMA PERMITE DISPOSITIVOS INALÁMBRICOS HOMOLOGADOS E INTEGRADOS EN EL CASCO PARA INTERCOMUNICACIÓN O NAVEGACIÓN.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_mobile_devices",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Мотоциклист использует встроенное в шлем сертифицированное беспроводное устройство для переговоров и навигации. Разрешено ли это с 1 октября 2026 года?",
+    "answersRu": [
+      "Нет, любое устройство в шлеме запрещено.",
+      "Да, если это сертифицированное встроенное устройство именно для этих целей.",
+      "Только на автомагистрали."
+    ],
+    "explanationRu": "РЕФОРМА РАЗРЕШАЕТ ВСТРОЕННЫЕ СЕРТИФИЦИРОВАННЫЕ БЕСПРОВОДНЫЕ УСТРОЙСТВА В ШЛЕМЕ ДЛЯ ПЕРЕГОВОРОВ ИЛИ НАВИГАЦИИ."
+  },
+  {
+    "id": "865c3314932a7ab8d1d7",
+    "category": "B",
+    "question": "Desde el 1 de octubre de 2026, ¿puede circular un VMP por autopistas, autovías o travesías?",
+    "answers": [
+      "No, en ningún caso.",
+      "Sí, si lleva casco y chaleco.",
+      "Sí, si circula por el arcén."
+    ],
+    "correctIndex": 0,
+    "explanation": "EL ARTÍCULO 38 PROHÍBE LA CIRCULACIÓN DE VMP POR AUTOPISTAS, AUTOVÍAS Y TRAVESÍAS.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_zones",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С 1 октября 2026 года может ли СИМ двигаться по автомагистрали, скоростной дороге или travesía?",
+    "answersRu": [
+      "Нет, ни при каких условиях.",
+      "Да, если есть шлем и жилет.",
+      "Да, если ехать по обочине."
+    ],
+    "explanationRu": "СТАТЬЯ 38 ЗАПРЕЩАЕТ ДВИЖЕНИЕ СИМ ПО АВТОМАГИСТРАЛЯМ, СКОРОСТНЫМ ДОРОГАМ И TRAVESÍAS."
+  },
+  {
+    "id": "694bcc68eeae68b36a75",
+    "category": "B",
+    "question": "En una vía interurbana que no es autopista, autovía ni travesía, ¿por dónde puede circular un VMP desde octubre de 2026?",
+    "answers": [
+      "Solo por carriles-bici, vías ciclistas protegidas o vías donde esté prohibida la circulación de vehículos a motor.",
+      "Por cualquier carril, igual que un turismo.",
+      "Únicamente por el arcén izquierdo."
+    ],
+    "correctIndex": 0,
+    "explanation": "FUERA DE AUTOPISTAS, AUTOVÍAS Y TRAVESÍAS, EL VMP SOLO PUEDE USAR CARRILES-BICI, VÍAS CICLISTAS PROTEGIDAS U OTRAS VÍAS DONDE LOS VEHÍCULOS A MOTOR TENGAN PROHIBIDA LA CIRCULACIÓN.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_vmp_zones",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "На загородной дороге, которая не является автомагистралью, скоростной дорогой или travesía, где может двигаться СИМ с октября 2026 года?",
+    "answersRu": [
+      "Только по велополосам, защищённым велодорожкам или дорогам, где движение автомоторных ТС запрещено.",
+      "По любой полосе наравне с легковым автомобилем.",
+      "Только по левой обочине."
+    ],
+    "explanationRu": "ВНЕ АВТОМАГИСТРАЛЕЙ, СКОРОСТНЫХ ДОРОГ И TRAVESÍAS СИМ МОЖЕТ ДВИГАТЬСЯ ТОЛЬКО ПО ВЕЛОПОЛОСАМ, ЗАЩИЩЁННЫМ ВЕЛОДОРОЖКАМ ИЛИ ДРУГИМ ДОРОГАМ, ГДЕ АВТОМОТОРНЫМ ТС ЗАПРЕЩЕНО ДВИЖЕНИЕ."
+  },
+  {
+    "id": "8e524ef3de2a7b234552",
+    "category": "B",
+    "question": "Desde octubre de 2026, si un ciclista circula por un carril-bici, un paso ciclista o el arcén, ¿tiene prioridad frente a un vehículo que gira o cruza su trayectoria?",
+    "answers": [
+      "Sí.",
+      "No, nunca.",
+      "Solo si lleva casco."
+    ],
+    "correctIndex": 0,
+    "explanation": "EL ARTÍCULO 64 RECONOCE PRIORIDAD AL CICLISTA QUE CIRCULA POR CARRIL-BICI, PASO CICLISTA O ARCÉN.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclist_priority",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года, если велосипедист едет по велополосе, велопереходу или обочине, есть ли у него приоритет перед ТС, которое поворачивает или пересекает его путь?",
+    "answersRu": [
+      "Да.",
+      "Нет, никогда.",
+      "Только если он в шлеме."
+    ],
+    "explanationRu": "СТАТЬЯ 64 ПРИЗНАЁТ ПРИОРИТЕТ ВЕЛОСИПЕДИСТА, ДВИЖУЩЕГОСЯ ПО ВЕЛОПОЛОСЕ, ВЕЛОПЕРЕХОДУ ИЛИ ОБОЧИНЕ."
+  },
+  {
+    "id": "eb9dbd8e1af611a3e287",
+    "category": "B",
+    "question": "Un turismo va a girar y hay un ciclista circulando de frente muy cerca, por su carril. ¿Quién tiene prioridad?",
+    "answers": [
+      "El ciclista que circula de frente.",
+      "El turismo que gira, siempre.",
+      "Quien toque el claxon primero."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA DA PRIORIDAD AL CICLISTA QUE CIRCULA DE FRENTE CUANDO UN VEHÍCULO VA A GIRAR CERCA DE ÉL.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_cyclist_priority",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Легковой автомобиль собирается повернуть, а рядом по своей полосе прямо едет велосипедист. У кого приоритет?",
+    "answersRu": [
+      "У велосипедиста, который едет прямо.",
+      "У поворачивающего автомобиля — всегда.",
+      "У того, кто первым посигналит."
+    ],
+    "explanationRu": "РЕФОРМА ДАЁТ ПРИОРИТЕТ ВЕЛОСИПЕДИСТУ, ДВИЖУЩЕМУСЯ ПРЯМО, КОГДА РЯДОМ ПОВОРАЧИВАЕТ ТРАНСПОРТНОЕ СРЕДСТВО."
+  },
+  {
+    "id": "daa9584cf8903ef6ea30",
+    "category": "B",
+    "question": "Desde octubre de 2026, en vías urbanas, ¿pueden los menores de 12 años circular en bicicleta por la acera?",
+    "answers": [
+      "Sí, si lo permite la ordenanza municipal y van acompañados de un adulto a pie.",
+      "Sí, siempre y sin ninguna condición.",
+      "No, en ningún caso."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA PERMITE A MENORES DE 12 AÑOS CIRCULAR POR LA ACERA SI LO PERMITE LA ORDENANZA MUNICIPAL, ACOMPAÑADOS DE UN ADULTO A PIE.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_urban_cycling",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года могут ли дети младше 12 лет ехать на велосипеде по тротуару в городе?",
+    "answersRu": [
+      "Да, если это разрешено муниципальным постановлением и они едут в сопровождении взрослого пешком.",
+      "Да, всегда и без каких-либо условий.",
+      "Нет, ни в каком случае."
+    ],
+    "explanationRu": "РЕФОРМА РАЗРЕШАЕТ ДЕТЯМ МЛАДШЕ 12 ЛЕТ ЕХАТЬ ПО ТРОТУАРУ, ЕСЛИ ЭТО ДОПУСКАЕТ МУНИЦИПАЛЬНОЕ ПОСТАНОВЛЕНИЕ И РЯДОМ ИДЁТ СОПРОВОЖДАЮЩИЙ ВЗРОСЛЫЙ."
+  },
+  {
+    "id": "281d1886e0aee9850fd3",
+    "category": "B",
+    "question": "¿Qué separación mínima debe mantener un vehículo a motor respecto a un ciclista que circula delante, en vía urbana, según la reforma?",
+    "answers": [
+      "5 metros.",
+      "1 metro.",
+      "No se exige ninguna distancia mínima en ciudad."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA EXIGE UNA SEPARACIÓN MÍNIMA DE 5 METROS RESPECTO AL CICLISTA QUE CIRCULA DELANTE EN VÍA URBANA.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_urban_cycling",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Какую минимальную дистанцию должно соблюдать автомоторное ТС от велосипедиста, едущего впереди по городской дороге, согласно реформе?",
+    "answersRu": [
+      "5 метров.",
+      "1 метр.",
+      "Никакая минимальная дистанция в городе не требуется."
+    ],
+    "explanationRu": "РЕФОРМА ТРЕБУЕТ МИНИМАЛЬНУЮ ДИСТАНЦИЮ 5 МЕТРОВ ОТ ВЕЛОСИПЕДИСТА, ЕДУЩЕГО ВПЕРЕДИ, В ГОРОДСКИХ УСЛОВИЯХ."
+  },
+  {
+    "id": "1ca47dff6184be60fe0c",
+    "category": "B",
+    "question": "Un ciclista adulto quiere llevar a un niño de 15 kg como pasajero. ¿En qué condiciones lo permite la reforma desde octubre de 2026?",
+    "answers": [
+      "En un asiento adecuado, sujeto a la bicicleta.",
+      "Sentado sobre el manillar, sin sujeción.",
+      "De pie sobre las pedaladas traseras."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA PERMITE TRANSPORTAR MENORES DE HASTA 22 KG EN UN ASIENTO ADECUADO, SI EL CICLISTA ES ADULTO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_bike_passengers",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Взрослый велосипедист хочет перевозить ребёнка весом 15 кг в качестве пассажира. При каких условиях это разрешено реформой с октября 2026 года?",
+    "answersRu": [
+      "В подходящем сиденье, закреплённом на велосипеде.",
+      "Сидя на руле без фиксации.",
+      "Стоя на задних педалях."
+    ],
+    "explanationRu": "РЕФОРМА РАЗРЕШАЕТ ПЕРЕВОЗИТЬ ДЕТЕЙ ДО 22 КГ В ПОДХОДЯЩЕМ СИДЕНЬЕ, ЕСЛИ ВЕЛОСИПЕДИСТ — ВЗРОСЛЫЙ."
+  },
+  {
+    "id": "b53a20cbd364d3ed7dcd",
+    "category": "B",
+    "question": "¿Cuál es el peso máximo establecido por la reforma para transportar a un menor como pasajero en bicicleta?",
+    "answers": [
+      "22 kg.",
+      "10 kg.",
+      "No hay límite de peso."
+    ],
+    "correctIndex": 0,
+    "explanation": "EL LÍMITE ESTABLECIDO POR LA REFORMA ES DE 22 KG PARA EL MENOR TRANSPORTADO EN ASIENTO DE BICICLETA.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_bike_passengers",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Какой максимальный вес установлен реформой для перевозки ребёнка-пассажира на велосипеде?",
+    "answersRu": [
+      "22 кг.",
+      "10 кг.",
+      "Ограничения по весу нет."
+    ],
+    "explanationRu": "УСТАНОВЛЕННЫЙ РЕФОРМОЙ ПРЕДЕЛ СОСТАВЛЯЕТ 22 КГ ДЛЯ РЕБЁНКА, ПЕРЕВОЗИМОГО В ВЕЛОСИПЕДНОМ СИДЕНЬЕ."
+  },
+  {
+    "id": "8bd89af74974938516b6",
+    "category": "B",
+    "question": "En una carretera interurbana sin acera, ¿por dónde deben circular los peatones según la reforma, cuando esté disponible?",
+    "answers": [
+      "Por el arcén izquierdo, en sentido contrario al tráfico.",
+      "Por el arcén derecho, en el mismo sentido que el tráfico.",
+      "Por el centro del carril derecho."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA ESTABLECE QUE LOS PEATONES USEN EL ARCÉN IZQUIERDO, EN SENTIDO CONTRARIO AL TRÁFICO, CUANDO ESTÉ DISPONIBLE.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_pedestrian_rules",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "На загородной дороге без тротуара, по какой стороне должны идти пешеходы согласно реформе, если она доступна?",
+    "answersRu": [
+      "По левой обочине, навстречу движению транспорта.",
+      "По правой обочине, по направлению движения транспорта.",
+      "По центру правой полосы."
+    ],
+    "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ, ЧТО ПЕШЕХОДЫ ИДУТ ПО ЛЕВОЙ ОБОЧИНЕ, НАВСТРЕЧУ ДВИЖЕНИЮ, ЕСЛИ ОНА ЕСТЬ."
+  },
+  {
+    "id": "6a6aead77b16e7f08d42",
+    "category": "B",
+    "question": "¿Está permitido a los peatones circular por autopistas o autovías desde octubre de 2026?",
+    "answers": [
+      "No, salvo casos excepcionales de estricta necesidad.",
+      "Sí, siempre que lleven chaleco reflectante.",
+      "Sí, solo de día."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA PROHÍBE A LOS PEATONES CIRCULAR POR AUTOPISTAS Y AUTOVÍAS, SALVO CASOS DE ESTRICTA NECESIDAD.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_pedestrian_rules",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Разрешено ли пешеходам находиться на автомагистрали или скоростной дороге с октября 2026 года?",
+    "answersRu": [
+      "Нет, кроме исключительных случаев крайней необходимости.",
+      "Да, если на них светоотражающий жилет.",
+      "Да, но только днём."
+    ],
+    "explanationRu": "РЕФОРМА ЗАПРЕЩАЕТ ПЕШЕХОДАМ НАХОДИТЬСЯ НА АВТОМАГИСТРАЛЯХ И СКОРОСТНЫХ ДОРОГАХ, КРОМЕ СЛУЧАЕВ КРАЙНЕЙ НЕОБХОДИМОСТИ."
+  },
+  {
+    "id": "7fbcc7d002ba14053f36",
+    "category": "B",
+    "question": "Desde octubre de 2026, al adelantar a un peatón, animal o ciclomotor en vía interurbana, ¿qué separación lateral mínima debe respetar el conductor?",
+    "answers": [
+      "1,5 metros.",
+      "0,5 metros.",
+      "No se exige separación si se reduce la velocidad."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA EXTIENDE LA SEPARACIÓN LATERAL MÍNIMA DE 1,5 METROS A TODOS LOS USUARIOS VULNERABLES: PEATONES, ANIMALES, CICLOMOTORES, CICLISTAS Y VMP.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_overtake_vulnerable",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года при обгоне пешехода, животного или мопеда на загородной дороге, какую минимальную боковую дистанцию должен соблюдать водитель?",
+    "answersRu": [
+      "1,5 метра.",
+      "0,5 метра.",
+      "Дистанция не требуется, если снизить скорость."
+    ],
+    "explanationRu": "РЕФОРМА РАСПРОСТРАНЯЕТ МИНИМАЛЬНУЮ БОКОВУЮ ДИСТАНЦИЮ 1,5 МЕТРА НА ВСЕХ УЯЗВИМЫХ УЧАСТНИКОВ: ПЕШЕХОДОВ, ЖИВОТНЫХ, МОПЕДЫ, ВЕЛОСИПЕДИСТОВ И СИМ."
+  },
+  {
+    "id": "d8bc9337a3ad5ee7e423",
+    "category": "B",
+    "question": "En un tramo donde el adelantamiento está prohibido, ¿puede un conductor adelantar a un vehículo averiado detenido en la calzada?",
+    "answers": [
+      "Sí, a velocidad moderada y sin poner en peligro a nadie.",
+      "No, en ningún caso.",
+      "Solo si el vehículo averiado tiene las luces de emergencia apagadas."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA PERMITE ADELANTAR VEHÍCULOS AVERIADOS, CICLISTAS, CICLOMOTORES, VMP O PEATONES EN ZONAS DE PROHIBICIÓN DE ADELANTAMIENTO, SIEMPRE A VELOCIDAD MODERADA Y SIN PELIGRO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_overtake_vulnerable",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "На участке, где обгон запрещён, может ли водитель обогнать неисправное транспортное средство, остановившееся на проезжей части?",
+    "answersRu": [
+      "Да, на умеренной скорости и не создавая опасности.",
+      "Нет, ни в каком случае.",
+      "Только если у неисправного ТС выключена аварийная сигнализация."
+    ],
+    "explanationRu": "РЕФОРМА РАЗРЕШАЕТ ОБГОНЯТЬ НЕИСПРАВНЫЕ ТС, ВЕЛОСИПЕДИСТОВ, МОПЕДЫ, СИМ ИЛИ ПЕШЕХОДОВ В ЗОНАХ ЗАПРЕТА ОБГОНА, ВСЕГДА НА УМЕРЕННОЙ СКОРОСТИ И БЕЗ ОПАСНОСТИ."
+  },
+  {
+    "id": "57d4e4f6f2c7f3af174b",
+    "category": "B",
+    "question": "Desde octubre de 2026, ¿cómo se ve afectada la velocidad máxima de un vehículo de transporte escolar o de menores respecto al límite genérico de su categoría?",
+    "answers": [
+      "Se reduce en 10 km/h.",
+      "No cambia respecto al límite genérico.",
+      "Se reduce a la mitad."
+    ],
+    "correctIndex": 0,
+    "explanation": "LOS VEHÍCULOS DE TRANSPORTE ESCOLAR Y DE MENORES REDUCEN SU VELOCIDAD MÁXIMA EN 10 KM/H RESPECTO AL LÍMITE GENÉRICO DE SU CATEGORÍA.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_school_bus_speed",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "С октября 2026 года как меняется максимальная скорость транспортного средства школьного транспорта или перевозки несовершеннолетних относительно общего лимита для его категории?",
+    "answersRu": [
+      "Снижается на 10 км/ч.",
+      "Не меняется относительно общего лимита.",
+      "Снижается вдвое."
+    ],
+    "explanationRu": "ТРАНСПОРТНЫЕ СРЕДСТВА ШКОЛЬНОГО ТРАНСПОРТА И ПЕРЕВОЗКИ НЕСОВЕРШЕННОЛЕТНИХ СНИЖАЮТ МАКСИМАЛЬНУЮ СКОРОСТЬ НА 10 КМ/Ч ОТНОСИТЕЛЬНО ОБЩЕГО ЛИМИТА ДЛЯ СВОЕЙ КАТЕГОРИИ."
+  },
+  {
+    "id": "5022e4633a9de024c598",
+    "category": "B",
+    "question": "Un autobús con pasajeros de pie o sin cinturón de seguridad homologado, ¿qué velocidad máxima tiene en cualquier vía interurbana desde octubre de 2026?",
+    "answers": [
+      "80 km/h.",
+      "100 km/h.",
+      "120 km/h."
+    ],
+    "correctIndex": 0,
+    "explanation": "LA REFORMA FIJA 80 KM/H COMO VELOCIDAD MÁXIMA EN TODA VÍA INTERURBANA PARA AUTOBUSES CON PASAJEROS DE PIE O SIN CINTURÓN HOMOLOGADO.",
+    "image": null,
+    "source": {
+      "kind": "official-material-derived",
+      "version": "2026-09-06"
+    },
+    "status": "future",
+    "effectiveFrom": "2026-10-01",
+    "teacherExplanationRu": null,
+    "whyOtherAnswersWrongRu": [],
+    "reasoningStepsRu": [],
+    "memoryTipRu": null,
+    "keyTermsEsRu": [],
+    "needsLegalReview": false,
+    "reviewNoteRu": null,
+    "primaryLessonId": "future_school_bus_speed",
+    "secondaryLessonIds": [],
+    "patchAction": null,
+    "patchReasonRu": null,
+    "questionRu": "Автобус с пассажирами, стоящими или без сертифицированных ремней безопасности, — какая у него максимальная скорость на любой загородной дороге с октября 2026 года?",
+    "answersRu": [
+      "80 км/ч.",
+      "100 км/ч.",
+      "120 км/ч."
+    ],
+    "explanationRu": "РЕФОРМА УСТАНАВЛИВАЕТ 80 КМ/Ч КАК МАКСИМАЛЬНУЮ СКОРОСТЬ НА ЛЮБОЙ ЗАГОРОДНОЙ ДОРОГЕ ДЛЯ АВТОБУСОВ С ПАССАЖИРАМИ СТОЯ ИЛИ БЕЗ СЕРТИФИЦИРОВАННЫХ РЕМНЕЙ."
+  }
+]

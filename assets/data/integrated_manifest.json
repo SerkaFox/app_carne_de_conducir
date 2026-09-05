@@ -1,1 +1,13 @@
-{"generatedAt":"2026-08-14T20:19:30.995Z","baseInput":2730,"baseUnique":2728,"excludedByPatch":8,"currentAdded":146,"currentExamQuestions":2866,"futureQuestions":34,"explanations":2728,"explanationsNeedingReview":525,"sections":19,"lessons":108}
+{
+  "generatedAt": "2026-09-05T22:59:11.824Z",
+  "baseInput": 2730,
+  "baseUnique": 2728,
+  "excludedByPatch": 8,
+  "currentAdded": 146,
+  "currentExamQuestions": 2866,
+  "futureQuestions": 50,
+  "explanations": 2728,
+  "explanationsNeedingReview": 525,
+  "sections": 19,
+  "lessons": 116
+}

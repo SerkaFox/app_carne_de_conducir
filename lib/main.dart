@@ -16,7 +16,7 @@ const _amber = Color(0xFFF2B84B);
 const _permitBQuestionCount = 2866;
 
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
-const _appVersion = '1.4.0';
+const _appVersion = '1.5.0';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
 
 class AutoescuelaApp extends StatelessWidget {
