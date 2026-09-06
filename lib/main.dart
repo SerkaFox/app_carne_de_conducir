@@ -16,7 +16,7 @@ const _amber = Color(0xFFF2B84B);
 const _permitBQuestionCount = 2866;
 
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
-const _appVersion = '1.5.0';
+const _appVersion = '1.6.0';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
 
 class AutoescuelaApp extends StatelessWidget {
@@ -26,7 +26,7 @@ class AutoescuelaApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Tanya en Coche',
+      title: 'Prava de Ispana',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: _green, surface: _cream),
         scaffoldBackgroundColor: _cream,
@@ -692,7 +692,12 @@ class _HomePageState extends State<HomePage> {
     await Navigator.of(
       context,
     ).push(MaterialPageRoute<void>(builder: (_) => SettingsPage(bridge: _bridge)));
-    if (mounted) setState(() => _studentName = _bridge.loadStudentName());
+    if (mounted) {
+      setState(() {
+        _studentName = _bridge.loadStudentName();
+        _progress = _bridge.loadProgress();
+      });
+    }
   }
 
   Future<StudyData> _ensureStudyData() async =>
@@ -774,15 +779,24 @@ class _HomePageState extends State<HomePage> {
                   version: _updateVersion,
                   onInstall: _installUpdate,
                 ),
-                const Text(
-                  'Tanya en Coche',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    color: _ink,
-                    fontWeight: FontWeight.w900,
-                    fontSize: 39,
-                    letterSpacing: -1.2,
-                  ),
+                FutureBuilder<String>(
+                  future: _studentName,
+                  builder: (context, nameSnapshot) {
+                    final name = nameSnapshot.data;
+                    final displayName = (name == null || name.isEmpty)
+                        ? 'Tanya'
+                        : name;
+                    return Text(
+                      '$displayName en coche',
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                        color: _ink,
+                        fontWeight: FontWeight.w900,
+                        fontSize: 39,
+                        letterSpacing: -1.2,
+                      ),
+                    );
+                  },
                 ),
                 const SizedBox(height: 4),
                 Text(
@@ -793,26 +807,6 @@ class _HomePageState extends State<HomePage> {
                     fontSize: 16,
                     fontWeight: FontWeight.w700,
                   ),
-                ),
-                FutureBuilder<String>(
-                  future: _studentName,
-                  builder: (context, nameSnapshot) {
-                    final name = nameSnapshot.data;
-                    if (name == null || name.isEmpty) {
-                      return const SizedBox.shrink();
-                    }
-                    return Padding(
-                      padding: const EdgeInsets.only(top: 6),
-                      child: Text(
-                        'Привет, $name!',
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          color: _ink.withValues(alpha: .7),
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
-                    );
-                  },
                 ),
                 const SizedBox(height: 14),
                 Center(
@@ -1133,6 +1127,34 @@ class _SettingsPageState extends State<SettingsPage> {
     ).showSnackBar(const SnackBar(content: Text('Сохранено')));
   }
 
+  Future<void> _confirmResetStatistics() async {
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Сбросить статистику?'),
+        content: const Text(
+          'Весь прогресс по вопросам, счётчики экзаменов и правильных ответов будут удалены безвозвратно.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(false),
+            child: const Text('Отмена'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(context).pop(true),
+            child: const Text('Сбросить'),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true) return;
+    await widget.bridge.saveProgress(ProgressData());
+    if (!mounted) return;
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(const SnackBar(content: Text('Статистика сброшена')));
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -1163,6 +1185,18 @@ class _SettingsPageState extends State<SettingsPage> {
                 ),
                 const SizedBox(height: 16),
                 FilledButton(onPressed: _save, child: const Text('Сохранить')),
+                const Divider(height: 40),
+                const Text(
+                  'Статистика',
+                  style: TextStyle(fontWeight: FontWeight.w800, color: _ink),
+                ),
+                const SizedBox(height: 8),
+                OutlinedButton.icon(
+                  onPressed: _confirmResetStatistics,
+                  style: OutlinedButton.styleFrom(foregroundColor: Colors.red),
+                  icon: const Icon(Icons.delete_forever_rounded),
+                  label: const Text('Сбросить статистику'),
+                ),
                 const SizedBox(height: 24),
                 Text(
                   'Версия приложения: $_appVersion',
