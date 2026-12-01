@@ -52,3 +52,10 @@ app.*.map.json
 
 # Personal content-authoring scratch workspace (ChatGPT prompts/notes), not app source
 /Tanya_en_Coche_вопросы_для_объяснений/
+.preview_password
+
+# Content pipeline scratch (raw renders, third-party source questions): keep only the briefs
+/content/**
+!/content/**/
+!/content/**/BRIEF.md
+__pycache__/

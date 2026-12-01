@@ -1,1 +1,122 @@
-[{"code":"P-1e","nameEs":"Tramo con accesos directos","meaningRu":"Опасность: участок с несколькими непосредственными въездами/выездами.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"P-20c","nameEs":"Paso para peatones y ciclistas","meaningRu":"Опасность: рядом совместный или примыкающий переход для пешеходов и велосипедистов.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"P-24a","nameEs":"Paso de animales en libertad (jabalíes)","meaningRu":"Опасность: место, где часто могут пересекать дорогу дикие животные, особенно кабаны.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"P-33","nameEs":"Visibilidad reducida","meaningRu":"Опасность: участок с частым существенным ухудшением видимости — туман, дождь, снег, дым и т. п.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"P-35","nameEs":"Trenzado","meaningRu":"Опасность: участок между слиянием и разделением потоков, где траектории пересекаются из-за перестроений.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"R-118","nameEs":"Entrada prohibida a VMP","meaningRu":"Въезд транспортным средствам индивидуальной мобильности запрещён.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"R-120","nameEs":"Entrada prohibida según criterios ambientales","meaningRu":"Ограничение въезда по экологическому классу или иным экологическим критериям; конкретика задаётся дополнительной информацией.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-1c","nameEs":"Carretera 2+1","meaningRu":"Начало дороги с тремя полосами, где центральная полоса попеременно используется для облегчения обгона в каждом направлении.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-47","nameEs":"Zona de coexistencia","meaningRu":"Зона совместного пространства: приоритет у пешеходов, максимальная скорость 20 км/ч.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-51b","nameEs":"Carril reservado para vehículos con alta ocupación","meaningRu":"Полоса для транспортных средств с высокой заполняемостью согласно установленному требованию.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-892","nameEs":"Vigilancia por medios automáticos","meaningRu":"Выполнение требования сопровождаемого знака может контролироваться автоматическими средствами.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-940","nameEs":"Limitaciones de velocidad en España","meaningRu":"Информационный знак с общими ограничениями скорости для разных дорог/зон.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-991g","nameEs":"Control de velocidad mediante medios aéreos","meaningRu":"Возможен контроль скорости с воздуха, например вертолётом или дроном.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-992b","nameEs":"Distancia mínima en túnel","meaningRu":"В туннеле показывает минимальное число галонов разметки, которое надо оставлять до впереди идущего автомобиля.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"},{"code":"S-992e","nameEs":"Distancia mediante balizas luminosas","meaningRu":"На участках с частым туманом показывает, сколько световых маяков следует оставлять между автомобилями.","effectiveFrom":"2025-07-01","sourceRef":"DGT_SIGNALS_2025"}]
+[
+  {
+    "code": "P-1e",
+    "nameEs": "Tramo con accesos directos",
+    "meaningRu": "Опасность: участок с несколькими непосредственными въездами/выездами.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Peligro: tramo con varios accesos directos de entrada y salida."
+  },
+  {
+    "code": "P-20c",
+    "nameEs": "Paso para peatones y ciclistas",
+    "meaningRu": "Опасность: рядом совместный или примыкающий переход для пешеходов и велосипедистов.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Peligro: cerca hay un paso conjunto o contiguo para peatones y ciclistas."
+  },
+  {
+    "code": "P-24a",
+    "nameEs": "Paso de animales en libertad (jabalíes)",
+    "meaningRu": "Опасность: место, где часто могут пересекать дорогу дикие животные, особенно кабаны.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Peligro: lugar donde los animales salvajes, sobre todo jabalíes, cruzan con frecuencia."
+  },
+  {
+    "code": "P-33",
+    "nameEs": "Visibilidad reducida",
+    "meaningRu": "Опасность: участок с частым существенным ухудшением видимости — туман, дождь, снег, дым и т. п.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Peligro: tramo donde la visibilidad se reduce a menudo (niebla, lluvia, nieve, humo, etc.)."
+  },
+  {
+    "code": "P-35",
+    "nameEs": "Trenzado",
+    "meaningRu": "Опасность: участок между слиянием и разделением потоков, где траектории пересекаются из-за перестроений.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Peligro: tramo entre una incorporación y una separación de flujos donde las trayectorias se cruzan por los cambios de carril."
+  },
+  {
+    "code": "R-118",
+    "nameEs": "Entrada prohibida a VMP",
+    "meaningRu": "Въезд транспортным средствам индивидуальной мобильности запрещён.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Prohibida la entrada a vehículos de movilidad personal."
+  },
+  {
+    "code": "R-120",
+    "nameEs": "Entrada prohibida según criterios ambientales",
+    "meaningRu": "Ограничение въезда по экологическому классу или иным экологическим критериям; конкретика задаётся дополнительной информацией.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Entrada restringida por etiqueta ambiental u otros criterios ambientales; el detalle lo indica un panel complementario."
+  },
+  {
+    "code": "S-1c",
+    "nameEs": "Carretera 2+1",
+    "meaningRu": "Начало дороги с тремя полосами, где центральная полоса попеременно используется для облегчения обгона в каждом направлении.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Inicio de carretera de tres carriles en la que el central se usa alternativamente para adelantar en cada sentido."
+  },
+  {
+    "code": "S-47",
+    "nameEs": "Zona de coexistencia",
+    "meaningRu": "Зона совместного пространства: приоритет у пешеходов, максимальная скорость 20 км/ч.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Zona de coexistencia: prioridad para los peatones y velocidad máxima de 20 km/h."
+  },
+  {
+    "code": "S-51b",
+    "nameEs": "Carril reservado para vehículos con alta ocupación",
+    "meaningRu": "Полоса для транспортных средств с высокой заполняемостью согласно установленному требованию.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Carril para vehículos con alta ocupación según el requisito indicado."
+  },
+  {
+    "code": "S-892",
+    "nameEs": "Vigilancia por medios automáticos",
+    "meaningRu": "Выполнение требования сопровождаемого знака может контролироваться автоматическими средствами.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "El cumplimiento de la señal a la que acompaña puede controlarse con medios automáticos."
+  },
+  {
+    "code": "S-940",
+    "nameEs": "Limitaciones de velocidad en España",
+    "meaningRu": "Информационный знак с общими ограничениями скорости для разных дорог/зон.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Señal informativa con los límites genéricos de velocidad para cada tipo de vía o zona."
+  },
+  {
+    "code": "S-991g",
+    "nameEs": "Control de velocidad mediante medios aéreos",
+    "meaningRu": "Возможен контроль скорости с воздуха, например вертолётом или дроном.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "Puede haber control de velocidad desde el aire, por ejemplo con helicóptero o dron."
+  },
+  {
+    "code": "S-992b",
+    "nameEs": "Distancia mínima en túnel",
+    "meaningRu": "В туннеле показывает минимальное число галонов разметки, которое надо оставлять до впереди идущего автомобиля.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "En túneles indica el número mínimo de chevrones que hay que dejar con el vehículo de delante."
+  },
+  {
+    "code": "S-992e",
+    "nameEs": "Distancia mediante balizas luminosas",
+    "meaningRu": "На участках с частым туманом показывает, сколько световых маяков следует оставлять между автомобилями.",
+    "effectiveFrom": "2025-07-01",
+    "sourceRef": "DGT_SIGNALS_2025",
+    "meaningEs": "En tramos con niebla frecuente indica cuántas balizas luminosas hay que dejar entre vehículos."
+  }
+]
