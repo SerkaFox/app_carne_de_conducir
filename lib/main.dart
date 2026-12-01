@@ -59,6 +59,10 @@ const _permitBQuestionCount = 2864 + 50; // current bank + RD 518/2026 questions
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
 const _appVersion = '2.0.0';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
+/// Stable link to the APK of the latest GitHub release (asset must be named Prava-de-Ispana.apk).
+const _apkUrl = 'https://github.com/$_updateRepo/releases/latest/download/Prava-de-Ispana.apk';
+/// The Android app is offered on the web, except on iPhone/iPad where an APK is useless.
+bool get _offerAndroidApp => kIsWeb && defaultTargetPlatform != TargetPlatform.iOS;
 
 class AutoescuelaApp extends StatelessWidget {
   const AutoescuelaApp({super.key});
@@ -1182,6 +1186,10 @@ class _HomePageState extends State<HomePage> {
                   subtitle: tr('Как настоящий: не больше 3 ошибок', 'Como el real: máximo 3 fallos'),
                   onTap: _starting ? null : () => _start(exam: true),
                 ),
+                if (_offerAndroidApp) ...[
+                  const SizedBox(height: 12),
+                  const _AndroidAppBanner(),
+                ],
                 if (_starting) ...[
                   const SizedBox(height: 14),
                   const Center(child: CircularProgressIndicator()),
@@ -1519,6 +1527,27 @@ class _SettingsPageState extends State<SettingsPage> {
           ]),
         ]),
       ),
+      if (_offerAndroidApp)
+        _SettingsCard(
+          icon: 'android',
+          fallback: Icons.android_rounded,
+          title: tr('Приложение для Android', 'App para Android'),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Text(
+                tr('Всё то же самое, но работает без интернета и обновляется само. '
+                    'После загрузки откройте файл и разрешите установку из браузера, если телефон спросит.',
+                    'Lo mismo, pero funciona sin conexión y se actualiza sola. '
+                    'Tras la descarga, abre el archivo y permite instalar desde el navegador si el móvil lo pide.'),
+                style: TextStyle(color: _ink.withValues(alpha: .65), height: 1.4)),
+            const SizedBox(height: 12),
+            FilledButton.icon(
+              onPressed: () => launchSameTab(_apkUrl),
+              style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(48), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
+              icon: const Icon(Icons.download_rounded),
+              label: Text(tr('Скачать APK', 'Descargar APK'), style: const TextStyle(fontWeight: FontWeight.w800)),
+            ),
+          ]),
+        ),
       _SettingsCard(
         icon: 'chart',
         fallback: Icons.bar_chart_rounded,
@@ -1617,6 +1646,58 @@ class _SettingsPageState extends State<SettingsPage> {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Home-page call to action: download the Android app (web only).
+class _AndroidAppBanner extends StatelessWidget {
+  const _AndroidAppBanner();
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(22),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(22),
+        onTap: () => launchSameTab(_apkUrl),
+        child: Container(
+          padding: const EdgeInsets.fromLTRB(16, 14, 14, 14),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(22),
+            border: Border.all(color: _green.withValues(alpha: .18)),
+          ),
+          child: Row(children: [
+            Container(
+              width: 46,
+              height: 46,
+              decoration: const BoxDecoration(color: _mint, shape: BoxShape.circle),
+              child: const Icon(Icons.android_rounded, color: _green, size: 28),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Приложение для Android', 'App para Android'),
+                    style: const TextStyle(color: _ink, fontSize: 16.5, fontWeight: FontWeight.w800)),
+                const SizedBox(height: 2),
+                Text(tr('Учись без интернета · бесплатно', 'Estudia sin conexión · gratis'),
+                    style: TextStyle(color: _ink.withValues(alpha: .6), fontSize: 13.5)),
+              ]),
+            ),
+            const SizedBox(width: 8),
+            FilledButton.icon(
+              onPressed: () => launchSameTab(_apkUrl),
+              style: FilledButton.styleFrom(
+                backgroundColor: _amber,
+                foregroundColor: _ink,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+              ),
+              icon: const Icon(Icons.download_rounded, size: 20),
+              label: const Text('APK', style: TextStyle(fontWeight: FontWeight.w800)),
+            ),
+          ]),
         ),
       ),
     );
