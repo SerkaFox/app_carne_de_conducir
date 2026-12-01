@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 SIGN=${COCHE_SIGNING:-$HOME/coche-data/signing}
-prop() { grep "^$1=" "$SIGN/key.properties" | cut -d= -f2- | tr -d ''; }
+prop() { grep "^$1=" "$SIGN/key.properties" | cut -d= -f2- | tr -d '\r'; }
 BT=$(ls -d "${ANDROID_HOME:-$HOME/android-sdk}"/build-tools/* | sort -V | tail -1)
 VER=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
 OUT=${1:-build/Prava-de-Ispana-$VER.apk}
