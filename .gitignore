@@ -59,3 +59,8 @@ app.*.map.json
 !/content/**/
 !/content/**/BRIEF.md
 __pycache__/
+
+# Signing keys are never committed (kept in ~/coche-data/signing)
+*.jks
+*.keystore
+key.properties
