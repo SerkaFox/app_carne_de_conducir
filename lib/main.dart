@@ -57,7 +57,7 @@ const _amber = Color(0xFFF2B84B);
 const _permitBQuestionCount = 2864 + 50; // current bank + RD 518/2026 questions
 
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
-const _appVersion = '2.0.0';
+const _appVersion = '2.0.1';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
 /// Stable link to the APK of the latest GitHub release (asset must be named Prava-de-Ispana.apk).
 const _apkUrl = 'https://github.com/$_updateRepo/releases/latest/download/Prava-de-Ispana.apk';
@@ -426,7 +426,16 @@ class ProgressData {
     return (binomialPass * .7 + examRate * .3).clamp(0.0, 1.0);
   }
 
-  void recordFirstAnswer(String id, bool correct) {
+  /// [counts] = false: the answer was not given under exam conditions (lesson
+  /// mini-test, question read in Russian, hint opened before answering). It is
+  /// shown in the daily activity but does not touch the per-question history
+  /// that drives the pass prediction, mastery and spaced repetition.
+  void recordFirstAnswer(String id, bool correct, {bool counts = true}) {
+    if (!counts) {
+      today.answered++;
+      if (correct) today.correct++;
+      return;
+    }
     final item = questions.putIfAbsent(id, QuestionProgress.new);
     item.sessions++;
     item.recordFirst(correct);
@@ -448,12 +457,14 @@ class ProgressData {
     }
   }
 
-  void recordRetryWrong(String id) {
+  void recordRetryWrong(String id, {bool counts = true}) {
+    if (!counts) return;
     questions.putIfAbsent(id, QuestionProgress.new).wrongAnswers++;
     wrongAnswers++;
   }
 
-  void recordRetryCorrect(String id) {
+  void recordRetryCorrect(String id, {bool counts = true}) {
+    if (!counts) return;
     questions.putIfAbsent(id, QuestionProgress.new).retryCorrections++;
     retryCorrections++;
   }
@@ -1124,7 +1135,7 @@ class _HomePageState extends State<HomePage> {
                           child: Text(
                             hasName
                                 ? '$name en coche'
-                                : (kIsWeb ? tr('Ты за рулём', 'Tú al volante') : 'Tanya en coche'),
+                                : tr('Ты за рулём', 'Tú al volante'),
                             style: const TextStyle(
                               color: _ink,
                               fontWeight: FontWeight.w900,
@@ -3085,6 +3096,26 @@ class _ExamPageState extends State<ExamPage> {
 
   TranslationBlock? _translation;
 
+  /// Questions seen in Russian or with a hint/lesson before answering: on the
+  /// real DGT exam there is neither, so they don't count for the pass prediction.
+  final Set<int> _assisted = {};
+  bool _assistNoteShown = false;
+
+  bool _answeredAt(int i) =>
+      widget.isExam ? _corrected : (i < _frontier || (i == _frontier && _checked));
+
+  void _markAssisted(int i) {
+    if (_answeredAt(i) || !_assisted.add(i) || _assistNoteShown) return;
+    _assistNoteShown = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        content: Text(tr('С переводом или подсказкой вопрос не идёт в прогноз сдачи: на экзамене их не будет.',
+            'Con traducción o ayuda, la pregunta no cuenta para la probabilidad de aprobar: en el examen no las tendrás.')),
+      ));
+    });
+  }
+
   Question get _question => widget.questions[_index];
   bool get _reviewing => widget.isExam ? _corrected : _index < _frontier;
 
@@ -3108,6 +3139,7 @@ class _ExamPageState extends State<ExamPage> {
 
   void _toggleTranslation() => setState(() {
     _translation = _translation == null ? _buildTranslation(_question) : null;
+    if (_translation != null) _markAssisted(_index);
   });
 
   final _navScroll = ScrollController();
@@ -3182,10 +3214,12 @@ class _ExamPageState extends State<ExamPage> {
       _index = index;
       final keepRu = _translation != null;
       _translation = keepRu ? _buildTranslation(widget.questions[index]) : null;
+      if (keepRu) _markAssisted(index);
     });
   }
 
   Future<void> _showTeacher({int? wrongAnswer}) async {
+    _markAssisted(_index);
     final translated = _translation ?? (isEs ? null : _buildTranslation(_question));
     var openLesson = false;
     await showModalBottomSheet<void>(
@@ -3240,12 +3274,13 @@ class _ExamPageState extends State<ExamPage> {
         _correctedAfterRetry++;
       }
     });
+    final counts = !_assisted.contains(_index);
     if (_isRetry) {
       correct
-          ? widget.progress.recordRetryCorrect(_question.id)
-          : widget.progress.recordRetryWrong(_question.id);
+          ? widget.progress.recordRetryCorrect(_question.id, counts: counts)
+          : widget.progress.recordRetryWrong(_question.id, counts: counts);
     } else {
-      widget.progress.recordFirstAnswer(_question.id, correct);
+      widget.progress.recordFirstAnswer(_question.id, correct, counts: counts);
     }
     await _bridge.saveProgress(widget.progress);
     if (!correct && mounted) await _showTeacher(wrongAnswer: selected);
@@ -3270,6 +3305,7 @@ class _ExamPageState extends State<ExamPage> {
         _checked = false;
         _isRetry = false;
         _translation = _translation == null ? null : _buildTranslation(_question);
+        if (_translation != null) _markAssisted(_index);
       });
       return;
     }
@@ -3323,7 +3359,7 @@ class _ExamPageState extends State<ExamPage> {
     if (ok != true) return;
     for (var i = 0; i < widget.questions.length; i++) {
       final q = widget.questions[i];
-      widget.progress.recordFirstAnswer(q.id, _chosen[i] == q.correctIndex);
+      widget.progress.recordFirstAnswer(q.id, _chosen[i] == q.correctIndex, counts: !_assisted.contains(i));
     }
     final errors = widget.questions.length - _examCorrect;
     widget.progress.recordExam(errors <= 3);
@@ -3449,15 +3485,18 @@ class _ExamPageState extends State<ExamPage> {
               widget.studyData.lessonsById[q.primaryLessonId] != null)
             IconButton(
               tooltip: tr('Открыть урок', 'Abrir la lección'),
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => LessonPage(
-                    data: widget.studyData,
-                    lesson: widget.studyData.lessonsById[q.primaryLessonId]!,
-                    progress: widget.progress,
+              onPressed: () {
+                _markAssisted(_index);
+                Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => LessonPage(
+                      data: widget.studyData,
+                      lesson: widget.studyData.lessonsById[q.primaryLessonId]!,
+                      progress: widget.progress,
+                    ),
                   ),
-                ),
-              ),
+                );
+              },
               icon: const Icon(Icons.menu_book_rounded),
             ),
           if (!isEs)
@@ -4445,7 +4484,8 @@ class _InlineQuizState extends State<_InlineQuiz> {
     if (_picked.containsKey(qi)) return;
     final q = widget.questions[qi];
     setState(() => _picked[qi] = ai);
-    widget.progress.recordFirstAnswer(q.id, ai == q.correctIndex);
+    // read the lesson a minute ago: not exam conditions, so no effect on the prediction
+    widget.progress.recordFirstAnswer(q.id, ai == q.correctIndex, counts: false);
     await AppBridge().saveProgress(widget.progress);
   }
 
@@ -6103,9 +6143,12 @@ class _LessonQuizDialogState extends State<_LessonQuizDialog> {
       if (ok && !_retry) _right++;
     });
     if (_retry) {
-      ok ? widget.progress.recordRetryCorrect(_q.id) : widget.progress.recordRetryWrong(_q.id);
+      ok
+          ? widget.progress.recordRetryCorrect(_q.id, counts: false)
+          : widget.progress.recordRetryWrong(_q.id, counts: false);
     } else {
-      widget.progress.recordFirstAnswer(_q.id, ok);
+      // lesson check: straight after reading the theory, so no effect on the prediction
+      widget.progress.recordFirstAnswer(_q.id, ok, counts: false);
     }
     await AppBridge().saveProgress(widget.progress);
   }
@@ -6626,6 +6669,7 @@ class GuidePage extends StatelessWidget {
           tr('🔁 Верный ответ в другой раз поднимает уровень на 1. Исправление сразу после разбора не считается — ты только что видел ответ.', '🔁 Acertarla otro día sube un nivel. Corregirla justo después de ver la explicación no cuenta.'),
           tr('🕵️ Если вопрос раньше заваливался, одного верного ответа мало: он вернётся на перепроверку через 1, 3, 7, 16 и 35 дней.', '🕵️ Si una pregunta la fallaste antes, un acierto no basta: volverá para comprobarla a los 1, 3, 7, 16 y 35 días.'),
           tr('📉 Давно не повторял (больше 2 недель) — уверенность постепенно снижается.', '📉 Si llevas más de 2 semanas sin repasarla, la confianza baja poco a poco.'),
+          tr('🇪🇸 Считаются только ответы в условиях экзамена: на испанском и без подсказок. Мини-тесты в учебнике, вопросы с переводом на русский и с открытой подсказкой до ответа в прогноз не идут — на экзамене DGT их не будет.', '🇪🇸 Solo cuentan las respuestas en condiciones de examen: en español y sin ayuda. Los minitests del temario, las preguntas traducidas al ruso y las que abres con ayuda antes de responder no cuentan: en el examen DGT no tendrás nada de eso.'),
           tr('🌱 Неизученные темы считаются как ~45% — примерно угадывание. Поэтому в начале вероятность близка к нулю, и это правда.', '🌱 Los temas sin estudiar cuentan como ~45%, casi adivinar. Por eso al principio la probabilidad está cerca de cero: es lo realista.'),
         ]),
     ('flame', null, tr('Статистика', 'Estadísticas'),
