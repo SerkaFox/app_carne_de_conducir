@@ -1,7 +1,7 @@
 name: autoescuela_tanya
 description: Offline driving-theory practice with Spanish-Russian translation.
 publish_to: none
-version: 2.0.1+9
+version: 2.0.2+10
 
 environment:
   sdk: ^3.11.5
@@ -47,4 +47,4 @@ flutter:
     - assets/ui/tb/
     - assets/ui/icons/
     - assets/ui/lessons/
-    - assets/textbook/sections/
+    - assets/textbook/diagrams/

@@ -6,7 +6,6 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -57,7 +56,7 @@ const _amber = Color(0xFFF2B84B);
 const _permitBQuestionCount = 2864 + 50; // current bank + RD 518/2026 questions
 
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
-const _appVersion = '2.0.1';
+const _appVersion = '2.0.2';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
 /// Stable link to the APK of the latest GitHub release (asset must be named Prava-de-Ispana.apk).
 const _apkUrl = 'https://github.com/$_updateRepo/releases/latest/download/Prava-de-Ispana.apk';
@@ -2763,6 +2762,10 @@ class LessonPage extends StatelessWidget {
             children: lesson.theory,
             color: Colors.white,
           ),
+          if (lesson.diagram != null && lesson.diagram!.endsWith('.jpg')) ...[
+            const SizedBox(height: 12),
+            _DiagramCard(asset: 'assets/textbook/diagrams/${lesson.diagram}'),
+          ],
           if (lesson.facts.isNotEmpty) ...[
             const SizedBox(height: 12),
             _FactsCard(facts: lesson.facts),
@@ -4413,7 +4416,7 @@ class _DiagramCard extends StatelessWidget {
                   child: InteractiveViewer(
                     minScale: 1,
                     maxScale: 5,
-                    child: SvgPicture.asset(asset, fit: BoxFit.contain),
+                    child: ClipRRect(borderRadius: BorderRadius.circular(10), child: Image.asset(asset, fit: BoxFit.contain)),
                   ),
                 ),
               ),
@@ -4445,7 +4448,10 @@ class _DiagramCard extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(16, 16, 16, 10),
           child: Column(
             children: [
-              SizedBox(height: 320, width: double.infinity, child: SvgPicture.asset(asset, fit: BoxFit.contain)),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: AspectRatio(aspectRatio: 4 / 3, child: Image.asset(asset, fit: BoxFit.cover)),
+              ),
               const SizedBox(height: 8),
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,

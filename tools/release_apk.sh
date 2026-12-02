@@ -5,9 +5,7 @@
 # installs over versions <= 2.0.0 that were signed with the old debug key:
 #   Android 9+ verifies the release key, Android 7-8 the old key (v2).
 # Usage: tools/release_apk.sh [output.apk]
-# NOTE (2026-12-01): the server's Flutter needs Gradle >= 9.3, the project still has 8.14,
-# so `flutter build apk` fails here until android/ is migrated. Meanwhile build on the PC
-# and sign the same way (apksigner sign ... --next-signer ... --lineage).
+# android/ was migrated to Gradle 9.5 / AGP 9.3.1 / Kotlin 2.4.20 on 2026-12-02, so this builds on the server.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 SIGN=${COCHE_SIGNING:-$HOME/coche-data/signing}

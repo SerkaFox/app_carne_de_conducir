@@ -97,15 +97,18 @@ def main():
             path = f"images/own/{q['id']}.jpg"
             dest = os.path.join(ROOT, "assets", path)
             codex = os.path.join(ROOT, "content/scenes_codex", q["id"] + ".jpg")
-            try:
-                if not os.path.exists(dest):
-                    sign_image(img["code"], img.get("value"), i, dest)
-                image = path
-            except (ValueError, KeyError, TypeError):
-                if os.path.exists(codex):  # sign photographed by Codex
+            # a prepared image (Codex photo or a hand-checked sign composite) wins over the spec's code,
+            # because some codes in the specs were guessed wrong
+            if os.path.exists(codex):
+                if not os.path.exists(dest) or os.path.getmtime(codex) > os.path.getmtime(dest):
                     Image.open(codex).save(dest, quality=86)
+                image = path
+            else:
+                try:
+                    if not os.path.exists(dest):
+                        sign_image(img["code"], img.get("value"), i, dest)
                     image = path
-                else:
+                except (ValueError, KeyError, TypeError):
                     missing_signs[img["code"]] = img.get("desc", "")
         elif img and img["type"] == "scene":
             path = f"images/own/{q['id']}.jpg"

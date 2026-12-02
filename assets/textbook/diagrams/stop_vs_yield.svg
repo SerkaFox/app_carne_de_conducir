@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
-<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
-<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
-<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">STOP и Ceda el paso</text>
-<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
-<polygon points="250,170 300,190 320,240 300,290 250,310 200,290 180,240 200,190" fill="#d8222a" stroke="white" stroke-width="8"/><text x="250" y="250" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="white">STOP</text><rect x="120" y="340" width="330" height="76" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="134" y="367" font-family="Arial" font-size="18" fill="#24324a">STOP: полная остановка даже</text><text x="134" y="391" font-family="Arial" font-size="18" fill="#24324a">если дорога пуста</text><polygon points="690,170 790,170 740,290" fill="white" stroke="#d8222a" stroke-width="13"/><rect x="585" y="340" width="340" height="76" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="599" y="367" font-family="Arial" font-size="18" fill="#24324a">CEDA: уступи; остановись</text><text x="599" y="391" font-family="Arial" font-size="18" fill="#24324a">только когда это необходимо</text>
-</svg>

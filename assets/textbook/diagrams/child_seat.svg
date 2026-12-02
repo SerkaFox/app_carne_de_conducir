@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
-<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
-<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
-<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Ребёнок и SRI</text>
-<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
-<rect x="250" y="230" width="230" height="250" rx="35" fill="#53657b"/><rect x="285" y="265" width="160" height="150" rx="55" fill="#a9bdd2"/><g><circle cx="365" cy="270" r="16" fill="#24324a"/><line x1="365" y1="286" x2="365" y2="334" stroke="#24324a" stroke-width="9"/><line x1="365" y1="300" x2="341" y2="318" stroke="#24324a" stroke-width="7"/><line x1="365" y1="300" x2="389" y2="318" stroke="#24324a" stroke-width="7"/><line x1="365" y1="334" x2="345" y2="368" stroke="#24324a" stroke-width="7"/><line x1="365" y1="334" x2="385" y2="368" stroke="#24324a" stroke-width="7"/></g><text x="365" y="394" text-anchor="middle" font-family="Arial" font-size="17" fill="#17223b">SRI</text><rect x="560" y="180" width="300" height="100" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="574" y="207" font-family="Arial" font-size="18" fill="#24324a">До 135 см SRI обязателен.</text><text x="574" y="231" font-family="Arial" font-size="18" fill="#24324a">Как общее правило ребёнок</text><text x="574" y="255" font-family="Arial" font-size="18" fill="#24324a">едет сзади.</text>
-</svg>

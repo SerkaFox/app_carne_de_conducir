@@ -135,7 +135,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "road_parts.svg",
+    "diagram": "road_parts.jpg",
     "questionCount": 77,
     "practiceQuestionIds": [
       "3fd403f8830014edaaae",
@@ -824,7 +824,7 @@
       "BASE_2730",
       "DGT_SIGNALS_2025"
     ],
-    "diagram": "stop_vs_yield.svg",
+    "diagram": "stop_vs_yield.jpg",
     "questionCount": 30,
     "practiceQuestionIds": [
       "a3a67373b7c97ee6a85a",
@@ -1800,7 +1800,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "traffic_light_blocked.svg",
+    "diagram": "traffic_light_blocked.jpg",
     "questionCount": 63,
     "practiceQuestionIds": [
       "8eca6196e404522ad369",
@@ -2032,7 +2032,7 @@
       "own_4d666a329e6d4c5bc75e",
       "own_6b2c0320dfa12dcb74de",
       "own_51a588f7f0f8c70d9200",
-      "own_72c50c71835161d97f90"
+      "own_17a31502ca503fa32e6c"
     ],
     "factsEs": [
       "Luz roja o amarilla balanceada por un agente: los usuarios a quienes se dirige deben detenerse.",
@@ -2115,7 +2115,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "priority_right.svg",
+    "diagram": "priority_right.jpg",
     "questionCount": 48,
     "practiceQuestionIds": [
       "6d5e6447c4d507f86d70",
@@ -2265,7 +2265,7 @@
       "BASE_2730",
       "DGT_BASIC_2026"
     ],
-    "diagram": "roundabout.svg",
+    "diagram": "roundabout.jpg",
     "questionCount": 6,
     "practiceQuestionIds": [
       "aaa46914314d5d18a773",
@@ -2364,7 +2364,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "pedestrian_crossing.svg",
+    "diagram": "pedestrian_crossing.jpg",
     "questionCount": 52,
     "practiceQuestionIds": [
       "93b09746bfe7d51ad029",
@@ -2521,7 +2521,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "bike_turn_conflict.svg",
+    "diagram": "bike_turn_conflict.jpg",
     "questionCount": 34,
     "practiceQuestionIds": [
       "0c1b7a770cd7281de421",
@@ -2785,7 +2785,7 @@
     "sourceRefs": [
       "DGT_SPEED_2026"
     ],
-    "diagram": "speed_limits.svg",
+    "diagram": "speed_limits.jpg",
     "questionCount": 150,
     "practiceQuestionIds": [
       "91d52fa88b31c49ec44e",
@@ -3114,7 +3114,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "reaction_distance.svg",
+    "diagram": "reaction_distance.jpg",
     "questionCount": 20,
     "practiceQuestionIds": [
       "2377c5f875b7e01baa4a",
@@ -3230,7 +3230,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "stopping_distance.svg",
+    "diagram": "stopping_distance.jpg",
     "questionCount": 41,
     "practiceQuestionIds": [
       "9e72fa59eecfdd9baba0",
@@ -3377,7 +3377,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "safe_distance.svg",
+    "diagram": "safe_distance.jpg",
     "questionCount": 49,
     "practiceQuestionIds": [
       "01a0f7ca04b128eca9ad",
@@ -3538,7 +3538,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "lane_change.svg",
+    "diagram": "lane_change.jpg",
     "questionCount": 30,
     "practiceQuestionIds": [
       "0f33543a86d684dca4af",
@@ -4749,7 +4749,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "parking_slope.svg",
+    "diagram": "parking_slope.jpg",
     "questionCount": 15,
     "practiceQuestionIds": [
       "c445e5c28a43b7d4ac8b",
@@ -5027,7 +5027,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "highway_lanes.svg",
+    "diagram": "highway_lanes.jpg",
     "questionCount": 45,
     "practiceQuestionIds": [
       "8ee1aa842637f6dcc715",
@@ -5608,7 +5608,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "high_low_beam.svg",
+    "diagram": "high_low_beam.jpg",
     "questionCount": 56,
     "practiceQuestionIds": [
       "e250062d3b6531c87d66",
@@ -5763,7 +5763,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "fog_lights.svg",
+    "diagram": "fog_lights.jpg",
     "questionCount": 27,
     "practiceQuestionIds": [
       "fb61f149a5817b23147b",
@@ -5894,7 +5894,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "aquaplaning.svg",
+    "diagram": "aquaplaning.jpg",
     "questionCount": 13,
     "practiceQuestionIds": [
       "4a6a419c267d32e3d0f7",
@@ -6397,7 +6397,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "tire.svg",
+    "diagram": "tire.jpg",
     "questionCount": 32,
     "practiceQuestionIds": [
       "21f7300e6449cfacfcde",
@@ -6528,7 +6528,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "abs.svg",
+    "diagram": "abs.jpg",
     "questionCount": 9,
     "practiceQuestionIds": [
       "7860f6c268e139255043",
@@ -6933,7 +6933,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "load_secured.svg",
+    "diagram": "load_secured.jpg",
     "questionCount": 25,
     "practiceQuestionIds": [
       "6a31907ed088d2646ef8",
@@ -7191,7 +7191,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "seatbelt.svg",
+    "diagram": "seatbelt.jpg",
     "questionCount": 34,
     "practiceQuestionIds": [
       "a4e078211d8c1182b253",
@@ -7325,7 +7325,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "airbag.svg",
+    "diagram": "airbag.jpg",
     "questionCount": 16,
     "practiceQuestionIds": [
       "33487ce7669c183ee0de",
@@ -7556,7 +7556,7 @@
     "sourceRefs": [
       "DGT_CHILD_2026"
     ],
-    "diagram": "child_seat.svg",
+    "diagram": "child_seat.jpg",
     "questionCount": 73,
     "practiceQuestionIds": [
       "b121f7b4b2e53a347dde",
@@ -7968,7 +7968,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "overtake_cyclist.svg",
+    "diagram": "overtake_cyclist.jpg",
     "questionCount": 1,
     "practiceQuestionIds": [
       "de06ccc8d6467b89a675"
@@ -8043,7 +8043,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "motorcycle_blindspot.svg",
+    "diagram": "motorcycle_blindspot.jpg",
     "questionCount": 37,
     "practiceQuestionIds": [
       "bf5ced7284451578177d",
@@ -8188,7 +8188,7 @@
     "sourceRefs": [
       "DGT_VMP_2026"
     ],
-    "diagram": "vmp.svg",
+    "diagram": "vmp.jpg",
     "questionCount": 42,
     "practiceQuestionIds": [
       "2ad64143cb976e9c1a61",
@@ -9214,7 +9214,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "pas.svg",
+    "diagram": "pas.jpg",
     "questionCount": 38,
     "practiceQuestionIds": [
       "77aaa2dff9c82e4f4585",
@@ -9640,7 +9640,7 @@
     "sourceRefs": [
       "DGT_V16_2026"
     ],
-    "diagram": "v16.svg",
+    "diagram": "v16.jpg",
     "questionCount": 41,
     "practiceQuestionIds": [
       "a855504bebabd54c9f83",
@@ -10404,7 +10404,7 @@
     "sourceRefs": [
       "BASE_2730"
     ],
-    "diagram": "truck_blindspot.svg",
+    "diagram": "truck_blindspot.jpg",
     "questionCount": 33,
     "practiceQuestionIds": [
       "26957ca1f575f75b3ad1",
@@ -11103,7 +11103,8 @@
       "own_f896b5e28534a12f0787",
       "own_bdcada13264644af2104",
       "own_845eddffe95af0070a22",
-      "own_c2127f93aff5277c0d0b"
+      "own_c2127f93aff5277c0d0b",
+      "own_947c0d495ef2f78cd6b1"
     ],
     "factsEs": [
       "La señal R-120 prohíbe la entrada a vehículos según el distintivo ambiental u otros criterios ambientales; es típica de las ZBE.",
@@ -11273,7 +11274,7 @@
     "sourceRefs": [
       "DGT_ADAS_2026"
     ],
-    "diagram": "adas.svg",
+    "diagram": "adas.jpg",
     "questionCount": 21,
     "practiceQuestionIds": [
       "aa121257a0120ee86faf",
@@ -11488,7 +11489,7 @@
     "sourceRefs": [
       "DGT_TRAINING_2025"
     ],
-    "diagram": "risk_prediction.svg",
+    "diagram": "risk_prediction.jpg",
     "questionCount": 20,
     "practiceQuestionIds": [
       "17dd849d40ce3275ec51",
@@ -12905,7 +12906,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "vmp.svg",
+    "diagram": "vmp.jpg",
     "questionCount": 4,
     "practiceQuestionIds": [
       "46441761ec9081320c1d",
@@ -12983,7 +12984,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "vmp.svg",
+    "diagram": "vmp.jpg",
     "questionCount": 4,
     "practiceQuestionIds": [
       "17392fe6f28108bbcd0a",
@@ -13064,7 +13065,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "overtake_cyclist.svg",
+    "diagram": "overtake_cyclist.jpg",
     "questionCount": 6,
     "practiceQuestionIds": [
       "fefdfefe8d166bb477c9",
@@ -13152,7 +13153,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "overtake_cyclist.svg",
+    "diagram": "overtake_cyclist.jpg",
     "questionCount": 4,
     "practiceQuestionIds": [
       "c97189115b7bcd3f0e38",
@@ -13233,7 +13234,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "emergency_corridor.svg",
+    "diagram": "emergency_corridor.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "6925f5de78bdb3403412",
@@ -13304,7 +13305,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "snow_lanes.svg",
+    "diagram": "snow_lanes.jpg",
     "questionCount": 4,
     "practiceQuestionIds": [
       "19cce06a6b3ca0ec813b",
@@ -13383,7 +13384,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "motorcycle_gear.svg",
+    "diagram": "motorcycle_gear.jpg",
     "questionCount": 4,
     "practiceQuestionIds": [
       "8e63bfb11ac1fb8c3893",
@@ -13464,7 +13465,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "motorhome.svg",
+    "diagram": "motorhome.jpg",
     "questionCount": 4,
     "practiceQuestionIds": [
       "6ba5fab24775d1909685",
@@ -13542,7 +13543,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "traffic_light_blocked.svg",
+    "diagram": "traffic_light_blocked.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "bc69b63a4d937161fe04",
@@ -13691,7 +13692,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "vmp.svg",
+    "diagram": "vmp.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "865c3314932a7ab8d1d7",
@@ -13757,7 +13758,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "bike_turn_conflict.svg",
+    "diagram": "bike_turn_conflict.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "8e524ef3de2a7b234552",
@@ -13896,7 +13897,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "child_seat.svg",
+    "diagram": "child_seat.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "1ca47dff6184be60fe0c",
@@ -13968,7 +13969,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "pedestrian_crossing.svg",
+    "diagram": "pedestrian_crossing.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "8bd89af74974938516b6",
@@ -14041,7 +14042,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "overtake_cyclist.svg",
+    "diagram": "overtake_cyclist.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "7fbcc7d002ba14053f36",
@@ -14112,7 +14113,7 @@
     ],
     "effectiveFrom": "2026-10-01",
     "active": false,
-    "diagram": "speed_limits.svg",
+    "diagram": "speed_limits.jpg",
     "questionCount": 2,
     "practiceQuestionIds": [
       "57d4e4f6f2c7f3af174b",

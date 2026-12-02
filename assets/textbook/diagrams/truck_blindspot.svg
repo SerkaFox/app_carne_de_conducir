@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
-<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
-<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
-<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Мёртвые зоны грузовика</text>
-<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Схема для мини-учебника Permiso B</text>
-<rect x="340" y="260" width="300" height="170" rx="20" fill="#53657b"/><rect x="580" y="280" width="100" height="130" rx="18" fill="#2468e8"/><path d="M340 270 L100 180 L120 470 L340 420 Z" fill="#ffb5b5" opacity=".55"/><path d="M680 275 L930 175 L900 470 L680 415 Z" fill="#ffb5b5" opacity=".55"/><rect x="305" y="465" width="430" height="100" rx="14" fill="#f0f5ff" stroke="#a9bce8"/><text x="319" y="492" font-family="Arial" font-size="18" fill="#24324a">Если ты не видишь зеркало</text><text x="319" y="516" font-family="Arial" font-size="18" fill="#24324a">грузовика, водитель может не видеть</text><text x="319" y="540" font-family="Arial" font-size="18" fill="#24324a">тебя.</text>
-</svg>

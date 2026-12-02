@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
-<rect width="1000" height="600" rx="28" fill="#f6f7fb"/>
-<rect x="24" y="24" width="952" height="552" rx="24" fill="white" stroke="#d9deea" stroke-width="3"/>
-<text x="54" y="72" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#17223b">Манёвры</text>
-<text x="54" y="108" font-family="Arial, sans-serif" font-size="18" fill="#526079">Раздел курса</text>
-<circle cx="220" cy="320" r="125" fill="#e8f0ff"/><text x="220" y="345" text-anchor="middle" font-family="Arial" font-size="82" font-weight="700" fill="#2468e8">06</text>
-<text x="405" y="270" font-family="Arial" font-size="28" font-weight="700" fill="#17223b">Maniobras</text><text x="405" y="320" font-family="Arial" font-size="21" fill="#526079">Обгон, перестроение, поворот, разворот и задний</text><text x="405" y="352" font-family="Arial" font-size="21" fill="#526079">ход.</text>
-</svg>
