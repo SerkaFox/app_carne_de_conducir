@@ -11,6 +11,12 @@ Profile:
   POST /api/logout.
 Only hashes of codes and session tokens are stored.
 
+Anonymous usage counter:
+  POST /api/ev {d: random device id, p: web|android, v: version, e: [[type, item], ...]}
+  Stored in a separate DB (COCHE_USAGE_DB): day, device id, platform, version, type, item.
+  No IP, no account, no names. Small bodies only, rate-limited per IP in memory.
+  Always answers 204 so the client never has anything to handle.
+
 Config via environment (see coche-api.service):
   COCHE_DB, COCHE_PORT, COCHE_PUBLIC_URL, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET
 """
@@ -32,6 +38,13 @@ G_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
 G_SECRET = os.environ.get("GOOGLE_CLIENT_SECRET", "")
 ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"  # no 0/O, 1/I/L
 MAX_BODY = 2_000_000
+USAGE_DB = os.environ.get("COCHE_USAGE_DB", os.path.join(os.path.dirname(DB), "usage.db"))
+EV_MAX_BODY = 4096
+EV_MAX_PER_POST = 20
+EV_TYPES = {"app_open", "textbook_open", "section_open", "lesson_open", "lesson_quiz",
+            "practice_open", "practice_start", "practice_finish", "exam_start", "exam_finish"}
+_ev_hits = {}  # "ip"/"dev:<id>" -> [timestamps], memory only
+_ev_lock = threading.Lock()
 _lock = threading.Lock()
 _attempts = {}  # ip -> [timestamps] for code logins / creations
 
@@ -65,6 +78,64 @@ def init_db():
           created REAL);
         CREATE TABLE IF NOT EXISTS oauth_states (state TEXT PRIMARY KEY, created REAL);
         """)
+
+
+def init_usage_db():
+    os.makedirs(os.path.dirname(USAGE_DB), exist_ok=True)
+    with sqlite3.connect(USAGE_DB, timeout=10) as con:
+        con.executescript("""
+        PRAGMA journal_mode=WAL;
+        CREATE TABLE IF NOT EXISTS events (
+          id INTEGER PRIMARY KEY,
+          day TEXT NOT NULL,
+          device TEXT NOT NULL,
+          platform TEXT NOT NULL,
+          version TEXT NOT NULL,
+          type TEXT NOT NULL,
+          item TEXT NOT NULL DEFAULT '');
+        CREATE INDEX IF NOT EXISTS events_day ON events(day);
+        """)
+
+
+def _clean(v, n, allowed="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_.-"):
+    v = str(v)[:n]
+    return v if v and all(c in allowed for c in v) else ""
+
+
+def ev_limited(key: str, limit: int, window=600) -> bool:
+    now = time.time()
+    with _ev_lock:
+        if len(_ev_hits) > 20000:  # keep memory bounded
+            for k in [k for k, ts in _ev_hits.items() if not ts or now - ts[-1] > window]:
+                del _ev_hits[k]
+        hits = [t for t in _ev_hits.get(key, []) if now - t < window]
+        hits.append(now)
+        _ev_hits[key] = hits
+        return len(hits) > limit
+
+
+def store_events(raw: bytes, ip: str):
+    """Validate and store a usage batch. Silently drops anything odd."""
+    try:
+        data = json.loads(raw)
+        dev = _clean(data.get("d", ""), 40)
+        plat = data.get("p") if data.get("p") in ("web", "android") else ""
+        ver = _clean(data.get("v", ""), 16)
+        evs = data.get("e")
+        if len(dev) < 8 or not plat or not isinstance(evs, list):
+            return
+        rows = []
+        for e in evs[:EV_MAX_PER_POST]:
+            if not isinstance(e, list) or not e or e[0] not in EV_TYPES:
+                continue
+            item = _clean(e[1], 64) if len(e) > 1 and e[1] is not None else ""
+            rows.append((time.strftime("%Y-%m-%d"), dev, plat, ver, e[0], item))
+        if not rows or ev_limited("ip:" + ip, 300) or ev_limited("dev:" + dev, 150):
+            return
+        with sqlite3.connect(USAGE_DB, timeout=5) as con:
+            con.executemany("INSERT INTO events(day,device,platform,version,type,item) VALUES (?,?,?,?,?,?)", rows)
+    except Exception:
+        pass
 
 
 def new_code() -> str:
@@ -159,6 +230,19 @@ class Handler(BaseHTTPRequestHandler):
         self.send(404, {"error": "not found"})
 
     def do_POST(self):
+        if self.path == "/api/ev":
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                if 0 < n <= EV_MAX_BODY:
+                    store_events(self.rfile.read(n), self.ip())
+            except Exception:
+                pass
+            self.send_response(204)
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Connection", "close")
+            self.end_headers()
+            self.close_connection = True
+            return
         try:
             data = self.body()
         except Exception:
@@ -272,4 +356,5 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     init_db()
+    init_usage_db()
     ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()

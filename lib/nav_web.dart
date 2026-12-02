@@ -20,3 +20,12 @@ Future<bool> shareText(String text) async {
     return false;
   }
 }
+
+/// Fire-and-forget POST that survives page close; never throws.
+bool sendBeacon(String url, String body) {
+  try {
+    return web.window.navigator.sendBeacon(url, body.toJS);
+  } catch (_) {
+    return false;
+  }
+}

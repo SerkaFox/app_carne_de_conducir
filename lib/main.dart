@@ -12,6 +12,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'nav_stub.dart' if (dart.library.js_interop) 'nav_web.dart';
 
 part 'account.dart';
+part 'usage.dart';
 
 /// Current UI/content language: 'ru' or 'es'.
 final appLang = ValueNotifier<String>('ru');
@@ -112,6 +113,7 @@ Future<void> main() async {
   await Account.instance.load();
   clearUrlFragment();
   runApp(const AutoescuelaApp());
+  Usage.track('app_open');
 }
 
 Future<void> setAppLang(String lang) async {
@@ -129,7 +131,7 @@ const _amber = Color(0xFFF2B84B);
 const _permitBQuestionCount = 2864 + 50; // current bank + RD 518/2026 questions
 
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
-const _appVersion = '2.0.4';
+const _appVersion = '2.0.5';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
 /// Stable link to the APK of the latest GitHub release (asset must be named Prava-de-Ispana.apk).
 const _apkUrl = 'https://github.com/$_updateRepo/releases/latest/download/Prava-de-Ispana.apk';
@@ -1092,6 +1094,7 @@ class _HomePageState extends State<HomePage> {
             progress: progress,
             isExam: exam,
             studyData: studyData,
+            usageMode: 'smart',
           ),
         ),
       );
@@ -1858,6 +1861,7 @@ class TextbookPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    Usage.track('textbook_open', '', true);
     final width = MediaQuery.sizeOf(context).width;
     final columns = width >= 1100 ? 3 : (width >= 640 ? 2 : 1);
     return Scaffold(
@@ -2186,6 +2190,7 @@ class _SectionLessonsPageState extends State<SectionLessonsPage> with SingleTick
   @override
   void initState() {
     super.initState();
+    Usage.track('section_open', widget.section.id, true);
     SharedPreferences.getInstance().then((prefs) {
       if (!mounted) return;
       setState(() {
@@ -2781,6 +2786,7 @@ class LessonPage extends StatelessWidget {
           questions: questions,
           progress: progress,
           isExam: false,
+          usageMode: 'lesson',
           studyData: data,
         ),
       ),
@@ -2789,6 +2795,7 @@ class LessonPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    Usage.track('lesson_open', lesson.id, true);
     final sectionLessons = data.lessons.where((l) => l.sectionId == lesson.sectionId).toList();
     final pos = sectionLessons.indexWhere((l) => l.id == lesson.id) + 1;
     final section = data.sections.firstWhere((s) => s.id == lesson.sectionId);
@@ -3151,11 +3158,14 @@ class ExamPage extends StatefulWidget {
     required this.progress,
     required this.isExam,
     required this.studyData,
+    this.usageMode = '',
   });
   final List<Question> questions;
   final ProgressData progress;
   final bool isExam;
   final StudyData studyData;
+  /// Anonymous usage label for practice runs (smart / topic / mistakes / lesson).
+  final String usageMode;
 
   @override
   State<ExamPage> createState() => _ExamPageState();
@@ -3245,6 +3255,7 @@ class _ExamPageState extends State<ExamPage> {
   @override
   void initState() {
     super.initState();
+    Usage.track(widget.isExam ? 'exam_start' : 'practice_start', widget.isExam ? '' : widget.usageMode);
     if (widget.isExam) {
       _timer = Timer.periodic(const Duration(seconds: 1), (_) {
         if (!mounted || _corrected) return;
@@ -3403,6 +3414,7 @@ class _ExamPageState extends State<ExamPage> {
       return;
     }
     if (!mounted) return;
+    Usage.track('practice_finish', widget.usageMode);
     await Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(
         builder: (_) => ResultPage(
@@ -3456,6 +3468,7 @@ class _ExamPageState extends State<ExamPage> {
     }
     final errors = widget.questions.length - _examCorrect;
     widget.progress.recordExam(errors <= 3);
+    Usage.track('exam_finish', errors <= 3 ? 'pass' : 'fail');
     await _bridge.saveProgress(widget.progress);
     _timer?.cancel();
     if (!mounted) return;
@@ -5010,6 +5023,12 @@ class PracticeHubPage extends StatefulWidget {
 }
 
 class _PracticeHubPageState extends State<PracticeHubPage> {
+  @override
+  void initState() {
+    super.initState();
+    Usage.track('practice_open', '', true);
+  }
+
   List<Question> get _all => widget.data.examQuestions;
 
   List<Question> get _mistakes => _all.where((q) {
@@ -5017,7 +5036,7 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
     return p != null && p.sessions > 0 && p.box == 0;
   }).toList();
 
-  Future<void> _run(List<Question> questions, {bool exam = false}) async {
+  Future<void> _run(List<Question> questions, {bool exam = false, String mode = ''}) async {
     if (questions.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(tr('Здесь пока нет вопросов.', 'Aquí aún no hay preguntas.'))),
@@ -5026,16 +5045,16 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
     }
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => ExamPage(questions: questions, progress: widget.progress, isExam: exam, studyData: widget.data),
+        builder: (_) => ExamPage(questions: questions, progress: widget.progress, isExam: exam, studyData: widget.data, usageMode: mode),
       ),
     );
     if (mounted) setState(() {});
   }
 
-  void _smart() => _run(adaptiveQuestionSelection(_all, widget.progress, 15));
+  void _smart() => _run(adaptiveQuestionSelection(_all, widget.progress, 15), mode: 'smart');
   void _fix() {
     final m = _mistakes..shuffle();
-    _run(m.take(15).toList());
+    _run(m.take(15).toList(), mode: 'mistakes');
   }
 
   List<Question> _bySection(String sectionId) {
@@ -5078,7 +5097,7 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
                         onTap: () {
                           Navigator.pop(sheet);
                           final pick = [...qs]..shuffle();
-                          _run(adaptiveQuestionSelection(pick, widget.progress, 10));
+                          _run(adaptiveQuestionSelection(pick, widget.progress, 10), mode: 'topic');
                         },
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -5123,7 +5142,7 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
 
   void _topic(String sectionId) {
     final pick = [..._bySection(sectionId)]..shuffle();
-    _run(adaptiveQuestionSelection(pick, widget.progress, 10));
+    _run(adaptiveQuestionSelection(pick, widget.progress, 10), mode: 'topic');
   }
 
   @override
@@ -6258,6 +6277,7 @@ Future<void> showLessonQuiz(
   required List<Question> pool,
 }) {
   final qs = adaptiveQuestionSelection(pool, progress, 6);
+  Usage.track('lesson_quiz', lesson.id);
   return showGeneralDialog<void>(
     context: context,
     barrierDismissible: true,
