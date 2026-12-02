@@ -58,6 +58,8 @@ MAP = {
     "own_365a789ff117720379fc": (["R-118"], None),
     "own_987e0eea58bf7468c45b": (["S-892"], None),
     "own_57f420e690a68c1da76b": (["S-991g"], None),
+    "own_0219d856f209b4f9c8c2": (["R-301_40"], "VILLANUEVA"),  # limit above S-500 town entry
+    "own_0ba828b5a4076321a821": (["R-106"], "VILLANUEVA"),     # prohibition above S-500 town entry
 }
 
 
