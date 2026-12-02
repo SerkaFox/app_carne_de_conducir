@@ -400,8 +400,10 @@ class _LoginPageState extends State<LoginPage> with TickerProviderStateMixin {
         child: ClipOval(child: Image.asset('assets/tanyakoche_icon.png', fit: BoxFit.cover)),
       ),
       const SizedBox(width: 10),
-      const Text('Teórico DGT', style: TextStyle(color: _ink, fontWeight: FontWeight.w800, fontSize: 18)),
-      const Spacer(),
+      const Expanded(
+        child: Text('Teórico DGT', maxLines: 1, overflow: TextOverflow.ellipsis,
+            style: TextStyle(color: _ink, fontWeight: FontWeight.w800, fontSize: 18)),
+      ),
       _LangPill(),
     ],
   );

@@ -18,6 +18,79 @@ final appLang = ValueNotifier<String>('ru');
 bool get isEs => appLang.value == 'es';
 String tr(String ru, String es) => isEs ? es : ru;
 
+/// Russian noun form for [n]: 1 вопрос, 2 вопроса, 5 вопросов (11–14 → many).
+String ruPlural(int n, String one, String few, String many) {
+  final m100 = n.abs() % 100, m10 = n.abs() % 10;
+  if (m100 >= 11 && m100 <= 14) return many;
+  if (m10 == 1) return one;
+  if (m10 >= 2 && m10 <= 4) return few;
+  return many;
+}
+
+/// Largest system font scale the layout is designed for (Android "huge" ≈ 1.3);
+/// bigger accessibility scales are capped so cards and buttons stay usable.
+const maxTextScale = 1.3;
+
+/// Caps the system text scale at [maxTextScale].
+Widget clampTextScale(BuildContext context, Widget? child) {
+  final mq = MediaQuery.of(context);
+  return MediaQuery(
+    data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: maxTextScale)),
+    child: child ?? const SizedBox.shrink(),
+  );
+}
+
+/// Current text scale factor (1.0 = default system font).
+double textScaleOf(BuildContext context) => MediaQuery.textScalerOf(context).scale(100) / 100;
+
+/// Text that never breaks a word in the middle: if its longest word is wider
+/// than the available width (narrow phone, big system font), the font shrinks
+/// just enough for that word to fit. Not for use under IntrinsicHeight/Width.
+class WordSafeText extends StatelessWidget {
+  const WordSafeText(this.data, {super.key, this.style, this.maxLines, this.overflow, this.textAlign, this.minScale = .6});
+  final String data;
+  final TextStyle? style;
+  final int? maxLines;
+  final TextOverflow? overflow;
+  final TextAlign? textAlign;
+  final double minScale;
+
+  static final _space = RegExp(r'\s+');
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(builder: (context, c) {
+      var st = DefaultTextStyle.of(context).style.merge(style);
+      if (c.hasBoundedWidth && c.maxWidth > 0) {
+        final scaler = MediaQuery.textScalerOf(context);
+        final dir = Directionality.of(context);
+        var widest = 0.0;
+        for (final w in data.split(_space)) {
+          if (w.length < 6) continue;
+          final tp = TextPainter(text: TextSpan(text: w, style: st), textScaler: scaler, textDirection: dir, maxLines: 1)..layout();
+          if (tp.width > widest) widest = tp.width;
+          tp.dispose();
+        }
+        if (widest > c.maxWidth && st.fontSize != null) {
+          final k = (c.maxWidth / widest * .97).clamp(minScale, 1.0);
+          st = st.copyWith(fontSize: st.fontSize! * k, letterSpacing: st.letterSpacing == null ? null : st.letterSpacing! * k);
+        }
+      }
+      return Text(data, style: st, maxLines: maxLines, overflow: overflow, textAlign: textAlign);
+    });
+  }
+}
+
+/// Header height that grows with the system font and on narrow phones,
+/// so multi-line hero titles are not clipped.
+double heroHeight(BuildContext context, double base) {
+  final narrow = MediaQuery.sizeOf(context).width < 400 ? 60.0 : 0.0;
+  return base + narrow + (textScaleOf(context) - 1) * base * .6;
+}
+
+/// "N вопрос/вопроса/вопросов" / "N pregunta/preguntas".
+String qCount(int n) => tr('$n\u00a0${ruPlural(n, 'вопрос', 'вопроса', 'вопросов')}', '$n\u00a0${n == 1 ? 'pregunta' : 'preguntas'}');
+
 /// The original bank stores explanations in UPPER CASE; make them readable.
 String sentenceCase(String text) {
   final t = text.trim();
@@ -56,7 +129,7 @@ const _amber = Color(0xFFF2B84B);
 const _permitBQuestionCount = 2864 + 50; // current bank + RD 518/2026 questions
 
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
-const _appVersion = '2.0.3';
+const _appVersion = '2.0.4';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
 /// Stable link to the APK of the latest GitHub release (asset must be named Prava-de-Ispana.apk).
 const _apkUrl = 'https://github.com/$_updateRepo/releases/latest/download/Prava-de-Ispana.apk';
@@ -100,6 +173,7 @@ class AutoescuelaApp extends StatelessWidget {
         ),
         useMaterial3: true,
       ),
+      builder: clampTextScale,
       home: const RootGate(),
     ),
     );
@@ -1679,35 +1753,40 @@ class _AndroidAppBanner extends StatelessWidget {
             borderRadius: BorderRadius.circular(22),
             border: Border.all(color: _green.withValues(alpha: .18)),
           ),
-          child: Row(children: [
-            Container(
-              width: 46,
-              height: 46,
-              decoration: const BoxDecoration(color: _mint, shape: BoxShape.circle),
-              child: const Icon(Icons.android_rounded, color: _green, size: 28),
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(tr('Приложение для Android', 'App para Android'),
-                    style: const TextStyle(color: _ink, fontSize: 16.5, fontWeight: FontWeight.w800)),
-                const SizedBox(height: 2),
-                Text(tr('Учись без интернета · бесплатно', 'Estudia sin conexión · gratis'),
-                    style: TextStyle(color: _ink.withValues(alpha: .6), fontSize: 13.5)),
-              ]),
-            ),
-            const SizedBox(width: 8),
-            FilledButton.icon(
+          child: LayoutBuilder(builder: (context, c) {
+            final wide = c.maxWidth >= 420 * textScaleOf(context);
+            final info = Row(children: [
+              Container(
+                width: 46,
+                height: 46,
+                decoration: const BoxDecoration(color: _mint, shape: BoxShape.circle),
+                child: const Icon(Icons.android_rounded, color: _green, size: 28),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  WordSafeText(tr('Приложение для Android', 'App para Android'),
+                      style: const TextStyle(color: _ink, fontSize: 16.5, fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 2),
+                  WordSafeText(tr('Учись без интернета · бесплатно', 'Estudia sin conexión · gratis'),
+                      style: TextStyle(color: _ink.withValues(alpha: .6), fontSize: 13.5)),
+                ]),
+              ),
+            ]);
+            final button = FilledButton.icon(
               onPressed: () => launchSameTab(_apkUrl),
               style: FilledButton.styleFrom(
                 backgroundColor: _amber,
                 foregroundColor: _ink,
+                padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
               ),
               icon: const Icon(Icons.download_rounded, size: 20),
-              label: const Text('APK', style: TextStyle(fontWeight: FontWeight.w800)),
-            ),
-          ]),
+              label: Text(wide ? 'APK' : tr('Скачать APK', 'Descargar APK'), style: const TextStyle(fontWeight: FontWeight.w800)),
+            );
+            if (wide) return Row(children: [Expanded(child: info), const SizedBox(width: 8), button]);
+            return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [info, const SizedBox(height: 12), button]);
+          }),
         ),
       ),
     );
@@ -1819,7 +1898,7 @@ class TextbookPage extends StatelessWidget {
                       crossAxisCount: columns,
                       mainAxisSpacing: 14,
                       crossAxisSpacing: 14,
-                      mainAxisExtent: columns == 1 ? 132 : 290,
+                      mainAxisExtent: columns == 1 ? (width < 400 ? 152 : 132) + (textScaleOf(context) - 1) * 170 : 290,
                     ),
                     delegate: SliverChildBuilderDelegate(
                       (context, i) => Stagger(
@@ -1975,7 +2054,10 @@ class _SectionCardState extends State<_SectionCard> {
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        Row(
+        Wrap(
+          crossAxisAlignment: WrapCrossAlignment.center,
+          spacing: 8,
+          runSpacing: 2,
           children: [
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
@@ -1992,22 +2074,21 @@ class _SectionCardState extends State<_SectionCard> {
                 ),
               ),
             ),
-            const SizedBox(width: 8),
             Text(
-              tr('${widget.lessons} уроков', '${widget.lessons} lecciones'),
+              tr('${widget.lessons} ${ruPlural(widget.lessons, 'урок', 'урока', 'уроков')}', '${widget.lessons} ${widget.lessons == 1 ? 'lección' : 'lecciones'}'),
               style: TextStyle(fontSize: 12, color: _ink.withValues(alpha: .5), fontWeight: FontWeight.w700),
             ),
           ],
         ),
         const SizedBox(height: 7),
-        Text(
+        WordSafeText(
           s.title,
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
           style: const TextStyle(color: _ink, fontSize: 17, fontWeight: FontWeight.w800, height: 1.2),
         ),
         const SizedBox(height: 4),
-        Text(
+        WordSafeText(
           s.description,
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
@@ -2042,7 +2123,7 @@ class _SectionCardState extends State<_SectionCard> {
                     padding: const EdgeInsets.all(12),
                     child: Row(
                       children: [
-                        SizedBox(width: 120, height: 108, child: art),
+                        SizedBox(width: MediaQuery.sizeOf(context).width < 400 ? 84 : 120, height: 108, child: art),
                         const SizedBox(width: 14),
                         Expanded(child: info),
                       ],
@@ -2203,7 +2284,7 @@ class _SectionLessonsPageState extends State<SectionLessonsPage> with SingleTick
         slivers: [
           SliverAppBar(
             pinned: true,
-            expandedHeight: 330,
+            expandedHeight: heroHeight(context, 330),
             backgroundColor: _night,
             foregroundColor: Colors.white,
             title: Text(widget.section.title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
@@ -2305,7 +2386,7 @@ class _SectionHero extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 12),
-        Text(
+        WordSafeText(
           section.title,
           style: TextStyle(color: Colors.white, fontSize: wide ? 40 : 30, fontWeight: FontWeight.w800, height: 1.05, letterSpacing: -1),
         ),
@@ -2316,18 +2397,21 @@ class _SectionHero extends StatelessWidget {
           style: TextStyle(color: Colors.white.withValues(alpha: .78), fontSize: 15, height: 1.45),
         ),
         const SizedBox(height: 16),
-        Row(
+        Wrap(
+          crossAxisAlignment: WrapCrossAlignment.center,
+          spacing: 12,
+          runSpacing: 6,
           children: [
             _ProgressRing(value: total == 0 ? 0 : done / total),
-            const SizedBox(width: 12),
             Text(
               tr('Пройдено $done из $total', '$done de $total completadas'),
               style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
             ),
-            const SizedBox(width: 14),
-            Icon(Icons.schedule_rounded, size: 16, color: Colors.white.withValues(alpha: .6)),
-            const SizedBox(width: 4),
-            Text('≈ ${total * 3} min', style: TextStyle(color: Colors.white.withValues(alpha: .6), fontWeight: FontWeight.w700)),
+            Row(mainAxisSize: MainAxisSize.min, children: [
+              Icon(Icons.schedule_rounded, size: 16, color: Colors.white.withValues(alpha: .6)),
+              const SizedBox(width: 4),
+              Text('≈ ${total * 3} min', style: TextStyle(color: Colors.white.withValues(alpha: .6), fontWeight: FontWeight.w700)),
+            ]),
           ],
         ),
       ],
@@ -2437,13 +2521,73 @@ class _RouteStop extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final teaser = lesson.theory.isNotEmpty ? lesson.theory.first : '';
-    return IntrinsicHeight(
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          SizedBox(
-            width: 56,
-            child: Stack(
+    // Road column is drawn behind (Positioned.fill height) instead of IntrinsicHeight,
+    // so the card text can use LayoutBuilder-based WordSafeText.
+    final narrow = MediaQuery.sizeOf(context).width < 400;
+    return Stack(
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(left: 66),
+          child: Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: _HoverCard(
+                highlight: current,
+                onTap: onTap,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '${tr('Урок', 'Lección')} $number${current ? ' · ${tr('следующий', 'siguiente')}' : ''}',
+                              style: TextStyle(
+                                color: current ? const Color(0xFFB07A00) : _green,
+                                fontWeight: FontWeight.w800,
+                                fontSize: 11.5,
+                                letterSpacing: 1,
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            WordSafeText(lesson.title, style: const TextStyle(color: _ink, fontWeight: FontWeight.w800, fontSize: 17, height: 1.2)),
+                            if (teaser.isNotEmpty) ...[
+                              const SizedBox(height: 5),
+                              WordSafeText(
+                                teaser,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(color: _ink.withValues(alpha: .6), fontSize: 13.5, height: 1.35),
+                              ),
+                            ],
+                          ],
+                        ),
+                      ),
+                      if (!narrow) ...[
+                      const SizedBox(width: 8),
+                      Container(
+                        width: 36,
+                        height: 36,
+                        decoration: BoxDecoration(
+                          color: current ? _ink : _mint,
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        child: Icon(Icons.arrow_forward_rounded, color: current ? Colors.white : _green, size: 20),
+                      ),
+                      ],
+                    ],
+                  ),
+                ),
+              ),
+            ),
+        ),
+        Positioned(
+          left: 0,
+          top: 0,
+          bottom: 0,
+          width: 56,
+          child: Stack(
               alignment: Alignment.topCenter,
               children: [
                 // the road
@@ -2495,63 +2639,8 @@ class _RouteStop extends StatelessWidget {
                 ),
               ],
             ),
-          ),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Padding(
-              padding: const EdgeInsets.only(bottom: 14),
-              child: _HoverCard(
-                highlight: current,
-                onTap: onTap,
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              '${tr('Урок', 'Lección')} $number${current ? ' · ${tr('следующий', 'siguiente')}' : ''}',
-                              style: TextStyle(
-                                color: current ? const Color(0xFFB07A00) : _green,
-                                fontWeight: FontWeight.w800,
-                                fontSize: 11.5,
-                                letterSpacing: 1,
-                              ),
-                            ),
-                            const SizedBox(height: 4),
-                            Text(lesson.title, style: const TextStyle(color: _ink, fontWeight: FontWeight.w800, fontSize: 17, height: 1.2)),
-                            if (teaser.isNotEmpty) ...[
-                              const SizedBox(height: 5),
-                              Text(
-                                teaser,
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                                style: TextStyle(color: _ink.withValues(alpha: .6), fontSize: 13.5, height: 1.35),
-                              ),
-                            ],
-                          ],
-                        ),
-                      ),
-                      const SizedBox(width: 8),
-                      Container(
-                        width: 36,
-                        height: 36,
-                        decoration: BoxDecoration(
-                          color: current ? _ink : _mint,
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        child: Icon(Icons.arrow_forward_rounded, color: current ? Colors.white : _green, size: 20),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ],
-      ),
+        ),
+      ],
     );
   }
 }
@@ -2620,17 +2709,20 @@ class _NextSectionCard extends StatelessWidget {
         onTap: onTap,
         child: Row(
           children: [
-            SizedBox(width: 120, height: 96, child: Image.asset(sectionArt(section.id), fit: BoxFit.cover)),
+            SizedBox(width: MediaQuery.sizeOf(context).width < 420 ? 84 : 120, height: 96, child: Image.asset(sectionArt(section.id), fit: BoxFit.cover)),
             const SizedBox(width: 14),
             Expanded(
-              child: Column(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 12),
+                child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(tr('СЛЕДУЮЩАЯ ТЕМА', 'SIGUIENTE TEMA'),
                       style: const TextStyle(color: Color(0xFF9BE3C4), fontWeight: FontWeight.w800, fontSize: 11.5, letterSpacing: 1.4)),
                   const SizedBox(height: 4),
-                  Text(section.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 18)),
+                  WordSafeText(section.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 18)),
                 ],
+              ),
               ),
             ),
             const Padding(
@@ -2706,7 +2798,7 @@ class LessonPage extends StatelessWidget {
         slivers: [
           SliverAppBar(
             pinned: true,
-            expandedHeight: 280,
+            expandedHeight: _LessonHero.heightFor(context, lesson, section, pos, sectionLessons.length),
             backgroundColor: _night,
             foregroundColor: Colors.white,
             title: Text(lesson.title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
@@ -2795,7 +2887,7 @@ class LessonPage extends StatelessWidget {
                 borderRadius: BorderRadius.circular(18),
                 child: ExpansionTile(
                   shape: const RoundedRectangleBorder(),
-                  title: Text('Испанские термины (${lesson.keyTermsEsRu.length})',
+                  title: Text(tr('Испанские термины (${lesson.keyTermsEsRu.length})', 'Términos en español (${lesson.keyTermsEsRu.length})'),
                       style: const TextStyle(fontWeight: FontWeight.w800, color: _ink, fontSize: 15)),
                   childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
                   expandedCrossAxisAlignment: CrossAxisAlignment.start,
@@ -2854,13 +2946,11 @@ class _LessonBlock extends StatelessWidget {
         boxShadow: [BoxShadow(color: _ink.withValues(alpha: .05), blurRadius: 16, offset: const Offset(0, 6))],
       ),
       clipBehavior: Clip.antiAlias,
-      child: IntrinsicHeight(
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Container(width: 5, color: accent),
-            Expanded(
-              child: Padding(
+      child: Stack(
+        children: [
+          Padding(
+            padding: const EdgeInsets.only(left: 5),
+            child: Padding(
                 padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -2892,7 +2982,7 @@ class _LessonBlock extends StatelessWidget {
                                 child: Text(emojiFor(item), style: const TextStyle(fontSize: 17)),
                               ),
                             Expanded(
-                              child: Text(item, style: const TextStyle(color: _ink, height: 1.5, fontSize: 15.5)),
+                              child: WordSafeText(item, style: const TextStyle(color: _ink, height: 1.5, fontSize: 15.5)),
                             ),
                           ],
                         ),
@@ -2900,9 +2990,9 @@ class _LessonBlock extends StatelessWidget {
                   ],
                 ),
               ),
-            ),
-          ],
-        ),
+          ),
+          Positioned(left: 0, top: 0, bottom: 0, width: 5, child: ColoredBox(color: accent)),
+        ],
       ),
     );
   }
@@ -3682,7 +3772,7 @@ class _ExamPageState extends State<ExamPage> {
             child: OutlinedButton.icon(
               onPressed: _index == 0 ? null : () => _goTo(_index - 1),
               icon: const Icon(Icons.chevron_left_rounded),
-              label: Text(tr('Назад', 'Anterior')),
+              label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Назад', 'Anterior'), maxLines: 1)),
             ),
           ),
           const SizedBox(width: 10),
@@ -3691,22 +3781,22 @@ class _ExamPageState extends State<ExamPage> {
                 ? (last
                       ? FilledButton(
                           onPressed: () => Navigator.of(context).pop(),
-                          child: Text(tr('Завершить', 'Finalizar')),
+                          child: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Завершить', 'Finalizar'), maxLines: 1)),
                         )
                       : FilledButton.icon(
                           onPressed: () => _goTo(_index + 1),
                           icon: const Icon(Icons.chevron_right_rounded),
-                          label: Text(tr('Далее', 'Siguiente')),
+                          label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Далее', 'Siguiente'), maxLines: 1)),
                         ))
                 : (last
                       ? FilledButton(
                           onPressed: () => _correctExam(),
-                          child: Text(tr('Проверить', 'Corregir')),
+                          child: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Проверить', 'Corregir'), maxLines: 1)),
                         )
                       : FilledButton.icon(
                           onPressed: () => _goTo(_index + 1),
                           icon: const Icon(Icons.chevron_right_rounded),
-                          label: Text(tr('Далее', 'Siguiente')),
+                          label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Далее', 'Siguiente'), maxLines: 1)),
                         )),
           ),
         ],
@@ -4458,9 +4548,11 @@ class _DiagramCard extends StatelessWidget {
                 children: [
                   Icon(Icons.zoom_in_rounded, size: 18, color: _ink.withValues(alpha: .5)),
                   const SizedBox(width: 6),
-                  Text(
-                    tr('Схема · нажми, чтобы увеличить', 'Esquema · pulsa para ampliar'),
-                    style: TextStyle(color: _ink.withValues(alpha: .55), fontWeight: FontWeight.w700, fontSize: 13),
+                  Flexible(
+                    child: Text(
+                      tr('Схема · нажми, чтобы увеличить', 'Esquema · pulsa para ampliar'),
+                      style: TextStyle(color: _ink.withValues(alpha: .55), fontWeight: FontWeight.w700, fontSize: 13),
+                    ),
                   ),
                 ],
               ),
@@ -4657,11 +4749,7 @@ class _LessonNav extends StatelessWidget {
     if (next != null && next.sectionId != lesson.sectionId) {
       nextSection = data.sections.firstWhere((s) => s.id == next.sectionId).title;
     }
-    return Row(
-      children: [
-        if (prev != null)
-          Expanded(
-            child: OutlinedButton(
+    final prevBtn = prev == null ? null : OutlinedButton(
               onPressed: () => _go(context, prev),
               style: OutlinedButton.styleFrom(
                 minimumSize: const Size.fromHeight(64),
@@ -4678,20 +4766,15 @@ class _LessonNav extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Text(tr('Предыдущий', 'Anterior'), style: TextStyle(fontSize: 12, color: _ink.withValues(alpha: .55))),
+                        Text(tr('Предыдущий', 'Anterior'), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12, color: _ink.withValues(alpha: .55))),
                         Text(prev.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, color: _ink)),
                       ],
                     ),
                   ),
                 ],
               ),
-            ),
-          ),
-        if (prev != null && next != null) const SizedBox(width: 10),
-        if (next != null)
-          Expanded(
-            flex: 2,
-            child: FilledButton(
+            );
+    final nextBtn = next == null ? null : FilledButton(
               onPressed: () => _go(context, next),
               style: FilledButton.styleFrom(
                 minimumSize: const Size.fromHeight(64),
@@ -4721,10 +4804,23 @@ class _LessonNav extends StatelessWidget {
                   const Icon(Icons.chevron_right_rounded),
                 ],
               ),
-            ),
-          ),
-      ],
-    );
+            );
+    return LayoutBuilder(builder: (context, c) {
+      final scale = MediaQuery.textScalerOf(context).scale(16) / 16;
+      if (c.maxWidth < 480 * scale) {
+        // Narrow phone / large font: full-width buttons, next on top.
+        return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          ?nextBtn,
+          if (prevBtn != null && nextBtn != null) const SizedBox(height: 10),
+          ?prevBtn,
+        ]);
+      }
+      return Row(children: [
+        if (prevBtn != null) Expanded(child: prevBtn),
+        if (prevBtn != null && nextBtn != null) const SizedBox(width: 10),
+        if (nextBtn != null) Expanded(flex: 2, child: nextBtn),
+      ]);
+    });
   }
 }
 
@@ -4760,7 +4856,7 @@ class _StoryCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 8),
-          Text(text, style: const TextStyle(color: Colors.white, fontSize: 17, height: 1.45, fontWeight: FontWeight.w600)),
+          WordSafeText(text, style: const TextStyle(color: Colors.white, fontSize: 17, height: 1.45, fontWeight: FontWeight.w600)),
         ],
       ),
     );
@@ -4791,7 +4887,7 @@ class _MemoryCard extends StatelessWidget {
                 Text(tr('Запомни', 'Recuerda'),
                     style: TextStyle(color: _ink.withValues(alpha: .55), fontWeight: FontWeight.w800, fontSize: 12.5)),
                 const SizedBox(height: 2),
-                Text(text, style: const TextStyle(color: _ink, fontSize: 19, fontWeight: FontWeight.w800, height: 1.25)),
+                WordSafeText(text, style: const TextStyle(color: _ink, fontSize: 19, fontWeight: FontWeight.w800, height: 1.25)),
               ],
             ),
           ),
@@ -4807,6 +4903,34 @@ class _LessonHero extends StatelessWidget {
   final Lesson lesson;
   final TextbookSection section;
   final int pos, total;
+
+  static const _kicker = TextStyle(color: Color(0xFF9BE3C4), fontWeight: FontWeight.w800, fontSize: 12, letterSpacing: 1.4);
+  static TextStyle _title(bool wide) =>
+      TextStyle(color: Colors.white, fontSize: wide ? 38 : 28, fontWeight: FontWeight.w800, height: 1.08, letterSpacing: -1);
+  static const _titleEs = TextStyle(fontWeight: FontWeight.w700);
+  static String _kickerText(TextbookSection section, int pos, int total) =>
+      '${section.title.toUpperCase()} · ${tr('УРОК', 'LECCIÓN')} $pos/$total';
+
+  /// Expanded header height that fits the (possibly multi-line) title on narrow
+  /// phones / large fonts, never below the original 280.
+  static double heightFor(BuildContext context, Lesson lesson, TextbookSection section, int pos, int total) {
+    final size = MediaQuery.sizeOf(context);
+    final wide = size.width >= 760;
+    if (wide) return 280;
+    final scaler = MediaQuery.textScalerOf(context);
+    final w = size.width - 44;
+    double h(String t, TextStyle st, [int? maxLines]) {
+      final tp = TextPainter(
+        text: TextSpan(text: t, style: const TextStyle(fontFamily: 'Manrope').merge(st)),
+        textScaler: scaler, textDirection: TextDirection.ltr, maxLines: maxLines)..layout(maxWidth: w);
+      final r = tp.height;
+      tp.dispose();
+      return r;
+    }
+    var total0 = 60 + h(_kickerText(section, pos, total), _kicker, 2) + 10 + h(lesson.title, _title(false)) + 14 + 6 + 22;
+    if (!isEs && lesson.titleEs.isNotEmpty) total0 += 6 + h(lesson.titleEs, _titleEs.copyWith(fontSize: 14));
+    return max(280, total0 + MediaQuery.paddingOf(context).top + 30);
+  }
   @override
   Widget build(BuildContext context) {
     final wide = MediaQuery.sizeOf(context).width >= 760;
@@ -4815,12 +4939,13 @@ class _LessonHero extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         Text(
-          '${section.title.toUpperCase()} · ${tr('УРОК', 'LECCIÓN')} $pos/$total',
-          style: const TextStyle(color: Color(0xFF9BE3C4), fontWeight: FontWeight.w800, fontSize: 12, letterSpacing: 1.4),
+          _kickerText(section, pos, total),
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+          style: _kicker,
         ),
         const SizedBox(height: 10),
-        Text(lesson.title,
-            style: TextStyle(color: Colors.white, fontSize: wide ? 38 : 28, fontWeight: FontWeight.w800, height: 1.08, letterSpacing: -1)),
+        WordSafeText(lesson.title, style: _title(wide)),
         if (!isEs && lesson.titleEs.isNotEmpty) ...[
           const SizedBox(height: 6),
           Text(lesson.titleEs, style: TextStyle(color: Colors.white.withValues(alpha: .65), fontWeight: FontWeight.w700)),
@@ -5017,7 +5142,7 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
       _Mode(Icons.healing_rounded, tr('Мои ошибки', 'Mis fallos'),
           mistakes == 0
               ? tr('Ошибок пока нет — отлично!', 'Sin fallos pendientes: ¡genial!')
-              : tr('$mistakes вопросов ждут исправления.', '$mistakes preguntas esperan tu revancha.'),
+              : tr('${qCount(mistakes)} ${mistakes % 10 == 1 && mistakes % 100 != 11 ? 'ждёт' : 'ждут'} исправления.', '${qCount(mistakes)} ${mistakes == 1 ? 'espera' : 'esperan'} tu revancha.'),
           const Color(0xFFD9534A), _fix, badge: mistakes, image: 'assets/ui/hero_city.jpg'),
     ];
     final sections = widget.data.sections;
@@ -5028,7 +5153,7 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
           slivers: [
             SliverAppBar(
               pinned: true,
-              expandedHeight: 300,
+              expandedHeight: heroHeight(context, 300),
               backgroundColor: _night,
               foregroundColor: Colors.white,
               title: Text(tr('Практика', 'Práctica'), style: const TextStyle(fontWeight: FontWeight.w800)),
@@ -5056,7 +5181,7 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   mainAxisAlignment: MainAxisAlignment.end,
                                   children: [
-                                    Text(tr('Тренируйся в своём темпе', 'Practica a tu ritmo'),
+                                    WordSafeText(tr('Тренируйся в своём темпе', 'Practica a tu ritmo'),
                                         style: TextStyle(color: Colors.white, fontSize: wide ? 42 : 30, fontWeight: FontWeight.w800, height: 1.05, letterSpacing: -1.2)),
                                     const SizedBox(height: 8),
                                     Text(tr('Выбери, как повторять сегодня. Каждый ответ учит прогноз сдачи.', 'Elige cómo repasar hoy. Cada respuesta afina tu probabilidad de aprobar.'),
@@ -5148,11 +5273,12 @@ class _PracticeHubPageState extends State<PracticeHubPage> {
                   constraints: const BoxConstraints(maxWidth: 1100),
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(18, 22, 18, 10),
-                    child: Row(
+                    child: Wrap(
+                      crossAxisAlignment: WrapCrossAlignment.end,
+                      spacing: 10,
                       children: [
                         Text(tr('Твои темы', 'Tus temas'),
                             style: const TextStyle(color: _ink, fontSize: 24, fontWeight: FontWeight.w800)),
-                        const SizedBox(width: 10),
                         Text(tr('нажми — 10 вопросов', 'pulsa: 10 preguntas'),
                             style: TextStyle(color: _ink.withValues(alpha: .5), fontWeight: FontWeight.w700)),
                       ],
@@ -5375,12 +5501,13 @@ class _HomeTileState extends State<_HomeTile> {
   @override
   Widget build(BuildContext context) {
     final fg = widget.dark ? Colors.white : _ink;
+    final imgW = MediaQuery.sizeOf(context).width < 400 ? 96.0 : 150.0;
     return MouseRegion(
       onEnter: (_) => setState(() => _hover = true),
       onExit: (_) => setState(() => _hover = false),
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 220),
-        height: 118,
+        constraints: const BoxConstraints(minHeight: 118),
         transform: Matrix4.translationValues(0, _hover ? -3 : 0, 0),
         decoration: BoxDecoration(
           gradient: LinearGradient(colors: widget.colors),
@@ -5394,19 +5521,21 @@ class _HomeTileState extends State<_HomeTile> {
           color: Colors.transparent,
           child: InkWell(
             onTap: widget.onTap,
-            child: Row(
+            child: Stack(
+              alignment: AlignmentDirectional.centerStart,
               children: [
-                Expanded(
+                Padding(
+                  padding: EdgeInsets.only(right: imgW),
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(20, 14, 8, 14),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Text(widget.kicker,
+                        Text(widget.kicker, maxLines: 1, overflow: TextOverflow.ellipsis,
                             style: TextStyle(color: fg.withValues(alpha: .7), fontWeight: FontWeight.w800, fontSize: 12, letterSpacing: 1.4)),
                         const SizedBox(height: 4),
-                        Text(widget.title, style: TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: 22, height: 1.1)),
+                        WordSafeText(widget.title, style: TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: 22, height: 1.1)),
                         const SizedBox(height: 4),
                         Text(widget.subtitle, maxLines: 1, overflow: TextOverflow.ellipsis,
                             style: TextStyle(color: fg.withValues(alpha: .75), fontSize: 13.5)),
@@ -5414,9 +5543,11 @@ class _HomeTileState extends State<_HomeTile> {
                     ),
                   ),
                 ),
-                SizedBox(
-                  width: 150,
-                  height: double.infinity,
+                Positioned(
+                  right: 0,
+                  top: 0,
+                  bottom: 0,
+                  width: imgW,
                   child: ShaderMask(
                     shaderCallback: (r) => const LinearGradient(colors: [Colors.transparent, Colors.black], stops: [0, .35]).createShader(r),
                     blendMode: BlendMode.dstIn,
@@ -5647,9 +5778,9 @@ class JourneyPanel extends StatelessWidget {
         : share >= .9
             ? tr('Почти весь банк пройден — ты готов к экзамену!', 'Has visto casi todo el banco: ¡estás listo!')
             : share >= .33
-                ? tr('Уже больше трети пути! Осталось $left вопросов.', '¡Ya llevas más de un tercio! Quedan $left preguntas.')
-                : tr('Осталось $left вопросов — по $perDay в день, и за ${(left / perDay).ceil()} дней весь банк твой.',
-                    'Quedan $left preguntas: a $perDay al día, en ${(left / perDay).ceil()} días dominas el banco.');
+                ? tr('Уже больше трети пути! Осталось ${qCount(left)}.', '¡Ya llevas más de un tercio! Quedan ${qCount(left)}.')
+                : tr('Осталось ${qCount(left)} — по $perDay в день, и за ${(left / perDay).ceil()} ${ruPlural((left / perDay).ceil(), 'день', 'дня', 'дней')} весь банк твой.',
+                    'Quedan ${qCount(left)}: a $perDay al día, en ${(left / perDay).ceil()} ${(left / perDay).ceil() == 1 ? 'día' : 'días'} dominas el banco.');
     return TweenAnimationBuilder<double>(
       tween: Tween(begin: 0, end: 1),
       duration: const Duration(milliseconds: 1100),
@@ -5668,15 +5799,18 @@ class JourneyPanel extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
+            Wrap(
+              alignment: WrapAlignment.spaceBetween,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              spacing: 8,
+              runSpacing: 6,
               children: [
                 Text(tr('Мой путь', 'Tu camino'),
                     style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
-                const Spacer(),
                 Container(
                   padding: const EdgeInsets.fromLTRB(6, 4, 12, 4),
                   decoration: BoxDecoration(color: Colors.white.withValues(alpha: .1), borderRadius: BorderRadius.circular(20)),
-                  child: Row(children: [
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
                     stat3d('flame', Icons.local_fire_department_rounded, size: 26),
                     const SizedBox(width: 4),
                     Text(tr('$streak дн. подряд', '$streak días seguidos'),
@@ -5771,11 +5905,13 @@ class JourneyPanel extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 18),
-            Row(
+            Wrap(
+              alignment: WrapAlignment.spaceBetween,
+              spacing: 8,
+              runSpacing: 2,
               children: [
                 Text(tr('Активность, 14 дней', 'Actividad, 14 días'),
                     style: TextStyle(color: Colors.white.withValues(alpha: .7), fontWeight: FontWeight.w700, fontSize: 13)),
-                const Spacer(),
                 Text(tr('за неделю ${fmtDuration(week)}', 'esta semana ${fmtDuration(week)}'),
                     style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
               ],
@@ -5851,8 +5987,10 @@ class ResultsPanel extends StatelessWidget {
         Row(children: [
           Container(width: 14, height: 3, color: _amber),
           const SizedBox(width: 6),
-          Text(tr('проходной уровень: 27 из 30 (90%)', 'nivel de aprobado: 27 de 30 (90%)'),
-              style: TextStyle(color: _ink.withValues(alpha: .55), fontSize: 12, fontWeight: FontWeight.w700)),
+          Flexible(
+            child: Text(tr('проходной уровень: 27 из 30 (90%)', 'nivel de aprobado: 27 de 30 (90%)'),
+                style: TextStyle(color: _ink.withValues(alpha: .55), fontSize: 12, fontWeight: FontWeight.w700)),
+          ),
         ]),
         const SizedBox(height: 10),
         TweenAnimationBuilder<double>(
@@ -5971,13 +6109,11 @@ class _FactsCardState extends State<_FactsCard> {
         boxShadow: [BoxShadow(color: _ink.withValues(alpha: .05), blurRadius: 16, offset: const Offset(0, 6))],
       ),
       clipBehavior: Clip.antiAlias,
-      child: IntrinsicHeight(
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Container(width: 5, color: accent),
-            Expanded(
-              child: Column(
+      child: Stack(
+        children: [
+          Padding(
+            padding: const EdgeInsets.only(left: 5),
+            child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   InkWell(
@@ -5993,16 +6129,17 @@ class _FactsCardState extends State<_FactsCard> {
                           ),
                           const SizedBox(width: 8),
                           Expanded(
-                            child: Text(
-                              tr('ЧТО СПРОСЯТ НА ЭКЗАМЕНЕ', 'LO QUE TE PREGUNTARÁN'),
-                              style: const TextStyle(color: accent, fontSize: 12.5, fontWeight: FontWeight.w800, letterSpacing: 1.2),
+                            child: Text.rich(
+                              TextSpan(children: [
+                                TextSpan(text: tr('ЧТО СПРОСЯТ НА ЭКЗАМЕНЕ', 'LO QUE TE PREGUNTARÁN'),
+                                    style: const TextStyle(fontWeight: FontWeight.w800, letterSpacing: 1.1)),
+                                TextSpan(
+                                  text: '  ·  ${tr('${widget.facts.length}\u00a0${ruPlural(widget.facts.length, 'факт', 'факта', 'фактов')}', '${widget.facts.length}\u00a0${widget.facts.length == 1 ? 'dato' : 'datos'}')}',
+                                  style: const TextStyle(fontWeight: FontWeight.w700),
+                                ),
+                              ]),
+                              style: const TextStyle(color: accent, fontSize: 12.5),
                             ),
-                          ),
-                          Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                            decoration: BoxDecoration(color: accent.withValues(alpha: .1), borderRadius: BorderRadius.circular(10)),
-                            child: Text(tr('${widget.facts.length} фактов', '${widget.facts.length} datos'),
-                                style: const TextStyle(color: accent, fontWeight: FontWeight.w800, fontSize: 12)),
                           ),
                           AnimatedRotation(
                             turns: _open ? .5 : 0,
@@ -6032,7 +6169,7 @@ class _FactsCardState extends State<_FactsCard> {
                                           padding: const EdgeInsets.only(top: 1, right: 10),
                                           child: Text(emojiFor(f), style: const TextStyle(fontSize: 17)),
                                         ),
-                                        Expanded(child: Text(f, style: const TextStyle(color: _ink, height: 1.45, fontSize: 15))),
+                                        Expanded(child: WordSafeText(f, style: const TextStyle(color: _ink, height: 1.45, fontSize: 15))),
                                       ],
                                     ),
                                   ),
@@ -6042,9 +6179,9 @@ class _FactsCardState extends State<_FactsCard> {
                   ),
                 ],
               ),
-            ),
-          ],
-        ),
+          ),
+          Positioned(left: 0, top: 0, bottom: 0, width: 5, child: ColoredBox(color: accent)),
+        ],
       ),
     );
   }
@@ -6059,41 +6196,55 @@ class _QuizCta extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (count == 0) return const SizedBox.shrink();
+    final minutes = (count / 3).ceil();
+    final button = Container(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      decoration: BoxDecoration(color: _ink, borderRadius: BorderRadius.circular(14)),
+      child: Row(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
+        Text(tr('Начать', 'Empezar'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
+        const SizedBox(width: 6),
+        const Icon(Icons.play_arrow_rounded, color: Colors.white, size: 20),
+      ]),
+    );
     return _HoverCard(
       onTap: onTap,
       highlight: true,
       child: Container(
-        padding: const EdgeInsets.all(18),
+        padding: const EdgeInsets.all(16),
         decoration: const BoxDecoration(
           gradient: LinearGradient(colors: [Color(0xFFFFF3D5), Colors.white]),
         ),
-        child: Row(
-          children: [
-            stat3d('target', Icons.quiz_rounded, size: 64),
-            const SizedBox(width: 14),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(tr('Проверь, что запомнил', 'Comprueba lo que has aprendido'),
-                      style: const TextStyle(color: _ink, fontSize: 19, fontWeight: FontWeight.w800)),
-                  const SizedBox(height: 4),
-                  Text(tr('$count вопросов по уроку · около 2 минут', '$count preguntas de la lección · unos 2 minutos'),
-                      style: TextStyle(color: _ink.withValues(alpha: .6))),
-                ],
+        child: LayoutBuilder(builder: (context, c) {
+          // Side-by-side only when the text column keeps enough room; otherwise
+          // the button goes under the text so words never break mid-word.
+          final scale = MediaQuery.textScalerOf(context).scale(16) / 16;
+          final wide = c.maxWidth >= 460 * scale;
+          final text = Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(tr('Проверь, что запомнил', 'Comprueba lo que has aprendido'),
+                  style: const TextStyle(color: _ink, fontSize: 19, fontWeight: FontWeight.w800, height: 1.2)),
+              const SizedBox(height: 4),
+              Text(
+                tr('${qCount(count)} по уроку · около\u00a0${minutes == 1 ? 'минуты' : '$minutes\u00a0${ruPlural(minutes, 'минуты', 'минут', 'минут')}'}',
+                    '${qCount(count)} de la lección · ${minutes == 1 ? 'un\u00a0minuto' : 'unos\u00a0$minutes\u00a0minutos'}'),
+                style: TextStyle(color: _ink.withValues(alpha: .6)),
               ),
-            ),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              decoration: BoxDecoration(color: _ink, borderRadius: BorderRadius.circular(14)),
-              child: Row(mainAxisSize: MainAxisSize.min, children: [
-                Text(tr('Начать', 'Empezar'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
-                const SizedBox(width: 6),
-                const Icon(Icons.play_arrow_rounded, color: Colors.white, size: 20),
-              ]),
-            ),
-          ],
-        ),
+            ],
+          );
+          final header = Row(
+            children: [
+              stat3d('target', Icons.quiz_rounded, size: wide ? 60 : 44),
+              SizedBox(width: wide ? 14 : 12),
+              Expanded(child: text),
+            ],
+          );
+          if (wide) return Row(children: [Expanded(child: header), const SizedBox(width: 12), button]);
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [header, const SizedBox(height: 12), button],
+          );
+        }),
       ),
     );
   }
@@ -6721,7 +6872,7 @@ class GuidePage extends StatelessWidget {
                             stat3d('book', Icons.menu_book_rounded, size: 72),
                             const SizedBox(width: 14),
                             Expanded(
-                              child: Text(tr('Руководство: учись умнее, а не дольше', 'Guía: estudia mejor, no más horas'),
+                              child: WordSafeText(tr('Руководство: учись умнее, а не дольше', 'Guía: estudia mejor, no más horas'),
                                   style: const TextStyle(color: Colors.white, fontSize: 26, fontWeight: FontWeight.w800, height: 1.15, letterSpacing: -.6)),
                             ),
                           ]),
