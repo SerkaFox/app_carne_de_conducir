@@ -56,7 +56,7 @@ const _amber = Color(0xFFF2B84B);
 const _permitBQuestionCount = 2864 + 50; // current bank + RD 518/2026 questions
 
 // Must match the `version:` line in pubspec.yaml — compared against GitHub release tags.
-const _appVersion = '2.0.2';
+const _appVersion = '2.0.3';
 const _updateRepo = 'SerkaFox/app_carne_de_conducir';
 /// Stable link to the APK of the latest GitHub release (asset must be named Prava-de-Ispana.apk).
 const _apkUrl = 'https://github.com/$_updateRepo/releases/latest/download/Prava-de-Ispana.apk';
